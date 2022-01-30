@@ -10,7 +10,6 @@ public static class JTokenExtensions
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; JTokenExtensions  
 ***
 # Methods
-***
 <a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_bool)'></a>
 ***
 ### JTokenExtensions.ToObject&lt;T&gt;(JToken, bool, bool) Method

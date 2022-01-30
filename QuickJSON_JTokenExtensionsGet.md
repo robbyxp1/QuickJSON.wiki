@@ -11,7 +11,6 @@ public static class JTokenExtensionsGet
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; JTokenExtensionsGet  
 ***
 # Methods
-***
 <a name='QuickJSON_JTokenExtensionsGet_Array(QuickJSON_JToken)'></a>
 ***
 ### JTokenExtensionsGet.Array(JToken) Method

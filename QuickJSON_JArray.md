@@ -10,7 +10,6 @@ public class JArray : QuickJSON.JToken
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [JToken](QuickJSON_JToken 'QuickJSON.JToken') &#129106; JArray  
 ***
 # Constructors
-***
 <a name='QuickJSON_JArray_JArray()'></a>
 ***
 ### JArray.JArray() Constructor
@@ -60,7 +59,6 @@ IEnumerable with data itema
   
 ***
 # Properties
-***
 <a name='QuickJSON_JArray_Count'></a>
 ***
 ### JArray.Count Property
@@ -116,7 +114,6 @@ If indexer is not of type int on set
   
 ***
 # Methods
-***
 <a name='QuickJSON_JArray_Add(QuickJSON_JToken)'></a>
 ***
 ### JArray.Add(JToken) Method

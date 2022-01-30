@@ -10,7 +10,6 @@ public class JToken.TokenException : System.Exception
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [System.Exception](https://docs.microsoft.com/en-us/dotnet/api/System.Exception 'System.Exception') &#129106; TokenException  
 ***
 # Constructors
-***
 <a name='QuickJSON_JToken_TokenException_TokenException(string)'></a>
 ***
 ### JToken.TokenException.TokenException(string) Constructor
@@ -25,7 +24,6 @@ public TokenException(string s);
   
 ***
 # Properties
-***
 <a name='QuickJSON_JToken_TokenException_Error'></a>
 ***
 ### JToken.TokenException.Error Property

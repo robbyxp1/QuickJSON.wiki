@@ -14,7 +14,6 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 Implements [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[System.Collections.Generic.KeyValuePair&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.KeyValuePair-2 'System.Collections.Generic.KeyValuePair`2')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.KeyValuePair-2 'System.Collections.Generic.KeyValuePair`2')[JToken](QuickJSON_JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.KeyValuePair-2 'System.Collections.Generic.KeyValuePair`2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1'), [System.Collections.IEnumerable](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.IEnumerable 'System.Collections.IEnumerable')  
 ***
 # Constructors
-***
 <a name='QuickJSON_JObject_JObject()'></a>
 ***
 ### JObject.JObject() Constructor
@@ -49,7 +48,6 @@ public JObject(System.Collections.IDictionary dict);
   
 ***
 # Properties
-***
 <a name='QuickJSON_JObject_Count'></a>
 ***
 ### JObject.Count Property
@@ -98,7 +96,6 @@ public QuickJSON.JToken this[string key] { get; set; }
   
 ***
 # Methods
-***
 <a name='QuickJSON_JObject_Add(string_QuickJSON_JToken)'></a>
 ***
 ### JObject.Add(string, JToken) Method

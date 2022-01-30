@@ -19,7 +19,6 @@ Derived
 Implements [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[JToken](QuickJSON_JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1'), [System.Collections.IEnumerable](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.IEnumerable 'System.Collections.IEnumerable')  
 ***
 # Constructors
-***
 <a name='QuickJSON_JToken_JToken()'></a>
 ***
 ### JToken.JToken() Constructor
@@ -59,7 +58,6 @@ Optional, value of token
   
 ***
 # Properties
-***
 <a name='QuickJSON_JToken_Count'></a>
 ***
 ### JToken.Count Property
@@ -278,7 +276,6 @@ public object Value { get; set; }
   
 ***
 # Methods
-***
 <a name='QuickJSON_JToken_Clear()'></a>
 ***
 ### JToken.Clear() Method
@@ -1429,7 +1426,6 @@ Implements [GetEnumerator()](https://docs.microsoft.com/en-us/dotnet/api/System.
 | [JToken.TokenException](QuickJSON_JToken_TokenException 'QuickJSON.JToken.TokenException') | Exception when the token reader fails  |
 ***
 # Enums
-***
 <a name='QuickJSON_JToken_ParseOptions'></a>
 ***
 ### JToken.ParseOptions Enum
