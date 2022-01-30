@@ -655,7 +655,7 @@ On error, and flags indicate throw on error, exception is thrown with the except
   
 <a name='QuickJSON_JToken_ParseThrow(string_QuickJSON_JToken_ParseOptions)'></a>
 ## JToken.ParseThrow(string, ParseOptions) Method
-Parse JSON text and produce a JToken tree 
+Parse JSON text and produce a JToken tree. Throw a exception on error 
 ```csharp
 public static QuickJSON.JToken ParseThrow(string text, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None);
 ```
@@ -1345,21 +1345,27 @@ public enum JToken.ParseOptions
 #### Fields
 <a name='QuickJSON_JToken_ParseOptions_AllowTrailingCommas'></a>
 `AllowTrailingCommas` 1  
+Allow a extra trailing comma after the end of an object or array list
   
 <a name='QuickJSON_JToken_ParseOptions_CheckEOL'></a>
 `CheckEOL` 2  
+Error if extra text is present beyond the end of the JSON Token stream
   
 <a name='QuickJSON_JToken_ParseOptions_IgnoreBadArrayValue'></a>
 `IgnoreBadArrayValue` 16  
+Ignore a bad array value, the array entry will be replaced with a null. Try and resynchronise with the token stream
   
 <a name='QuickJSON_JToken_ParseOptions_IgnoreBadObjectValue'></a>
 `IgnoreBadObjectValue` 8  
+Ignore a bad object value, and try and resynchronise with the token stream
   
 <a name='QuickJSON_JToken_ParseOptions_None'></a>
 `None` 0  
+Standard parse
   
 <a name='QuickJSON_JToken_ParseOptions_ThrowOnError'></a>
 `ThrowOnError` 4  
+Throw a JsonException if an error is encountered. If not, null will be returned
   
   
 <a name='QuickJSON_JToken_TType'></a>

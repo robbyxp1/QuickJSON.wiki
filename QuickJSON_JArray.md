@@ -270,7 +270,7 @@ Parsing flags, default None
 JArray or null if parse fails or does not return a JArray
 #### Exceptions
 [JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
-Thrown on error if parse flags indicate exception required. Error will be in exception Error value  
+Thrown on error if parse flags indicate exception required. Error will be in exception error value  
            
   
 <a name='QuickJSON_JArray_Parse(string_string_QuickJSON_JToken_ParseOptions)'></a>
@@ -314,11 +314,10 @@ Text to parse
   
 #### Returns
 [JArray](QuickJSON_JArray 'QuickJSON.JArray')  
-JArray or null if parse fails or does not return a JArray
+JArray
 #### Exceptions
 [JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
 Thrown on error. Error will be in exception Error value  
-           This is not thrown if the text parses but not to a JArray.  
            
   
 <a name='QuickJSON_JArray_RemoveAt(int)'></a>

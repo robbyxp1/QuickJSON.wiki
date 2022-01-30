@@ -22,7 +22,7 @@ public JsonException(string errortext);
 ### Properties
 <a name='QuickJSON_JToken_JsonException_Error'></a>
 ## JToken.JsonException.Error Property
-Error string 
+Error reason 
 ```csharp
 public string Error { get; set; }
 ```
