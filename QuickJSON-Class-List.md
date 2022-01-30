@@ -1,6 +1,7 @@
-###### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
+﻿#### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
 #### Namespaces
 <a name='QuickJSON'></a>
+***
 ### QuickJSON Namespace
 This namespace contains the Quick JSON parser  
 
