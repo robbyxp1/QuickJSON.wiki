@@ -1,4 +1,4 @@
-﻿#### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
+﻿##### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
 #### [QuickJSON](QuickJSON-Class-List#QuickJSON 'QuickJSON').[JToken](QuickJSON_JToken 'QuickJSON.JToken')
 ***
 ### JToken.JsonException Class
@@ -17,7 +17,7 @@ Constructor with error text
 ```csharp
 public JsonException(string errortext);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JToken_JsonException_JsonException(string)_errortext'></a>
 `errortext` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
@@ -31,6 +31,6 @@ Error reason
 ```csharp
 public string Error { get; set; }
 ```
-#### Property Value
+##### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
   

@@ -1,4 +1,4 @@
-﻿#### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
+﻿##### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
 #### [QuickJSON](QuickJSON-Class-List#QuickJSON 'QuickJSON')
 ***
 ### JObject Class
@@ -29,7 +29,7 @@ Makes an clone of another JObject
 ```csharp
 public JObject(QuickJSON.JObject other);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JObject_JObject(QuickJSON_JObject)_other'></a>
 `other` [JObject](QuickJSON_JObject 'QuickJSON.JObject')  
   
@@ -41,7 +41,7 @@ Makes an JObject with property names and values from an IDictionary
 ```csharp
 public JObject(System.Collections.IDictionary dict);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JObject_JObject(System_Collections_IDictionary)_dict'></a>
 `dict` [System.Collections.IDictionary](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.IDictionary 'System.Collections.IDictionary')  
   
@@ -55,7 +55,7 @@ Get number of properties
 ```csharp
 public override int Count { get; }
 ```
-#### Property Value
+##### Property Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
   
 <a name='QuickJSON_JObject_this_object_'></a>
@@ -67,13 +67,13 @@ Access JToken by string property key
 ```csharp
 public override QuickJSON.JToken this[object key] { get; set; }
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JObject_this_object__key'></a>
 `key` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
   
-#### Property Value
+##### Property Value
 [JToken](QuickJSON_JToken 'QuickJSON.JToken')
-#### Exceptions
+##### Exceptions
 [System.InvalidCastException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidCastException 'System.InvalidCastException')  
 If name is not of type string on set  
             
@@ -87,11 +87,11 @@ Access JToken by string indexer
 ```csharp
 public QuickJSON.JToken this[string key] { get; set; }
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JObject_this_string__key'></a>
 `key` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
-#### Property Value
+##### Property Value
 [JToken](QuickJSON_JToken 'QuickJSON.JToken')
   
 ***
@@ -103,7 +103,7 @@ Add a JToken with this property name.  Will overwrite any existing property
 ```csharp
 public void Add(string key, QuickJSON.JToken value);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JObject_Add(string_QuickJSON_JToken)_key'></a>
 `key` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
@@ -126,11 +126,11 @@ Does the JObject contain property name
 ```csharp
 public bool Contains(string name);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JObject_Contains(string)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
-#### Returns
+##### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 <a name='QuickJSON_JObject_Contains(string__)'></a>
@@ -140,11 +140,11 @@ Does the JObject contain any of these properties, if so return first one found, 
 ```csharp
 public QuickJSON.JToken Contains(string[] ids);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JObject_Contains(string__)_ids'></a>
 `ids` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
-#### Returns
+##### Returns
 [JToken](QuickJSON_JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JObject_Filter(QuickJSON_JObject_string)'></a>
@@ -175,7 +175,7 @@ Allowed fields are a set of object key/value pairs with the value set to:
 ```csharp
 public QuickJSON.JObject Filter(QuickJSON.JObject allowedFields, string path="");
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JObject_Filter(QuickJSON_JObject_string)_allowedFields'></a>
 `allowedFields` [JObject](QuickJSON_JObject 'QuickJSON.JObject')  
 A JObject of allowed fields to keep
@@ -184,7 +184,7 @@ A JObject of allowed fields to keep
 `path` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 path is used to track the object names through the heirachy for diagnostics purposes only. Do not set.
   
-#### Returns
+##### Returns
 [JObject](QuickJSON_JObject 'QuickJSON.JObject')  
 Clone of JToken with allowed fields only
   
@@ -195,9 +195,9 @@ Get the first JToken
 ```csharp
 public override QuickJSON.JToken First();
 ```
-#### Returns
+##### Returns
 [JToken](QuickJSON_JToken 'QuickJSON.JToken')  
-#### Exceptions
+##### Exceptions
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
 If no items are present  
             
@@ -209,7 +209,7 @@ Get the first JToken or null if no properties are present
 ```csharp
 public override QuickJSON.JToken FirstOrDefault();
 ```
-#### Returns
+##### Returns
 [JToken](QuickJSON_JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JObject_GetEnumerator()'></a>
@@ -219,7 +219,7 @@ Key Value Pair Enumerator
 ```csharp
 public System.Collections.Generic.IEnumerator<System.Collections.Generic.KeyValuePair<string,QuickJSON.JToken>> GetEnumerator();
 ```
-#### Returns
+##### Returns
 [System.Collections.Generic.IEnumerator&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerator-1 'System.Collections.Generic.IEnumerator`1')[System.Collections.Generic.KeyValuePair&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.KeyValuePair-2 'System.Collections.Generic.KeyValuePair`2')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.KeyValuePair-2 'System.Collections.Generic.KeyValuePair`2')[JToken](QuickJSON_JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.KeyValuePair-2 'System.Collections.Generic.KeyValuePair`2')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerator-1 'System.Collections.Generic.IEnumerator`1')  
 
 Implements [GetEnumerator()](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1.GetEnumerator 'System.Collections.Generic.IEnumerable`1.GetEnumerator'), [GetEnumerator()](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.IEnumerable.GetEnumerator 'System.Collections.IEnumerable.GetEnumerator')  
@@ -231,9 +231,9 @@ Get the last JToken
 ```csharp
 public override QuickJSON.JToken Last();
 ```
-#### Returns
+##### Returns
 [JToken](QuickJSON_JToken 'QuickJSON.JToken')  
-#### Exceptions
+##### Exceptions
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
 If no items are present  
             
@@ -245,7 +245,7 @@ Get the last JToken or null if no properties are present
 ```csharp
 public override QuickJSON.JToken LastOrDefault();
 ```
-#### Returns
+##### Returns
 [JToken](QuickJSON_JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JObject_Parse(string_QuickJSON_JToken_ParseOptions)'></a>
@@ -255,7 +255,7 @@ Parse the JSON string presuming it will return an JObject
 ```csharp
 public static QuickJSON.JObject Parse(string text, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JObject_Parse(string_QuickJSON_JToken_ParseOptions)_text'></a>
 `text` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 Text to parse
@@ -264,10 +264,10 @@ Text to parse
 `flags` [ParseOptions](QuickJSON_JToken#QuickJSON_JToken_ParseOptions 'QuickJSON.JToken.ParseOptions')  
 Parsing flags, default None
   
-#### Returns
+##### Returns
 [JObject](QuickJSON_JObject 'QuickJSON.JObject')  
 JObject or null if parse fails or does not return a JObject
-#### Exceptions
+##### Exceptions
 [JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
 Thrown on error if parse flags indicate exception required. Error will be in exception Error value.    
            
@@ -279,7 +279,7 @@ Parse the JSON string presuming it will return an JObject
 ```csharp
 public static QuickJSON.JObject Parse(string text, out string error, QuickJSON.JToken.ParseOptions flags);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JObject_Parse(string_string_QuickJSON_JToken_ParseOptions)_text'></a>
 `text` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 Text to parse
@@ -292,10 +292,10 @@ Null if no error, else error string
 `flags` [ParseOptions](QuickJSON_JToken#QuickJSON_JToken_ParseOptions 'QuickJSON.JToken.ParseOptions')  
 Parsing flags
   
-#### Returns
+##### Returns
 [JObject](QuickJSON_JObject 'QuickJSON.JObject')  
 JObject or null if parse fails or does not return a JObject
-#### Exceptions
+##### Exceptions
 [JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
 Thrown on JSON parse error if parse flags indicate exception required. Error will be in exception Error value  
            
@@ -308,15 +308,15 @@ Parse the JSON string presuming it will return an JObject
 ```csharp
 public static QuickJSON.JObject ParseThrowCommaEOL(string text);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JObject_ParseThrowCommaEOL(string)_text'></a>
 `text` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 Text to parse
   
-#### Returns
+##### Returns
 [JObject](QuickJSON_JObject 'QuickJSON.JObject')  
 JObject or null if parse fails or does not return a JObject
-#### Exceptions
+##### Exceptions
 [JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
 Thrown on error. Error will be in exception Error value.  
            
@@ -328,7 +328,7 @@ Get an array of all property names
 ```csharp
 public string[] PropertyNames();
 ```
-#### Returns
+##### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
 <a name='QuickJSON_JObject_Remove(string)'></a>
@@ -338,11 +338,11 @@ Remove a JToken with this property name.  True if found, false if not
 ```csharp
 public bool Remove(string key);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JObject_Remove(string)_key'></a>
 `key` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
-#### Returns
+##### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 <a name='QuickJSON_JObject_Remove(string__)'></a>
@@ -352,7 +352,7 @@ Remove JTokens with these property names.
 ```csharp
 public void Remove(params string[] key);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JObject_Remove(string__)_key'></a>
 `key` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
@@ -364,7 +364,7 @@ Remove JTokens with these property names.
 ```csharp
 public void RemoveWildcard(string wildcard, bool caseinsensitive=false);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JObject_RemoveWildcard(string_bool)_wildcard'></a>
 `wildcard` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 Property name to find. May contain * and ? wildcards
@@ -381,7 +381,7 @@ Get a JToken by this property name
 ```csharp
 public bool TryGetValue(string name, out QuickJSON.JToken token);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JObject_TryGetValue(string_QuickJSON_JToken)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 Name of property
@@ -390,7 +390,7 @@ Name of property
 `token` [JToken](QuickJSON_JToken 'QuickJSON.JToken')  
 Where to store the found JToken
   
-#### Returns
+##### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 If property is not found, return false (null in token), else return true (token has found item)
   

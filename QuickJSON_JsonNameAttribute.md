@@ -1,4 +1,4 @@
-﻿#### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
+﻿##### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
 #### [QuickJSON](QuickJSON-Class-List#QuickJSON 'QuickJSON')
 ***
 ### JsonNameAttribute Class
@@ -18,7 +18,7 @@ Constructor with name list
 ```csharp
 public JsonNameAttribute(params string[] names);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JsonNameAttribute_JsonNameAttribute(string__)_names'></a>
 `names` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
@@ -32,6 +32,6 @@ List of names for this attribute
 ```csharp
 public string[] Names { get; set; }
 ```
-#### Property Value
+##### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
   

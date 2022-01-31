@@ -1,4 +1,4 @@
-﻿#### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
+﻿##### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
 #### [QuickJSON](QuickJSON-Class-List#QuickJSON 'QuickJSON')
 ***
 ### JArray Class
@@ -25,7 +25,7 @@ Create a JArray with these items as its data
 ```csharp
 public JArray(params object[] data);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JArray_JArray(object__)_data'></a>
 `data` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 List of data to store in JArray
@@ -38,7 +38,7 @@ Create an array with a single item
 ```csharp
 public JArray(QuickJSON.JToken othertoken);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JArray_JArray(QuickJSON_JToken)_othertoken'></a>
 `othertoken` [JToken](QuickJSON_JToken 'QuickJSON.JToken')  
 JToken to store in array 
@@ -51,7 +51,7 @@ Create a JArray from items in an IEnumerable
 ```csharp
 public JArray(System.Collections.IEnumerable data);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JArray_JArray(System_Collections_IEnumerable)_data'></a>
 `data` [System.Collections.IEnumerable](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.IEnumerable 'System.Collections.IEnumerable')  
 IEnumerable with data itema
@@ -66,7 +66,7 @@ Get number of JArray items
 ```csharp
 public override int Count { get; }
 ```
-#### Property Value
+##### Property Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
   
 <a name='QuickJSON_JArray_this_int_'></a>
@@ -78,13 +78,13 @@ Access JToken by int indexer
 ```csharp
 public QuickJSON.JToken this[int element] { get; set; }
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JArray_this_int__element'></a>
 `element` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
-#### Property Value
+##### Property Value
 [JToken](QuickJSON_JToken 'QuickJSON.JToken')
-#### Exceptions
+##### Exceptions
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
 If indexer is out of range  
             
@@ -98,13 +98,13 @@ Access JToken by int indexer
 ```csharp
 public override QuickJSON.JToken this[object key] { get; set; }
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JArray_this_object__key'></a>
 `key` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
   
-#### Property Value
+##### Property Value
 [JToken](QuickJSON_JToken 'QuickJSON.JToken')
-#### Exceptions
+##### Exceptions
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
 If indexer is out of range on set  
             
@@ -121,7 +121,7 @@ Add a JToken to the end of the array
 ```csharp
 public void Add(QuickJSON.JToken o);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JArray_Add(QuickJSON_JToken)_o'></a>
 `o` [JToken](QuickJSON_JToken 'QuickJSON.JToken')  
   
@@ -133,7 +133,7 @@ Add a range of JTokens to the end of the array
 ```csharp
 public void AddRange(System.Collections.Generic.IEnumerable<QuickJSON.JToken> o);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JArray_AddRange(System_Collections_Generic_IEnumerable_QuickJSON_JToken_)_o'></a>
 `o` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[JToken](QuickJSON_JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
   
@@ -153,9 +153,9 @@ Convert the JTokens in the array to doubles and return a list of doubles.
 ```csharp
 public System.Collections.Generic.List<double> Double();
 ```
-#### Returns
+##### Returns
 [System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')  
-#### Exceptions
+##### Exceptions
 [System.InvalidCastException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidCastException 'System.InvalidCastException')  
 If any items are not numbers  
             
@@ -167,18 +167,18 @@ Find a JToken in the array according the the predicate and convert the value to 
 ```csharp
 public T Find<T>(System.Predicate<QuickJSON.JToken> predicate);
 ```
-#### Type parameters
+##### Type parameters
 <a name='QuickJSON_JArray_Find_T_(System_Predicate_QuickJSON_JToken_)_T'></a>
 `T`  
 Type to convert the value to
   
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JArray_Find_T_(System_Predicate_QuickJSON_JToken_)_predicate'></a>
 `predicate` [System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[JToken](QuickJSON_JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')  
   
-#### Returns
+##### Returns
 [T](QuickJSON_JArray#QuickJSON_JArray_Find_T_(System_Predicate_QuickJSON_JToken_)_T 'QuickJSON.JArray.Find&lt;T&gt;(System.Predicate&lt;QuickJSON.JToken&gt;).T')  
-#### Exceptions
+##### Exceptions
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')  
 If JToken is not compatible with conversion.  
             
@@ -190,11 +190,11 @@ Find a token in the array according the the predicate.  Return null if not found
 ```csharp
 public QuickJSON.JToken Find(System.Predicate<QuickJSON.JToken> predicate);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JArray_Find(System_Predicate_QuickJSON_JToken_)_predicate'></a>
 `predicate` [System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[JToken](QuickJSON_JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')  
   
-#### Returns
+##### Returns
 [JToken](QuickJSON_JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JArray_First()'></a>
@@ -204,9 +204,9 @@ Get the first JToken
 ```csharp
 public override QuickJSON.JToken First();
 ```
-#### Returns
+##### Returns
 [JToken](QuickJSON_JToken 'QuickJSON.JToken')  
-#### Exceptions
+##### Exceptions
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
 If no items are present  
             
@@ -218,7 +218,7 @@ Get the first JToken or null if no elements are in the list
 ```csharp
 public override QuickJSON.JToken FirstOrDefault();
 ```
-#### Returns
+##### Returns
 [JToken](QuickJSON_JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JArray_Int()'></a>
@@ -228,9 +228,9 @@ Convert the JTokens in the array to int and return a list of ints. Truncation of
 ```csharp
 public System.Collections.Generic.List<int> Int();
 ```
-#### Returns
+##### Returns
 [System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')  
-#### Exceptions
+##### Exceptions
 [System.InvalidCastException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidCastException 'System.InvalidCastException')  
 If any items are not numbers  
             
@@ -242,9 +242,9 @@ Get the last JToken
 ```csharp
 public override QuickJSON.JToken Last();
 ```
-#### Returns
+##### Returns
 [JToken](QuickJSON_JToken 'QuickJSON.JToken')  
-#### Exceptions
+##### Exceptions
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
 If no items are present  
             
@@ -256,7 +256,7 @@ Get the last JToken or null if no elements are in the list
 ```csharp
 public override QuickJSON.JToken LastOrDefault();
 ```
-#### Returns
+##### Returns
 [JToken](QuickJSON_JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JArray_Long()'></a>
@@ -266,9 +266,9 @@ Convert the JTokens in the array to longs and return a list of longs. Truncation
 ```csharp
 public System.Collections.Generic.List<long> Long();
 ```
-#### Returns
+##### Returns
 [System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')  
-#### Exceptions
+##### Exceptions
 [System.InvalidCastException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidCastException 'System.InvalidCastException')  
 If any items are not numbers  
             
@@ -280,7 +280,7 @@ Parse the JSON string presuming it will return an JArray
 ```csharp
 public static QuickJSON.JArray Parse(string text, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JArray_Parse(string_QuickJSON_JToken_ParseOptions)_text'></a>
 `text` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 Text to parse
@@ -289,10 +289,10 @@ Text to parse
 `flags` [ParseOptions](QuickJSON_JToken#QuickJSON_JToken_ParseOptions 'QuickJSON.JToken.ParseOptions')  
 Parsing flags, default None
   
-#### Returns
+##### Returns
 [JArray](QuickJSON_JArray 'QuickJSON.JArray')  
 JArray or null if parse fails or does not return a JArray
-#### Exceptions
+##### Exceptions
 [JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
 Thrown on error if parse flags indicate exception required. Error will be in exception error value  
            
@@ -304,7 +304,7 @@ Parse the JSON string presuming it will return an JArray
 ```csharp
 public static QuickJSON.JArray Parse(string text, out string error, QuickJSON.JToken.ParseOptions flags);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JArray_Parse(string_string_QuickJSON_JToken_ParseOptions)_text'></a>
 `text` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 Text to parse
@@ -317,10 +317,10 @@ Null if no error, else error string
 `flags` [ParseOptions](QuickJSON_JToken#QuickJSON_JToken_ParseOptions 'QuickJSON.JToken.ParseOptions')  
 Parsing flags
   
-#### Returns
+##### Returns
 [JArray](QuickJSON_JArray 'QuickJSON.JArray')  
 JArray or null if parse fails or does not return a JArray
-#### Exceptions
+##### Exceptions
 [JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
 Thrown on error if parse flags indicate exception required. Error will be in exception Error value  
            
@@ -333,15 +333,15 @@ Parse the JSON string presuming it will return an JArray
 ```csharp
 public static QuickJSON.JArray ParseThrowCommaEOL(string text);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JArray_ParseThrowCommaEOL(string)_text'></a>
 `text` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 Text to parse
   
-#### Returns
+##### Returns
 [JArray](QuickJSON_JArray 'QuickJSON.JArray')  
 JArray
-#### Exceptions
+##### Exceptions
 [JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
 Thrown on error. Error will be in exception Error value  
            
@@ -353,11 +353,11 @@ Remove JToken at index
 ```csharp
 public void RemoveAt(int index);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JArray_RemoveAt(int)_index'></a>
 `index` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
-#### Exceptions
+##### Exceptions
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
 If index is out of range  
             
@@ -368,14 +368,14 @@ If index is out of range
 ```csharp
 public void RemoveRange(int index, int count);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JArray_RemoveRange(int_int)_index'></a>
 `index` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 <a name='QuickJSON_JArray_RemoveRange(int_int)_count'></a>
 `count` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
-#### Exceptions
+##### Exceptions
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
 If index is out of range  
             
@@ -389,7 +389,7 @@ Convert the JTokens in the array to strings and return a list of strings.
 ```csharp
 public System.Collections.Generic.List<string> String();
 ```
-#### Returns
+##### Returns
 [System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')  
   
 <a name='QuickJSON_JArray_TryGetValue(int_QuickJSON_JToken)'></a>
@@ -399,7 +399,7 @@ Get a JToken at this index.
 ```csharp
 public bool TryGetValue(int index, out QuickJSON.JToken token);
 ```
-#### Parameters
+##### Parameters
 <a name='QuickJSON_JArray_TryGetValue(int_QuickJSON_JToken)_index'></a>
 `index` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 Index of item
@@ -408,7 +408,7 @@ Index of item
 `token` [JToken](QuickJSON_JToken 'QuickJSON.JToken')  
 Where to store the found JToken
   
-#### Returns
+##### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 If index out of range, return false (null in token), else return true (token has found item)
   
