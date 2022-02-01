@@ -231,8 +231,8 @@ public string Name { get; set; }
 <a name='QuickJSON_JToken_this_object_'></a>
 ***
 ### JToken.this[object] Property
-Access JToken in JArray or JObject by indexer  
-           Returns JToken found by indexer, or null if not present, indexer out of range (JArray) or indexer is not the right type  
+Access JToken in JArray or JObject by indexer. For JArray its an integer index (0+) and for JObject its the property string key name.  
+           Returns JToken found by indexer, or null if noRobet present, indexer out of range (JArray) or indexer is not the right type  
            
 ```csharp
 public virtual QuickJSON.JToken this[object key] { get; set; }

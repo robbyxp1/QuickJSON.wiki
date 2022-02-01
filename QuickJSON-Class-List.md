@@ -15,3 +15,11 @@ This namespace contains the Quick JSON parser
 | [JTokenExtensions](QuickJSON_JTokenExtensions 'QuickJSON.JTokenExtensions') | Class with extensions for JToken<br/> |
 | [JTokenExtensionsGet](QuickJSON_JTokenExtensionsGet 'QuickJSON.JTokenExtensionsGet') | Extension class helpers for getting safely information from JTokens. <br/>Null may be passed as the JToken and it will return the default. this allows token["propertyname"].Str() safely even if propertyname does not exist.<br/> |
   
+<a name='QuickJSON_FluentFormatter'></a>
+***
+### QuickJSON.FluentFormatter Namespace
+
+| Classes | |
+| :--- | :--- |
+| [QuickJSONFormatter](QuickJSON_FluentFormatter_QuickJSONFormatter 'QuickJSON.FluentFormatter.QuickJSONFormatter') | Quick formatter using Fluent syntax, quick and easy way to make a JSON string<br/> |
+  
