@@ -40,7 +40,7 @@ public JArray(QuickJSON.JToken othertoken);
 ```
 ##### Parameters
 <a name='QuickJSON_JArray_JArray(QuickJSON_JToken)_othertoken'></a>
-`othertoken` [JToken](QuickJSON.JToken 'QuickJSON.JToken'))  
+`othertoken` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
 JToken to store in array 
   
   
@@ -83,7 +83,7 @@ public QuickJSON.JToken this[int element] { get; set; }
 `element` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 ##### Property Value
-[JToken](QuickJSON.JToken 'QuickJSON.JToken'))
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 ##### Exceptions
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
 If indexer is out of range  
@@ -103,7 +103,7 @@ public override QuickJSON.JToken this[object key] { get; set; }
 `key` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
   
 ##### Property Value
-[JToken](QuickJSON.JToken 'QuickJSON.JToken'))
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 ##### Exceptions
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
 If indexer is out of range on set  
@@ -123,7 +123,7 @@ public void Add(QuickJSON.JToken o);
 ```
 ##### Parameters
 <a name='QuickJSON_JArray_Add(QuickJSON_JToken)_o'></a>
-`o` [JToken](QuickJSON.JToken 'QuickJSON.JToken'))  
+`o` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
   
   
 <a name='QuickJSON_JArray_AddRange(System_Collections_Generic_IEnumerable_QuickJSON_JToken_)'></a>
@@ -177,7 +177,7 @@ Type to convert the value to
 `predicate` [System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[JToken](QuickJSON_JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')  
   
 ##### Returns
-[T](QuickJSON.JArray#QuickJSON.JArray.Find.T.(System.Predicate.QuickJSON.JToken.).T 'QuickJSON.JArray.Find&lt;T&gt;(System.Predicate&lt;QuickJSON.JToken&gt;)).T')  
+[T](QuickJSON.JArray#QuickJSON.JArray.Find.T.(System.Predicate.QuickJSON.JToken.).T 'QuickJSON.JArray.Find&lt;T&gt;(System.Predicate&lt;QuickJSON.JToken&gt;).T')  
 ##### Exceptions
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')  
 If JToken is not compatible with conversion.  
@@ -195,7 +195,7 @@ public QuickJSON.JToken Find(System.Predicate<QuickJSON.JToken> predicate);
 `predicate` [System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[JToken](QuickJSON_JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')  
   
 ##### Returns
-[JToken](QuickJSON.JToken 'QuickJSON.JToken'))  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JArray_First()'></a>
 ***
@@ -205,7 +205,7 @@ Get the first JToken
 public override QuickJSON.JToken First();
 ```
 ##### Returns
-[JToken](QuickJSON.JToken 'QuickJSON.JToken'))  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')  
 ##### Exceptions
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
 If no items are present  
@@ -219,7 +219,7 @@ Get the first JToken or null if no elements are in the list
 public override QuickJSON.JToken FirstOrDefault();
 ```
 ##### Returns
-[JToken](QuickJSON.JToken 'QuickJSON.JToken'))  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JArray_Int()'></a>
 ***
@@ -243,7 +243,7 @@ Get the last JToken
 public override QuickJSON.JToken Last();
 ```
 ##### Returns
-[JToken](QuickJSON.JToken 'QuickJSON.JToken'))  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')  
 ##### Exceptions
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
 If no items are present  
@@ -257,7 +257,7 @@ Get the last JToken or null if no elements are in the list
 public override QuickJSON.JToken LastOrDefault();
 ```
 ##### Returns
-[JToken](QuickJSON.JToken 'QuickJSON.JToken'))  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JArray_Long()'></a>
 ***
@@ -286,14 +286,14 @@ public static QuickJSON.JArray Parse(string text, QuickJSON.JToken.ParseOptions 
 Text to parse
   
 <a name='QuickJSON_JArray_Parse(string_QuickJSON_JToken_ParseOptions)_flags'></a>
-`flags` [ParseOptions](QuickJSON.JToken#QuickJSON.JToken.ParseOptions 'QuickJSON.JToken.ParseOptions'))  
+`flags` [ParseOptions](QuickJSON.JToken#QuickJSON.JToken.ParseOptions 'QuickJSON.JToken.ParseOptions')  
 Parsing flags, default None
   
 ##### Returns
-[JArray](QuickJSON.JArray 'QuickJSON.JArray'))  
+[JArray](QuickJSON.JArray 'QuickJSON.JArray')  
 JArray or null if parse fails or does not return a JArray
 ##### Exceptions
-[JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException'))  
+[JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException')  
 Thrown on error if parse flags indicate exception required. Error will be in exception error value  
            
   
@@ -314,14 +314,14 @@ Text to parse
 Null if no error, else error string
   
 <a name='QuickJSON_JArray_Parse(string_string_QuickJSON_JToken_ParseOptions)_flags'></a>
-`flags` [ParseOptions](QuickJSON.JToken#QuickJSON.JToken.ParseOptions 'QuickJSON.JToken.ParseOptions'))  
+`flags` [ParseOptions](QuickJSON.JToken#QuickJSON.JToken.ParseOptions 'QuickJSON.JToken.ParseOptions')  
 Parsing flags
   
 ##### Returns
-[JArray](QuickJSON.JArray 'QuickJSON.JArray'))  
+[JArray](QuickJSON.JArray 'QuickJSON.JArray')  
 JArray or null if parse fails or does not return a JArray
 ##### Exceptions
-[JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException'))  
+[JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException')  
 Thrown on error if parse flags indicate exception required. Error will be in exception Error value  
            
   
@@ -339,10 +339,10 @@ public static QuickJSON.JArray ParseThrowCommaEOL(string text);
 Text to parse
   
 ##### Returns
-[JArray](QuickJSON.JArray 'QuickJSON.JArray'))  
+[JArray](QuickJSON.JArray 'QuickJSON.JArray')  
 JArray
 ##### Exceptions
-[JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException'))  
+[JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException')  
 Thrown on error. Error will be in exception Error value  
            
   
@@ -405,7 +405,7 @@ public bool TryGetValue(int index, out QuickJSON.JToken token);
 Index of item
   
 <a name='QuickJSON_JArray_TryGetValue(int_QuickJSON_JToken)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken'))  
+`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
 Where to store the found JToken
   
 ##### Returns
