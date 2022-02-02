@@ -1420,6 +1420,8 @@ Thrown if used on an non indexed object
 Implements [GetEnumerator()](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.IEnumerable.GetEnumerator 'System.Collections.IEnumerable.GetEnumerator')  
   
 
+***
+# Classes
 | Classes | |
 | :--- | :--- |
 | [JToken.JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException') | Exception Class for JSON Parsers. Holds Error string<br/> |

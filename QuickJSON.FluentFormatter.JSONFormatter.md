@@ -337,6 +337,8 @@ Thrown if adding to an object because of no property name or if first element ad
             
   
 
+***
+# Classes
 | Classes | |
 | :--- | :--- |
 | [JSONFormatter.FormatterException](QuickJSON_FluentFormatter_JSONFormatter_FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException') | QuickJSONFormatter Error exception |

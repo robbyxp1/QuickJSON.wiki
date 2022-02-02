@@ -5,6 +5,8 @@
 ### QuickJSON Namespace
 This namespace contains the Quick JSON parser  
 
+***
+# Classes
 | Classes | |
 | :--- | :--- |
 | [JArray](QuickJSON_JArray 'QuickJSON.JArray') | JSON Array object, holding a ordered list of JTokens<br/> |
@@ -19,6 +21,8 @@ This namespace contains the Quick JSON parser
 ***
 ### QuickJSON.FluentFormatter Namespace
 
+***
+# Classes
 | Classes | |
 | :--- | :--- |
 | [JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter') | Quick formatter using Fluent syntax, quick and easy way to make a JSON string<br/> |
