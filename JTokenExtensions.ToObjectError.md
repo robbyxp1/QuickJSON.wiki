@@ -1,5 +1,5 @@
-﻿##### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
-#### [QuickJSON](QuickJSON-Class-List#QuickJSON 'QuickJSON').[JTokenExtensions](QuickJSON_JTokenExtensions 'QuickJSON.JTokenExtensions')
+﻿##### [QuickJSON](Class-List 'QuickJSON-Class-List')
+#### [QuickJSON](Class-List#QuickJSON 'QuickJSON').[JTokenExtensions](QuickJSON_JTokenExtensions 'QuickJSON.JTokenExtensions')
 ***
 ### JTokenExtensions.ToObjectError Class
 Class to hold an conversion error 

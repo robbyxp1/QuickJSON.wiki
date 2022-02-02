@@ -1,5 +1,5 @@
-﻿##### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
-#### [QuickJSON](QuickJSON-Class-List#QuickJSON 'QuickJSON')
+﻿##### [QuickJSON](Class-List 'QuickJSON-Class-List')
+#### [QuickJSON](Class-List#QuickJSON 'QuickJSON')
 ***
 ### JTokenExtensionsGet Class
 Extension class helpers for getting safely information from JTokens.   

@@ -1,5 +1,5 @@
-﻿##### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
-#### [QuickJSON](QuickJSON-Class-List#QuickJSON 'QuickJSON')
+﻿##### [QuickJSON](Class-List 'QuickJSON-Class-List')
+#### [QuickJSON](Class-List#QuickJSON 'QuickJSON')
 ***
 ### JsonNameAttribute Class
 Name attribute. Attach to an member of a class to indicate an alternate name to use in the JSON structure from its c# name.  

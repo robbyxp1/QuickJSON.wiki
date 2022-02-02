@@ -1,5 +1,5 @@
-﻿##### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
-#### [QuickJSON](QuickJSON-Class-List#QuickJSON 'QuickJSON')
+﻿##### [QuickJSON](Class-List 'QuickJSON-Class-List')
+#### [QuickJSON](Class-List#QuickJSON 'QuickJSON')
 ***
 ### JObject Class
 Json Object filter - allows a clone of an object with filtering  

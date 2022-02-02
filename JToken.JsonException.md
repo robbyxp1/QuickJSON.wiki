@@ -1,5 +1,5 @@
-﻿##### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
-#### [QuickJSON](QuickJSON-Class-List#QuickJSON 'QuickJSON').[JToken](QuickJSON_JToken 'QuickJSON.JToken')
+﻿##### [QuickJSON](Class-List 'QuickJSON-Class-List')
+#### [QuickJSON](Class-List#QuickJSON 'QuickJSON').[JToken](QuickJSON_JToken 'QuickJSON.JToken')
 ***
 ### JToken.JsonException Class
 Exception Class for JSON Parsers. Holds Error string  

@@ -1,5 +1,5 @@
-﻿##### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
-#### [QuickJSON](QuickJSON-Class-List#QuickJSON 'QuickJSON').[JToken](QuickJSON_JToken 'QuickJSON.JToken')
+﻿##### [QuickJSON](Class-List 'QuickJSON-Class-List')
+#### [QuickJSON](Class-List#QuickJSON 'QuickJSON').[JToken](QuickJSON_JToken 'QuickJSON.JToken')
 ***
 ### JToken.TokenException Class
 Exception when the token reader fails 
