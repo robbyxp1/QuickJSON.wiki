@@ -10,7 +10,7 @@ This namespace contains the Quick JSON parser
 | Classes | |
 | :--- | :--- |
 | [JArray](JArray 'QuickJSON.JArray') | JSON Array object, holding a ordered list of JTokens<br/> |
-| [JObject](JObject 'QuickJSON.JObject') | Json Object filter - allows a clone of an object with filtering<br/> |
+| [JObject](JObject 'QuickJSON.JObject') | JSON Object, holding a list of JSON JTokens referenced by property names<br/> |
 | [JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter') | Quick formatter using Fluent syntax, quick and easy way to make a JSON string<br/> |
 | [JsonIgnoreAttribute](JsonIgnoreAttribute 'QuickJSON.JsonIgnoreAttribute') | Ignore attribute. Attach to an member of a class to say don't serialise this item<br/>Applicable to FromObject and ToObject<br/> |
 | [JsonNameAttribute](JsonNameAttribute 'QuickJSON.JsonNameAttribute') | Name attribute. Attach to an member of a class to indicate an alternate name to use in the JSON structure from its c# name.<br/>Applicable to FromObject and ToObject.  ToObject supports multiple names (any name in JSON will match this entry), FromObject only one.<br/> |

@@ -2,7 +2,7 @@
 #### [QuickJSON](Class-List#QuickJSON 'QuickJSON')
 ***
 ### JObject Class
-Json Object filter - allows a clone of an object with filtering  
+JSON Object, holding a list of JSON JTokens referenced by property names  
 ```csharp
 public class JObject : QuickJSON.JToken,
 System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<string, QuickJSON.JToken>>,
