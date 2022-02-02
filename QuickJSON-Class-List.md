@@ -21,5 +21,5 @@ This namespace contains the Quick JSON parser
 
 | Classes | |
 | :--- | :--- |
-| [QuickJSONFormatter](QuickJSON_FluentFormatter_QuickJSONFormatter 'QuickJSON.FluentFormatter.QuickJSONFormatter') | Quick formatter using Fluent syntax, quick and easy way to make a JSON string<br/> |
+| [JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter') | Quick formatter using Fluent syntax, quick and easy way to make a JSON string<br/> |
   

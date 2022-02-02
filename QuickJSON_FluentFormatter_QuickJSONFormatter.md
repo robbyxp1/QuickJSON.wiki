@@ -1,7 +1,7 @@
 ﻿##### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
-#### [QuickJSON.FluentFormatter](QuickJSON-Class-List#QuickJSON_FluentFormatter 'QuickJSON.FluentFormatter')
+##### [QuickJSON.FluentFormatter](QuickJSON-Class-List#QuickJSON_FluentFormatter 'QuickJSON.FluentFormatter')
 ***
-### QuickJSONFormatter Class
+#### QuickJSONFormatter Class
 Quick formatter using Fluent syntax, quick and easy way to make a JSON string  
 ```csharp
 public class QuickJSONFormatter
@@ -12,7 +12,7 @@ Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.O
 # Constructors
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_QuickJSONFormatter()'></a>
 ***
-### QuickJSONFormatter.QuickJSONFormatter() Constructor
+#### QuickJSONFormatter.QuickJSONFormatter() Constructor
 Constructor 
 ```csharp
 public QuickJSONFormatter();
@@ -22,7 +22,7 @@ public QuickJSONFormatter();
 # Methods
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_Array(string)'></a>
 ***
-### QuickJSONFormatter.Array(string) Method
+#### QuickJSONFormatter.Array(string) Method
 Start an array with optional property name
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter Array(string name);
@@ -36,7 +36,7 @@ public QuickJSON.FluentFormatter.QuickJSONFormatter Array(string name);
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_Close(int)'></a>
 ***
-### QuickJSONFormatter.Close(int) Method
+#### QuickJSONFormatter.Close(int) Method
 Close the current array, object. Can close multiple levels if depth>0 
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter Close(int depth=1);
@@ -50,7 +50,7 @@ public QuickJSON.FluentFormatter.QuickJSONFormatter Close(int depth=1);
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_Get()'></a>
 ***
-### QuickJSONFormatter.Get() Method
+#### QuickJSONFormatter.Get() Method
 Close the JSON stream and return the JSON string representation
 ```csharp
 public string Get();
@@ -60,7 +60,7 @@ public string Get();
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_LF()'></a>
 ***
-### QuickJSONFormatter.LF() Method
+#### QuickJSONFormatter.LF() Method
 Format the JSON output with a LF at this point 
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter LF();
@@ -70,7 +70,7 @@ public QuickJSON.FluentFormatter.QuickJSONFormatter LF();
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_Object()'></a>
 ***
-### QuickJSONFormatter.Object() Method
+#### QuickJSONFormatter.Object() Method
 Start an unnamed object (at start or in array) 
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter Object();
@@ -80,7 +80,7 @@ public QuickJSON.FluentFormatter.QuickJSONFormatter Object();
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_Object(string)'></a>
 ***
-### QuickJSONFormatter.Object(string) Method
+#### QuickJSONFormatter.Object(string) Method
 Start an object with property name 
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter Object(string name);
@@ -94,7 +94,7 @@ public QuickJSON.FluentFormatter.QuickJSONFormatter Object(string name);
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_ToString()'></a>
 ***
-### QuickJSONFormatter.ToString() Method
+#### QuickJSONFormatter.ToString() Method
 Close the JSON stream and return the JSON string representation
 ```csharp
 public override string ToString();
@@ -104,7 +104,7 @@ public override string ToString();
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_V(bool)'></a>
 ***
-### QuickJSONFormatter.V(bool) Method
+#### QuickJSONFormatter.V(bool) Method
 Add an array element with bool value
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter V(bool value);
@@ -118,7 +118,7 @@ public QuickJSON.FluentFormatter.QuickJSONFormatter V(bool value);
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_V(double)'></a>
 ***
-### QuickJSONFormatter.V(double) Method
+#### QuickJSONFormatter.V(double) Method
 Add an array element with a double value
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter V(double value);
@@ -132,7 +132,7 @@ public QuickJSON.FluentFormatter.QuickJSONFormatter V(double value);
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_V(int)'></a>
 ***
-### QuickJSONFormatter.V(int) Method
+#### QuickJSONFormatter.V(int) Method
 Add an array element with int value
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter V(int value);
@@ -146,7 +146,7 @@ public QuickJSON.FluentFormatter.QuickJSONFormatter V(int value);
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_V(long)'></a>
 ***
-### QuickJSONFormatter.V(long) Method
+#### QuickJSONFormatter.V(long) Method
 Add an array element with long value
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter V(long value);
@@ -160,7 +160,7 @@ public QuickJSON.FluentFormatter.QuickJSONFormatter V(long value);
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_V(string)'></a>
 ***
-### QuickJSONFormatter.V(string) Method
+#### QuickJSONFormatter.V(string) Method
 Add an array element with string data
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter V(string data);
@@ -174,7 +174,7 @@ public QuickJSON.FluentFormatter.QuickJSONFormatter V(string data);
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_V(string_bool)'></a>
 ***
-### QuickJSONFormatter.V(string, bool) Method
+#### QuickJSONFormatter.V(string, bool) Method
 Add a property called name with bool value
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter V(string name, bool value);
@@ -191,7 +191,7 @@ public QuickJSON.FluentFormatter.QuickJSONFormatter V(string name, bool value);
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_V(string_double)'></a>
 ***
-### QuickJSONFormatter.V(string, double) Method
+#### QuickJSONFormatter.V(string, double) Method
 Add a property called name with a double value
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter V(string name, double value);
@@ -208,7 +208,7 @@ public QuickJSON.FluentFormatter.QuickJSONFormatter V(string name, double value)
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_V(string_int)'></a>
 ***
-### QuickJSONFormatter.V(string, int) Method
+#### QuickJSONFormatter.V(string, int) Method
 Add a property called name with int value
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter V(string name, int value);
@@ -225,7 +225,7 @@ public QuickJSON.FluentFormatter.QuickJSONFormatter V(string name, int value);
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_V(string_long)'></a>
 ***
-### QuickJSONFormatter.V(string, long) Method
+#### QuickJSONFormatter.V(string, long) Method
 Add a property called name with long value
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter V(string name, long value);
@@ -242,7 +242,7 @@ public QuickJSON.FluentFormatter.QuickJSONFormatter V(string name, long value);
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_V(string_string)'></a>
 ***
-### QuickJSONFormatter.V(string, string) Method
+#### QuickJSONFormatter.V(string, string) Method
 Add a property called name with string data
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter V(string name, string data);
@@ -259,7 +259,7 @@ public QuickJSON.FluentFormatter.QuickJSONFormatter V(string name, string data);
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_V(string_System_DateTime)'></a>
 ***
-### QuickJSONFormatter.V(string, DateTime) Method
+#### QuickJSONFormatter.V(string, DateTime) Method
 Add a property called name with a DateTime value formatted in Zulu time
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter V(string name, System.DateTime value);
@@ -276,7 +276,7 @@ public QuickJSON.FluentFormatter.QuickJSONFormatter V(string name, System.DateTi
   
 <a name='QuickJSON_FluentFormatter_QuickJSONFormatter_V(System_DateTime)'></a>
 ***
-### QuickJSONFormatter.V(DateTime) Method
+#### QuickJSONFormatter.V(DateTime) Method
 Add an array element with a DateTime value formatted in Zulu time
 ```csharp
 public QuickJSON.FluentFormatter.QuickJSONFormatter V(System.DateTime value);
