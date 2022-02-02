@@ -36,7 +36,7 @@ Ignore any errors in type between the JToken type and the member type.
 Check custom attribute JsonNameAttribute and JsonIgnoreAttribute.  Setting this false improved performance
   
 ##### Returns
-[T](QuickJSON_JTokenExtensions#QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_bool)_T 'QuickJSON.JTokenExtensions.ToObject&lt;T&gt;(QuickJSON.JToken, bool, bool).T')  
+[T](QuickJSON.JTokenExtensions#QuickJSON.JTokenExtensions.ToObject.T.(QuickJSON.JToken.bool.bool).T 'QuickJSON.JTokenExtensions.ToObject&lt;T&gt;(QuickJSON.JToken, bool, bool)
 New object T containing fields filled by JToken, or default(T) (null) on error. 
   
 <a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object)'></a>
@@ -134,7 +134,7 @@ Convert to this type
 JToken to convert from
   
 ##### Returns
-[T](QuickJSON_JTokenExtensions#QuickJSON_JTokenExtensions_ToObjectQ_T_(QuickJSON_JToken)_T 'QuickJSON.JTokenExtensions.ToObjectQ&lt;T&gt;(QuickJSON.JToken).T')  
+[T](QuickJSON.JTokenExtensions#QuickJSON.JTokenExtensions.ToObjectQ.T.(QuickJSON.JToken).T 'QuickJSON.JTokenExtensions.ToObjectQ&lt;T&gt;(QuickJSON.JToken)
 New object T containing fields filled by JToken, or default(T) on error
   
 

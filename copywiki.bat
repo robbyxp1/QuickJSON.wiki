@@ -1,3 +1,3 @@
 copy \code\QuickJSON\QuickJSON\bin\mddoc .
-eddtest mddoc . Quick*
+rem eddtest mddoc . Quick*
 

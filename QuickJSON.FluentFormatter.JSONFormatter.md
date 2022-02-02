@@ -44,9 +44,9 @@ public QuickJSON.FluentFormatter.JSONFormatter Array(string name=null);
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 ##### Returns
-[JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')  
+[JSONFormatter](QuickJSON.FluentFormatter.JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')
 ##### Exceptions
-[FormatterException](QuickJSON_FluentFormatter_JSONFormatter_FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')  
+[FormatterException](QuickJSON.FluentFormatter.JSONFormatter.FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')
 Thrown if adding to an array or start with a property name, or if adding to an object without a property name  
             
   
@@ -62,7 +62,7 @@ public QuickJSON.FluentFormatter.JSONFormatter Close(int depth=1);
 `depth` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 ##### Returns
-[JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')  
+[JSONFormatter](QuickJSON.FluentFormatter.JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')
   
 <a name='QuickJSON_FluentFormatter_JSONFormatter_Get()'></a>
 ***
@@ -82,7 +82,7 @@ Format the JSON output with a LF at this point
 public QuickJSON.FluentFormatter.JSONFormatter LF();
 ```
 ##### Returns
-[JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')  
+[JSONFormatter](QuickJSON.FluentFormatter.JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')
   
 <a name='QuickJSON_FluentFormatter_JSONFormatter_Object(string)'></a>
 ***
@@ -96,9 +96,9 @@ public QuickJSON.FluentFormatter.JSONFormatter Object(string name=null);
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 ##### Returns
-[JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')  
+[JSONFormatter](QuickJSON.FluentFormatter.JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')
 ##### Exceptions
-[FormatterException](QuickJSON_FluentFormatter_JSONFormatter_FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')  
+[FormatterException](QuickJSON.FluentFormatter.JSONFormatter.FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')
 Thrown if adding to an array or start with a property name, or if adding to an object without a property name  
             
   
@@ -114,9 +114,9 @@ public QuickJSON.FluentFormatter.JSONFormatter V(bool value);
 `value` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 ##### Returns
-[JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')  
+[JSONFormatter](QuickJSON.FluentFormatter.JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')
 ##### Exceptions
-[FormatterException](QuickJSON_FluentFormatter_JSONFormatter_FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')  
+[FormatterException](QuickJSON.FluentFormatter.JSONFormatter.FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')
 Thrown if adding to an object because of no property name or if first element added  
             
   
@@ -132,9 +132,9 @@ public QuickJSON.FluentFormatter.JSONFormatter V(double value);
 `value` [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')  
   
 ##### Returns
-[JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')  
+[JSONFormatter](QuickJSON.FluentFormatter.JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')
 ##### Exceptions
-[FormatterException](QuickJSON_FluentFormatter_JSONFormatter_FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')  
+[FormatterException](QuickJSON.FluentFormatter.JSONFormatter.FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')
 Thrown if adding to an object because of no property name or if first element added  
             
   
@@ -150,9 +150,9 @@ public QuickJSON.FluentFormatter.JSONFormatter V(int value);
 `value` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 ##### Returns
-[JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')  
+[JSONFormatter](QuickJSON.FluentFormatter.JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')
 ##### Exceptions
-[FormatterException](QuickJSON_FluentFormatter_JSONFormatter_FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')  
+[FormatterException](QuickJSON.FluentFormatter.JSONFormatter.FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')
 Thrown if adding to an object because of no property name or if first element added  
             
   
@@ -168,9 +168,9 @@ public QuickJSON.FluentFormatter.JSONFormatter V(long value);
 `value` [System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')  
   
 ##### Returns
-[JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')  
+[JSONFormatter](QuickJSON.FluentFormatter.JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')
 ##### Exceptions
-[FormatterException](QuickJSON_FluentFormatter_JSONFormatter_FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')  
+[FormatterException](QuickJSON.FluentFormatter.JSONFormatter.FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')
 Thrown if adding to an object because of no property name or if first element added  
             
   
@@ -186,9 +186,9 @@ public QuickJSON.FluentFormatter.JSONFormatter V(string data);
 `data` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 ##### Returns
-[JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')  
+[JSONFormatter](QuickJSON.FluentFormatter.JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')
 ##### Exceptions
-[FormatterException](QuickJSON_FluentFormatter_JSONFormatter_FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')  
+[FormatterException](QuickJSON.FluentFormatter.JSONFormatter.FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')
 Thrown if adding to an object because of no property name or if first element added  
             
   
@@ -207,9 +207,9 @@ public QuickJSON.FluentFormatter.JSONFormatter V(string name, bool value);
 `value` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 ##### Returns
-[JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')  
+[JSONFormatter](QuickJSON.FluentFormatter.JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')
 ##### Exceptions
-[FormatterException](QuickJSON_FluentFormatter_JSONFormatter_FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')  
+[FormatterException](QuickJSON.FluentFormatter.JSONFormatter.FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')
 Thrown if adding to an array or start with a property name  
             
   
@@ -228,9 +228,9 @@ public QuickJSON.FluentFormatter.JSONFormatter V(string name, double value);
 `value` [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')  
   
 ##### Returns
-[JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')  
+[JSONFormatter](QuickJSON.FluentFormatter.JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')
 ##### Exceptions
-[FormatterException](QuickJSON_FluentFormatter_JSONFormatter_FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')  
+[FormatterException](QuickJSON.FluentFormatter.JSONFormatter.FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')
 Thrown if adding to an array or start with a property name  
             
   
@@ -249,9 +249,9 @@ public QuickJSON.FluentFormatter.JSONFormatter V(string name, int value);
 `value` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 ##### Returns
-[JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')  
+[JSONFormatter](QuickJSON.FluentFormatter.JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')
 ##### Exceptions
-[FormatterException](QuickJSON_FluentFormatter_JSONFormatter_FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')  
+[FormatterException](QuickJSON.FluentFormatter.JSONFormatter.FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')
 Thrown if adding to an array with a property name or if first element added  
             
   
@@ -270,9 +270,9 @@ public QuickJSON.FluentFormatter.JSONFormatter V(string name, long value);
 `value` [System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')  
   
 ##### Returns
-[JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')  
+[JSONFormatter](QuickJSON.FluentFormatter.JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')
 ##### Exceptions
-[FormatterException](QuickJSON_FluentFormatter_JSONFormatter_FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')  
+[FormatterException](QuickJSON.FluentFormatter.JSONFormatter.FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')
 Thrown if adding to an array or start with a property name  
             
   
@@ -291,9 +291,9 @@ public QuickJSON.FluentFormatter.JSONFormatter V(string name, string data);
 `data` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 ##### Returns
-[JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')  
+[JSONFormatter](QuickJSON.FluentFormatter.JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')
 ##### Exceptions
-[FormatterException](QuickJSON_FluentFormatter_JSONFormatter_FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')  
+[FormatterException](QuickJSON.FluentFormatter.JSONFormatter.FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')
 Thrown if adding to an array or start with a property name  
             
   
@@ -312,9 +312,9 @@ public QuickJSON.FluentFormatter.JSONFormatter V(string name, System.DateTime va
 `value` [System.DateTime](https://docs.microsoft.com/en-us/dotnet/api/System.DateTime 'System.DateTime')  
   
 ##### Returns
-[JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')  
+[JSONFormatter](QuickJSON.FluentFormatter.JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')
 ##### Exceptions
-[FormatterException](QuickJSON_FluentFormatter_JSONFormatter_FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')  
+[FormatterException](QuickJSON.FluentFormatter.JSONFormatter.FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')
 Thrown if adding to an array or start with a property name  
             
   
@@ -330,9 +330,9 @@ public QuickJSON.FluentFormatter.JSONFormatter V(System.DateTime value);
 `value` [System.DateTime](https://docs.microsoft.com/en-us/dotnet/api/System.DateTime 'System.DateTime')  
   
 ##### Returns
-[JSONFormatter](QuickJSON_FluentFormatter_JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')  
+[JSONFormatter](QuickJSON.FluentFormatter.JSONFormatter 'QuickJSON.FluentFormatter.JSONFormatter')
 ##### Exceptions
-[FormatterException](QuickJSON_FluentFormatter_JSONFormatter_FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')  
+[FormatterException](QuickJSON.FluentFormatter.JSONFormatter.FormatterException 'QuickJSON.FluentFormatter.JSONFormatter.FormatterException')
 Thrown if adding to an object because of no property name or if first element added  
             
   

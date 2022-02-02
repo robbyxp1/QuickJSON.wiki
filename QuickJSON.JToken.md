@@ -242,7 +242,7 @@ public virtual QuickJSON.JToken this[object key] { get; set; }
 `key` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
   
 ##### Property Value
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 ##### Exceptions
 [System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
 Thrown if used on an non indexed object  
@@ -262,7 +262,7 @@ The JToken type
 public QuickJSON.JToken.TType TokenType { get; set; }
 ```
 ##### Property Value
-[TType](QuickJSON_JToken#QuickJSON_JToken_TType 'QuickJSON.JToken.TType')
+[TType](QuickJSON.JToken#QuickJSON.JToken.TType 'QuickJSON.JToken.TType')
   
 <a name='QuickJSON_JToken_Value'></a>
 ***
@@ -296,7 +296,7 @@ Return a copy of this JToken
 public QuickJSON.JToken Clone();
 ```
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_CreateToken(object_bool)'></a>
 ***
@@ -320,7 +320,7 @@ Object to make token from
 True to except on error, else return null 
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_DeepEquals(QuickJSON_JToken)'></a>
 ***
@@ -368,7 +368,7 @@ Get the first JToken
 public virtual QuickJSON.JToken First();
 ```
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 ##### Exceptions
 [System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
 Thrown if used on an non indexed object  
@@ -385,7 +385,7 @@ Get the first JToken or null if no elements are in the list
 public virtual QuickJSON.JToken FirstOrDefault();
 ```
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 ##### Exceptions
 [System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
 Thrown if used on an non indexed object  
@@ -406,7 +406,7 @@ public static QuickJSON.JToken FromObject(object obj);
 Object to convert from
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 JToken tree
   
 <a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags)'></a>
@@ -438,7 +438,7 @@ Maximum depth to recurse through the objects heirarchy
 Member search flags, to select what types of members are serialised
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 Null if can't convert (error detected) or JToken tree
   
 <a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags)'></a>
@@ -470,7 +470,7 @@ Maximum depth to recurse through the objects heirarchy
 Member search flags, to select what types of members are serialised
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 JToken error type if can't convert (check with IsInError, value has error reason) or JToken tree
   
 <a name='QuickJSON_JToken_GetEnumerator()'></a>
@@ -496,7 +496,7 @@ Get the last JToken
 public virtual QuickJSON.JToken Last();
 ```
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 ##### Exceptions
 [System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
 Thrown if used on an non indexed object  
@@ -513,7 +513,7 @@ Get the last JToken or null if no elements are in the list
 public virtual QuickJSON.JToken LastOrDefault();
 ```
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 ##### Exceptions
 [System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
 Thrown if used on an non indexed object  
@@ -543,7 +543,7 @@ Creates a Null JToken
 public static QuickJSON.JToken Null();
 ```
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_Parse(QuickJSON_Utils_IStringParserQuick_string_QuickJSON_JToken_ParseOptions_char___int)'></a>
 ***
@@ -574,10 +574,10 @@ Buffer to store JSON elements in
 Maximum depth of objects allowed in JSON
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 JToken tree or null on error
 ##### Exceptions
-[JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
+[JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException')
 On error, and flags indicate throw on error, exception is thrown with the exception holding the reason
   
 <a name='QuickJSON_JToken_Parse(QuickJSON_Utils_IStringParserQuick_string_QuickJSON_JToken_ParseOptions_int_int)'></a>
@@ -609,10 +609,10 @@ Maximum length of a JSON element
 Maximum depth of objects allowed in JSON
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 JToken tree or null on error
 ##### Exceptions
-[JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
+[JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException')
 On error, and flags indicate throw on error, exception is thrown with the exception holding the reason
   
 <a name='QuickJSON_JToken_Parse(string_QuickJSON_JToken_ParseOptions)'></a>
@@ -632,10 +632,10 @@ Text to parse
 Parser flags
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 Null on error, or JToken tree
 ##### Exceptions
-[JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
+[JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException')
 On error, and flags indicate throw on error, exception is thrown with the exception holding the reason
   
 <a name='QuickJSON_JToken_Parse(string_string_QuickJSON_JToken_ParseOptions)'></a>
@@ -659,10 +659,10 @@ Null on success, or error text
 Parser flags
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 JToken tree or null on error
 ##### Exceptions
-[JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
+[JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException')
 On error, and flags indicate throw on error, exception is thrown with the exception holding the reason
   
 <a name='QuickJSON_JToken_Parse(System_IO_TextReader_string_QuickJSON_JToken_ParseOptions_int_int)'></a>
@@ -694,10 +694,10 @@ Text reader chunk buffer size, bigger the better
 Maximum length of a JSON element
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 JToken tree or null on error
 ##### Exceptions
-[JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
+[JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException')
 On error, and flags indicate throw on error, exception is thrown with the exception holding the reason
   
 <a name='QuickJSON_JToken_ParseThrow(string_QuickJSON_JToken_ParseOptions)'></a>
@@ -717,10 +717,10 @@ Text to parse
 Parser flags
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 JToken tree
 ##### Exceptions
-[JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
+[JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException')
 On error exception is thrown with the exception holding the reason
   
 <a name='QuickJSON_JToken_ParseThrowCommaEOL(string)'></a>
@@ -738,10 +738,10 @@ public static QuickJSON.JToken ParseThrowCommaEOL(string text);
 Text to parse
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 JToken tree
 ##### Exceptions
-[JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
+[JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException')
 On error exception is thrown with the exception holding the reason
   
 <a name='QuickJSON_JToken_ParseToken(QuickJSON_Utils_IStringParserQuick_QuickJSON_JToken_ParseOptions_int)'></a>
@@ -770,7 +770,7 @@ Maximum length of a JSON element
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[JToken](QuickJSON_JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 Next token, or Null at end of text
 ##### Exceptions
-[TokenException](QuickJSON_JToken_TokenException 'QuickJSON.JToken.TokenException')  
+[TokenException](QuickJSON.JToken.TokenException 'QuickJSON.JToken.TokenException')
 Exception when token reader fails  
             
   
@@ -800,7 +800,7 @@ Maximum length of a JSON element
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[JToken](QuickJSON_JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 Next token, or Null at end of text
 ##### Exceptions
-[TokenException](QuickJSON_JToken_TokenException 'QuickJSON.JToken.TokenException')  
+[TokenException](QuickJSON.JToken.TokenException 'QuickJSON.JToken.TokenException')
 Exception when token reader fails  
             
   
@@ -830,7 +830,7 @@ Maximum length of a JSON element
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[JToken](QuickJSON_JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 Next token, or Null at end of text
 ##### Exceptions
-[TokenException](QuickJSON_JToken_TokenException 'QuickJSON.JToken.TokenException')  
+[TokenException](QuickJSON.JToken.TokenException 'QuickJSON.JToken.TokenException')
 Exception when token reader fails  
             
   
@@ -1204,7 +1204,7 @@ public static QuickJSON.JToken implicit operator JToken(bool v);
 `v` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_op_ImplicitQuickJSON_JToken(byte)'></a>
 ***
@@ -1218,7 +1218,7 @@ public static QuickJSON.JToken implicit operator JToken(byte v);
 `v` [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')  
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_op_ImplicitQuickJSON_JToken(char)'></a>
 ***
@@ -1232,7 +1232,7 @@ public static QuickJSON.JToken implicit operator JToken(char v);
 `v` [System.Char](https://docs.microsoft.com/en-us/dotnet/api/System.Char 'System.Char')  
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_op_ImplicitQuickJSON_JToken(decimal)'></a>
 ***
@@ -1246,7 +1246,7 @@ public static QuickJSON.JToken implicit operator JToken(decimal v);
 `v` [System.Decimal](https://docs.microsoft.com/en-us/dotnet/api/System.Decimal 'System.Decimal')  
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_op_ImplicitQuickJSON_JToken(double)'></a>
 ***
@@ -1260,7 +1260,7 @@ public static QuickJSON.JToken implicit operator JToken(double v);
 `v` [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')  
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_op_ImplicitQuickJSON_JToken(float)'></a>
 ***
@@ -1274,7 +1274,7 @@ public static QuickJSON.JToken implicit operator JToken(float v);
 `v` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_op_ImplicitQuickJSON_JToken(int)'></a>
 ***
@@ -1288,7 +1288,7 @@ public static QuickJSON.JToken implicit operator JToken(int v);
 `v` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_op_ImplicitQuickJSON_JToken(long)'></a>
 ***
@@ -1302,7 +1302,7 @@ public static QuickJSON.JToken implicit operator JToken(long v);
 `v` [System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')  
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_op_ImplicitQuickJSON_JToken(sbyte)'></a>
 ***
@@ -1316,7 +1316,7 @@ public static QuickJSON.JToken implicit operator JToken(sbyte v);
 `v` [System.SByte](https://docs.microsoft.com/en-us/dotnet/api/System.SByte 'System.SByte')  
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_op_ImplicitQuickJSON_JToken(short)'></a>
 ***
@@ -1330,7 +1330,7 @@ public static QuickJSON.JToken implicit operator JToken(short v);
 `v` [System.Int16](https://docs.microsoft.com/en-us/dotnet/api/System.Int16 'System.Int16')  
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_op_ImplicitQuickJSON_JToken(string)'></a>
 ***
@@ -1344,7 +1344,7 @@ public static QuickJSON.JToken implicit operator JToken(string v);
 `v` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_op_ImplicitQuickJSON_JToken(System_DateTime)'></a>
 ***
@@ -1360,7 +1360,7 @@ public static QuickJSON.JToken implicit operator JToken(System.DateTime v);
 `v` [System.DateTime](https://docs.microsoft.com/en-us/dotnet/api/System.DateTime 'System.DateTime')  
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_op_ImplicitQuickJSON_JToken(uint)'></a>
 ***
@@ -1374,7 +1374,7 @@ public static QuickJSON.JToken implicit operator JToken(uint v);
 `v` [System.UInt32](https://docs.microsoft.com/en-us/dotnet/api/System.UInt32 'System.UInt32')  
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_op_ImplicitQuickJSON_JToken(ulong)'></a>
 ***
@@ -1388,7 +1388,7 @@ public static QuickJSON.JToken implicit operator JToken(ulong v);
 `v` [System.UInt64](https://docs.microsoft.com/en-us/dotnet/api/System.UInt64 'System.UInt64')  
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JToken_op_ImplicitQuickJSON_JToken(ushort)'></a>
 ***
@@ -1402,7 +1402,7 @@ public static QuickJSON.JToken implicit operator JToken(ushort v);
 `v` [System.UInt16](https://docs.microsoft.com/en-us/dotnet/api/System.UInt16 'System.UInt16')  
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 #### Explicit Interface Implementations
 <a name='QuickJSON_JToken_System_Collections_IEnumerable_GetEnumerator()'></a>

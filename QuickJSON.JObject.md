@@ -72,7 +72,7 @@ public override QuickJSON.JToken this[object key] { get; set; }
 `key` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
   
 ##### Property Value
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 ##### Exceptions
 [System.InvalidCastException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidCastException 'System.InvalidCastException')  
 If name is not of type string on set  
@@ -92,7 +92,7 @@ public QuickJSON.JToken this[string key] { get; set; }
 `key` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 ##### Property Value
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 ***
 # Methods
@@ -145,7 +145,7 @@ public QuickJSON.JToken Contains(string[] ids);
 `ids` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JObject_Filter(QuickJSON_JObject_string)'></a>
 ***
@@ -185,7 +185,7 @@ A JObject of allowed fields to keep
 path is used to track the object names through the heirachy for diagnostics purposes only. Do not set.
   
 ##### Returns
-[JObject](QuickJSON_JObject 'QuickJSON.JObject')  
+[JObject](QuickJSON.JObject 'QuickJSON.JObject')
 Clone of JToken with allowed fields only
   
 <a name='QuickJSON_JObject_First()'></a>
@@ -196,7 +196,7 @@ Get the first JToken
 public override QuickJSON.JToken First();
 ```
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 ##### Exceptions
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
 If no items are present  
@@ -210,7 +210,7 @@ Get the first JToken or null if no properties are present
 public override QuickJSON.JToken FirstOrDefault();
 ```
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JObject_GetEnumerator()'></a>
 ***
@@ -232,7 +232,7 @@ Get the last JToken
 public override QuickJSON.JToken Last();
 ```
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
 ##### Exceptions
 [System.ArgumentOutOfRangeException](https://docs.microsoft.com/en-us/dotnet/api/System.ArgumentOutOfRangeException 'System.ArgumentOutOfRangeException')  
 If no items are present  
@@ -246,7 +246,7 @@ Get the last JToken or null if no properties are present
 public override QuickJSON.JToken LastOrDefault();
 ```
 ##### Returns
-[JToken](QuickJSON_JToken 'QuickJSON.JToken')  
+[JToken](QuickJSON.JToken 'QuickJSON.JToken')
   
 <a name='QuickJSON_JObject_Parse(string_QuickJSON_JToken_ParseOptions)'></a>
 ***
@@ -265,10 +265,10 @@ Text to parse
 Parsing flags, default None
   
 ##### Returns
-[JObject](QuickJSON_JObject 'QuickJSON.JObject')  
+[JObject](QuickJSON.JObject 'QuickJSON.JObject')
 JObject or null if parse fails or does not return a JObject
 ##### Exceptions
-[JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
+[JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException')
 Thrown on error if parse flags indicate exception required. Error will be in exception Error value.    
            
   
@@ -293,10 +293,10 @@ Null if no error, else error string
 Parsing flags
   
 ##### Returns
-[JObject](QuickJSON_JObject 'QuickJSON.JObject')  
+[JObject](QuickJSON.JObject 'QuickJSON.JObject')
 JObject or null if parse fails or does not return a JObject
 ##### Exceptions
-[JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
+[JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException')
 Thrown on JSON parse error if parse flags indicate exception required. Error will be in exception Error value  
            
   
@@ -314,10 +314,10 @@ public static QuickJSON.JObject ParseThrowCommaEOL(string text);
 Text to parse
   
 ##### Returns
-[JObject](QuickJSON_JObject 'QuickJSON.JObject')  
+[JObject](QuickJSON.JObject 'QuickJSON.JObject')
 JObject or null if parse fails or does not return a JObject
 ##### Exceptions
-[JsonException](QuickJSON_JToken_JsonException 'QuickJSON.JToken.JsonException')  
+[JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException')
 Thrown on error. Error will be in exception Error value.  
            
   
