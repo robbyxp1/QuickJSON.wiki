@@ -20,10 +20,10 @@ public static QuickJSON.JArray Array(this QuickJSON.JToken token);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_Array(QuickJSON_JToken)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 ##### Returns
-[JArray](QuickJSON.JArray 'QuickJSON.JArray')  
+[JArray](JArray 'QuickJSON.JArray')  
   
 <a name='QuickJSON_JTokenExtensionsGet_BigInteger(QuickJSON_JToken_System_Numerics_BigInteger)'></a>
 ***
@@ -34,7 +34,7 @@ public static System.Numerics.BigInteger BigInteger(this QuickJSON.JToken token,
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_BigInteger(QuickJSON_JToken_System_Numerics_BigInteger)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JTokenExtensionsGet_BigInteger(QuickJSON_JToken_System_Numerics_BigInteger)_def'></a>
 `def` [System.Numerics.BigInteger](https://docs.microsoft.com/en-us/dotnet/api/System.Numerics.BigInteger 'System.Numerics.BigInteger')  
@@ -51,7 +51,7 @@ public static bool Bool(this QuickJSON.JToken token, bool def=false);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_Bool(QuickJSON_JToken_bool)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JTokenExtensionsGet_Bool(QuickJSON_JToken_bool)_def'></a>
 `def` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
@@ -68,7 +68,7 @@ public static System.Nullable<bool> BoolNull(this QuickJSON.JToken token);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_BoolNull(QuickJSON_JToken)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 ##### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
@@ -82,7 +82,7 @@ public static System.DateTime DateTime(this QuickJSON.JToken token, System.DateT
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_DateTime(QuickJSON_JToken_System_DateTime_System_Globalization_CultureInfo_System_Globalization_DateTimeStyles)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
 Token to convert. Must be a string. May be null.
   
 <a name='QuickJSON_JTokenExtensionsGet_DateTime(QuickJSON_JToken_System_DateTime_System_Globalization_CultureInfo_System_Globalization_DateTimeStyles)_def'></a>
@@ -110,7 +110,7 @@ public static System.Nullable<System.DateTime> DateTime(this QuickJSON.JToken to
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_DateTime(QuickJSON_JToken_System_Globalization_CultureInfo_System_Globalization_DateTimeStyles)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
 Token to convert. Must be a string. May be null.
   
 <a name='QuickJSON_JTokenExtensionsGet_DateTime(QuickJSON_JToken_System_Globalization_CultureInfo_System_Globalization_DateTimeStyles)_cultureinfo'></a>
@@ -134,7 +134,7 @@ public static System.DateTime DateTimeUTC(this QuickJSON.JToken token);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_DateTimeUTC(QuickJSON_JToken)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
 Token to convert. Must be a string. May be null.
   
 ##### Returns
@@ -150,7 +150,7 @@ public static double Double(this QuickJSON.JToken token, double def=0.0);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_Double(QuickJSON_JToken_double)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JTokenExtensionsGet_Double(QuickJSON_JToken_double)_def'></a>
 `def` [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')  
@@ -167,7 +167,7 @@ public static System.Nullable<double> DoubleNull(this QuickJSON.JToken token);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_DoubleNull(QuickJSON_JToken)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 ##### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
@@ -186,13 +186,13 @@ Enumeration type to use
   
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_Enum_T_(QuickJSON_JToken_T)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JTokenExtensionsGet_Enum_T_(QuickJSON_JToken_T)_def'></a>
-`def` [T](QuickJSON.JTokenExtensionsGet#QuickJSON.JTokenExtensionsGet.Enum.T.(QuickJSON.JToken.T).T 'QuickJSON.JTokenExtensionsGet.Enum&lt;T&gt;(QuickJSON.JToken, T).T')  
+`def` [T](JTokenExtensionsGet#QuickJSON.JTokenExtensionsGet.Enum.T.(QuickJSON.JToken.T).T 'QuickJSON.JTokenExtensionsGet.Enum&lt;T&gt;(QuickJSON.JToken, T).T')  
   
 ##### Returns
-[T](QuickJSON.JTokenExtensionsGet#QuickJSON.JTokenExtensionsGet.Enum.T.(QuickJSON.JToken.T).T 'QuickJSON.JTokenExtensionsGet.Enum&lt;T&gt;(QuickJSON.JToken, T).T')  
+[T](JTokenExtensionsGet#QuickJSON.JTokenExtensionsGet.Enum.T.(QuickJSON.JToken.T).T 'QuickJSON.JTokenExtensionsGet.Enum&lt;T&gt;(QuickJSON.JToken, T).T')  
   
 <a name='QuickJSON_JTokenExtensionsGet_Enumeration_T_(QuickJSON_JToken_T_System_Func_string_string_)'></a>
 ***
@@ -208,11 +208,11 @@ Enumeration type to convert
   
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_Enumeration_T_(QuickJSON_JToken_T_System_Func_string_string_)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
 Token to convert. Must be a string. May be null.
   
 <a name='QuickJSON_JTokenExtensionsGet_Enumeration_T_(QuickJSON_JToken_T_System_Func_string_string_)_def'></a>
-`def` [T](QuickJSON.JTokenExtensionsGet#QuickJSON.JTokenExtensionsGet.Enumeration.T.(QuickJSON.JToken.T.System.Func.string.string.).T 'QuickJSON.JTokenExtensionsGet.Enumeration&lt;T&gt;(QuickJSON.JToken, T, System.Func&lt;string,string&gt;).T')  
+`def` [T](JTokenExtensionsGet#QuickJSON.JTokenExtensionsGet.Enumeration.T.(QuickJSON.JToken.T.System.Func.string.string.).T 'QuickJSON.JTokenExtensionsGet.Enumeration&lt;T&gt;(QuickJSON.JToken, T, System.Func&lt;string,string&gt;).T')  
 Default enumeration value
   
 <a name='QuickJSON_JTokenExtensionsGet_Enumeration_T_(QuickJSON_JToken_T_System_Func_string_string_)_preprocess'></a>
@@ -220,7 +220,7 @@ Default enumeration value
 Function to call to preprocess the string before conversion. May be null
   
 ##### Returns
-[T](QuickJSON.JTokenExtensionsGet#QuickJSON.JTokenExtensionsGet.Enumeration.T.(QuickJSON.JToken.T.System.Func.string.string.).T 'QuickJSON.JTokenExtensionsGet.Enumeration&lt;T&gt;(QuickJSON.JToken, T, System.Func&lt;string,string&gt;).T')  
+[T](JTokenExtensionsGet#QuickJSON.JTokenExtensionsGet.Enumeration.T.(QuickJSON.JToken.T.System.Func.string.string.).T 'QuickJSON.JTokenExtensionsGet.Enumeration&lt;T&gt;(QuickJSON.JToken, T, System.Func&lt;string,string&gt;).T')  
 Enumeration, or def if converstion fails.
   
 <a name='QuickJSON_JTokenExtensionsGet_EnumStr_T_(QuickJSON_JToken_T_bool)'></a>
@@ -238,16 +238,16 @@ Enumeration type to use
   
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_EnumStr_T_(QuickJSON_JToken_T_bool)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JTokenExtensionsGet_EnumStr_T_(QuickJSON_JToken_T_bool)_def'></a>
-`def` [T](QuickJSON.JTokenExtensionsGet#QuickJSON.JTokenExtensionsGet.EnumStr.T.(QuickJSON.JToken.T.bool).T 'QuickJSON.JTokenExtensionsGet.EnumStr&lt;T&gt;(QuickJSON.JToken, T, bool).T')  
+`def` [T](JTokenExtensionsGet#QuickJSON.JTokenExtensionsGet.EnumStr.T.(QuickJSON.JToken.T.bool).T 'QuickJSON.JTokenExtensionsGet.EnumStr&lt;T&gt;(QuickJSON.JToken, T, bool).T')  
   
 <a name='QuickJSON_JTokenExtensionsGet_EnumStr_T_(QuickJSON_JToken_T_bool)_ignorecase'></a>
 `ignorecase` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 ##### Returns
-[T](QuickJSON.JTokenExtensionsGet#QuickJSON.JTokenExtensionsGet.EnumStr.T.(QuickJSON.JToken.T.bool).T 'QuickJSON.JTokenExtensionsGet.EnumStr&lt;T&gt;(QuickJSON.JToken, T, bool).T')  
+[T](JTokenExtensionsGet#QuickJSON.JTokenExtensionsGet.EnumStr.T.(QuickJSON.JToken.T.bool).T 'QuickJSON.JTokenExtensionsGet.EnumStr&lt;T&gt;(QuickJSON.JToken, T, bool).T')  
   
 <a name='QuickJSON_JTokenExtensionsGet_Float(QuickJSON_JToken_float)'></a>
 ***
@@ -258,7 +258,7 @@ public static float Float(this QuickJSON.JToken token, float def=0f);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_Float(QuickJSON_JToken_float)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JTokenExtensionsGet_Float(QuickJSON_JToken_float)_def'></a>
 `def` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
@@ -275,7 +275,7 @@ public static System.Nullable<float> FloatNull(this QuickJSON.JToken token);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_FloatNull(QuickJSON_JToken)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 ##### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
@@ -289,13 +289,13 @@ public static QuickJSON.JToken I(this QuickJSON.JToken token, object id);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_I(QuickJSON_JToken_object)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JTokenExtensionsGet_I(QuickJSON_JToken_object)_id'></a>
 `id` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
   
 ##### Returns
-[JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+[JToken](JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JTokenExtensionsGet_Int(QuickJSON_JToken_int)'></a>
 ***
@@ -306,7 +306,7 @@ public static int Int(this QuickJSON.JToken token, int def=0);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_Int(QuickJSON_JToken_int)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JTokenExtensionsGet_Int(QuickJSON_JToken_int)_def'></a>
 `def` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
@@ -323,7 +323,7 @@ public static System.Nullable<int> IntNull(this QuickJSON.JToken token);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_IntNull(QuickJSON_JToken)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 ##### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
@@ -337,7 +337,7 @@ public static bool IsNull(this QuickJSON.JToken token);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_IsNull(QuickJSON_JToken)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 ##### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
@@ -354,10 +354,10 @@ public static QuickJSON.JToken JSONParse(this string text, QuickJSON.JToken.Pars
 `text` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 <a name='QuickJSON_JTokenExtensionsGet_JSONParse(string_QuickJSON_JToken_ParseOptions)_flags'></a>
-`flags` [ParseOptions](QuickJSON.JToken#QuickJSON.JToken.ParseOptions 'QuickJSON.JToken.ParseOptions')  
+`flags` [ParseOptions](JToken#QuickJSON.JToken.ParseOptions 'QuickJSON.JToken.ParseOptions')  
   
 ##### Returns
-[JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+[JToken](JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JTokenExtensionsGet_JSONParseArray(string_QuickJSON_JToken_ParseOptions)'></a>
 ***
@@ -371,10 +371,10 @@ public static QuickJSON.JArray JSONParseArray(this string text, QuickJSON.JToken
 `text` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 <a name='QuickJSON_JTokenExtensionsGet_JSONParseArray(string_QuickJSON_JToken_ParseOptions)_flags'></a>
-`flags` [ParseOptions](QuickJSON.JToken#QuickJSON.JToken.ParseOptions 'QuickJSON.JToken.ParseOptions')  
+`flags` [ParseOptions](JToken#QuickJSON.JToken.ParseOptions 'QuickJSON.JToken.ParseOptions')  
   
 ##### Returns
-[JArray](QuickJSON.JArray 'QuickJSON.JArray')  
+[JArray](JArray 'QuickJSON.JArray')  
   
 <a name='QuickJSON_JTokenExtensionsGet_JSONParseObject(string_QuickJSON_JToken_ParseOptions)'></a>
 ***
@@ -388,10 +388,10 @@ public static QuickJSON.JObject JSONParseObject(this string text, QuickJSON.JTok
 `text` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 <a name='QuickJSON_JTokenExtensionsGet_JSONParseObject(string_QuickJSON_JToken_ParseOptions)_flags'></a>
-`flags` [ParseOptions](QuickJSON.JToken#QuickJSON.JToken.ParseOptions 'QuickJSON.JToken.ParseOptions')  
+`flags` [ParseOptions](JToken#QuickJSON.JToken.ParseOptions 'QuickJSON.JToken.ParseOptions')  
   
 ##### Returns
-[JObject](QuickJSON.JObject 'QuickJSON.JObject')  
+[JObject](JObject 'QuickJSON.JObject')  
   
 <a name='QuickJSON_JTokenExtensionsGet_Long(QuickJSON_JToken_long)'></a>
 ***
@@ -402,7 +402,7 @@ public static long Long(this QuickJSON.JToken token, long def=0L);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_Long(QuickJSON_JToken_long)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JTokenExtensionsGet_Long(QuickJSON_JToken_long)_def'></a>
 `def` [System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')  
@@ -419,7 +419,7 @@ public static System.Nullable<long> LongNull(this QuickJSON.JToken token);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_LongNull(QuickJSON_JToken)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 ##### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
@@ -433,7 +433,7 @@ public static string MultiStr(this QuickJSON.JObject token, string[] propertynam
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_MultiStr(QuickJSON_JObject_string___string)_token'></a>
-`token` [JObject](QuickJSON.JObject 'QuickJSON.JObject')  
+`token` [JObject](JObject 'QuickJSON.JObject')  
   
 <a name='QuickJSON_JTokenExtensionsGet_MultiStr(QuickJSON_JObject_string___string)_propertynameslist'></a>
 `propertynameslist` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
@@ -453,10 +453,10 @@ public static QuickJSON.JObject Object(this QuickJSON.JToken token);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_Object(QuickJSON_JToken)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 ##### Returns
-[JObject](QuickJSON.JObject 'QuickJSON.JObject')  
+[JObject](JObject 'QuickJSON.JObject')  
   
 <a name='QuickJSON_JTokenExtensionsGet_RemoveObjectFieldsKeyPrefix(QuickJSON_JToken_string)'></a>
 ***
@@ -467,13 +467,13 @@ public static QuickJSON.JObject RemoveObjectFieldsKeyPrefix(this QuickJSON.JToke
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_RemoveObjectFieldsKeyPrefix(QuickJSON_JToken_string)_jo'></a>
-`jo` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`jo` [JToken](JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JTokenExtensionsGet_RemoveObjectFieldsKeyPrefix(QuickJSON_JToken_string)_prefix'></a>
 `prefix` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 ##### Returns
-[JObject](QuickJSON.JObject 'QuickJSON.JObject')  
+[JObject](JObject 'QuickJSON.JObject')  
   
 <a name='QuickJSON_JTokenExtensionsGet_RenameObjectFields(QuickJSON_JToken_string_string_bool)'></a>
 ***
@@ -484,7 +484,7 @@ public static QuickJSON.JObject RenameObjectFields(this QuickJSON.JToken jobject
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_RenameObjectFields(QuickJSON_JToken_string_string_bool)_jobject'></a>
-`jobject` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`jobject` [JToken](JToken 'QuickJSON.JToken')  
 JSON Object
   
 <a name='QuickJSON_JTokenExtensionsGet_RenameObjectFields(QuickJSON_JToken_string_string_bool)_pattern'></a>
@@ -501,7 +501,7 @@ If false, replace any part of the name which has pattern in it with replace stri
             If true, only replace names which start with pattern with replace string
   
 ##### Returns
-[JObject](QuickJSON.JObject 'QuickJSON.JObject')  
+[JObject](JObject 'QuickJSON.JObject')  
 Return a new JObject with these new names.
   
 <a name='QuickJSON_JTokenExtensionsGet_RenameObjectFieldsUnderscores(QuickJSON_JToken)'></a>
@@ -513,10 +513,10 @@ public static QuickJSON.JObject RenameObjectFieldsUnderscores(this QuickJSON.JTo
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_RenameObjectFieldsUnderscores(QuickJSON_JToken)_jo'></a>
-`jo` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`jo` [JToken](JToken 'QuickJSON.JToken')  
   
 ##### Returns
-[JObject](QuickJSON.JObject 'QuickJSON.JObject')  
+[JObject](JObject 'QuickJSON.JObject')  
   
 <a name='QuickJSON_JTokenExtensionsGet_Str(QuickJSON_JToken_string)'></a>
 ***
@@ -527,7 +527,7 @@ public static string Str(this QuickJSON.JToken token, string def="");
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_Str(QuickJSON_JToken_string)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JTokenExtensionsGet_Str(QuickJSON_JToken_string)_def'></a>
 `def` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
@@ -544,7 +544,7 @@ public static string StrNull(this QuickJSON.JToken token);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_StrNull(QuickJSON_JToken)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 ##### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
@@ -558,7 +558,7 @@ public static uint UInt(this QuickJSON.JToken token, uint def=0u);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_UInt(QuickJSON_JToken_uint)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JTokenExtensionsGet_UInt(QuickJSON_JToken_uint)_def'></a>
 `def` [System.UInt32](https://docs.microsoft.com/en-us/dotnet/api/System.UInt32 'System.UInt32')  
@@ -575,7 +575,7 @@ public static System.Nullable<uint> UIntNull(this QuickJSON.JToken token);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_UIntNull(QuickJSON_JToken)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 ##### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.UInt32](https://docs.microsoft.com/en-us/dotnet/api/System.UInt32 'System.UInt32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
@@ -589,7 +589,7 @@ public static ulong ULong(this QuickJSON.JToken token, ulong def=0uL);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_ULong(QuickJSON_JToken_ulong)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JTokenExtensionsGet_ULong(QuickJSON_JToken_ulong)_def'></a>
 `def` [System.UInt64](https://docs.microsoft.com/en-us/dotnet/api/System.UInt64 'System.UInt64')  
@@ -606,7 +606,7 @@ public static System.Nullable<ulong> ULongNull(this QuickJSON.JToken token);
 ```
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_ULongNull(QuickJSON_JToken)_token'></a>
-`token` [JToken](QuickJSON.JToken 'QuickJSON.JToken')  
+`token` [JToken](JToken 'QuickJSON.JToken')  
   
 ##### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.UInt64](https://docs.microsoft.com/en-us/dotnet/api/System.UInt64 'System.UInt64')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
