@@ -554,7 +554,7 @@ public static QuickJSON.JToken Parse(QuickJSON.Utils.IStringParserQuick parser, 
 ```
 ##### Parameters
 <a name='QuickJSON_JToken_Parse(QuickJSON_Utils_IStringParserQuick_string_QuickJSON_JToken_ParseOptions_char___int)_parser'></a>
-`parser` [QuickJSON.Utils.IStringParserQuick](https://docs.microsoft.com/en-us/dotnet/api/QuickJSON.Utils.IStringParserQuick 'QuickJSON.Utils.IStringParserQuick')  
+`parser` [IStringParserQuick](Utils.IStringParserQuick 'QuickJSON.Utils.IStringParserQuick')  
 A string parser based on IStringParserQuick
   
 <a name='QuickJSON_JToken_Parse(QuickJSON_Utils_IStringParserQuick_string_QuickJSON_JToken_ParseOptions_char___int)_error'></a>
@@ -589,7 +589,7 @@ public static QuickJSON.JToken Parse(QuickJSON.Utils.IStringParserQuick parser, 
 ```
 ##### Parameters
 <a name='QuickJSON_JToken_Parse(QuickJSON_Utils_IStringParserQuick_string_QuickJSON_JToken_ParseOptions_int_int)_parser'></a>
-`parser` [QuickJSON.Utils.IStringParserQuick](https://docs.microsoft.com/en-us/dotnet/api/QuickJSON.Utils.IStringParserQuick 'QuickJSON.Utils.IStringParserQuick')  
+`parser` [IStringParserQuick](Utils.IStringParserQuick 'QuickJSON.Utils.IStringParserQuick')  
 A string parser based on IStringParserQuick
   
 <a name='QuickJSON_JToken_Parse(QuickJSON_Utils_IStringParserQuick_string_QuickJSON_JToken_ParseOptions_int_int)_error'></a>
@@ -755,7 +755,7 @@ public static System.Collections.Generic.IEnumerable<QuickJSON.JToken> ParseToke
 ```
 ##### Parameters
 <a name='QuickJSON_JToken_ParseToken(QuickJSON_Utils_IStringParserQuick_QuickJSON_JToken_ParseOptions_int)_parser'></a>
-`parser` [QuickJSON.Utils.IStringParserQuick](https://docs.microsoft.com/en-us/dotnet/api/QuickJSON.Utils.IStringParserQuick 'QuickJSON.Utils.IStringParserQuick')  
+`parser` [IStringParserQuick](Utils.IStringParserQuick 'QuickJSON.Utils.IStringParserQuick')  
 A string parser based on IStringParserQuick
   
 <a name='QuickJSON_JToken_ParseToken(QuickJSON_Utils_IStringParserQuick_QuickJSON_JToken_ParseOptions_int)_flags'></a>
