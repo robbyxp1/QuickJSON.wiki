@@ -131,7 +131,7 @@ True to replace escape sequences \\, \/, \b, \f, \n, \r, \t, uNNNN
   
 ##### Returns
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
-Number of characters in buffer
+Number of characters in buffe. -1 if it runs out of buffer space
   
 <a name='QuickJSON_Utils_IStringParserQuick_PeekChar()'></a>
 ***

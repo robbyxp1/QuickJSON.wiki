@@ -167,7 +167,7 @@ True to replace escape sequences \\, \/, \b, \f, \n, \r, \t, uNNNN
   
 ##### Returns
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
-Number of characters in buffer
+Number of characters in buffe. -1 if it runs out of buffer space
 
 Implements [NextQuotedString(char, char[], bool)](QuickJSON_Utils_IStringParserQuick#QuickJSON_Utils_IStringParserQuick_NextQuotedString(char_char___bool) 'QuickJSON.Utils.IStringParserQuick.NextQuotedString(char, char[], bool)')  
   

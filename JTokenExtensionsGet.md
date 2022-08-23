@@ -28,7 +28,7 @@ public static QuickJSON.JArray Array(this QuickJSON.JToken token);
 <a name='QuickJSON_JTokenExtensionsGet_BigInteger(QuickJSON_JToken_System_Numerics_BigInteger)'></a>
 ***
 ### JTokenExtensionsGet.BigInteger(JToken, BigInteger) Method
-Return a Big Integer. Return def if token is not a number or null
+Return a Big Integer. Return def if token is not present, not a number or null
 ```csharp
 public static System.Numerics.BigInteger BigInteger(this QuickJSON.JToken token, System.Numerics.BigInteger def);
 ```
@@ -45,7 +45,7 @@ public static System.Numerics.BigInteger BigInteger(this QuickJSON.JToken token,
 <a name='QuickJSON_JTokenExtensionsGet_Bool(QuickJSON_JToken_bool)'></a>
 ***
 ### JTokenExtensionsGet.Bool(JToken, bool) Method
-Return a bool. Return def if token is not a number or null
+Return a bool. Return def if token is not present, not a number or null
 ```csharp
 public static bool Bool(this QuickJSON.JToken token, bool def=false);
 ```
@@ -62,7 +62,7 @@ public static bool Bool(this QuickJSON.JToken token, bool def=false);
 <a name='QuickJSON_JTokenExtensionsGet_BoolNull(QuickJSON_JToken)'></a>
 ***
 ### JTokenExtensionsGet.BoolNull(JToken) Method
-Return an integer. Return null if token is not a number or null
+Return an integer. Return null if token is not present, not a number or null
 ```csharp
 public static System.Nullable<bool> BoolNull(this QuickJSON.JToken token);
 ```
@@ -144,7 +144,7 @@ DateTime, or DateTime.MinValue if conversion fails
 <a name='QuickJSON_JTokenExtensionsGet_Double(QuickJSON_JToken_double)'></a>
 ***
 ### JTokenExtensionsGet.Double(JToken, double) Method
-Return a double. Return def if token is not a number or null
+Return a double. Return def if token is not present, not a number or null
 ```csharp
 public static double Double(this QuickJSON.JToken token, double def=0.0);
 ```
@@ -158,10 +158,30 @@ public static double Double(this QuickJSON.JToken token, double def=0.0);
 ##### Returns
 [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')  
   
+<a name='QuickJSON_JTokenExtensionsGet_Double(QuickJSON_JToken_double_double)'></a>
+***
+### JTokenExtensionsGet.Double(JToken, double, double) Method
+Return a float with scaling. Return def if token is not present, not a number or null.
+```csharp
+public static double Double(this QuickJSON.JToken token, double scale, double def);
+```
+##### Parameters
+<a name='QuickJSON_JTokenExtensionsGet_Double(QuickJSON_JToken_double_double)_token'></a>
+`token` [JToken](JToken 'QuickJSON.JToken')  
+  
+<a name='QuickJSON_JTokenExtensionsGet_Double(QuickJSON_JToken_double_double)_scale'></a>
+`scale` [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')  
+  
+<a name='QuickJSON_JTokenExtensionsGet_Double(QuickJSON_JToken_double_double)_def'></a>
+`def` [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')  
+  
+##### Returns
+[System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')  
+  
 <a name='QuickJSON_JTokenExtensionsGet_DoubleNull(QuickJSON_JToken)'></a>
 ***
 ### JTokenExtensionsGet.DoubleNull(JToken) Method
-Return a double. Return null if token is not a number or null
+Return a double. Return null if token is not present, not a number or null
 ```csharp
 public static System.Nullable<double> DoubleNull(this QuickJSON.JToken token);
 ```
@@ -175,7 +195,7 @@ public static System.Nullable<double> DoubleNull(this QuickJSON.JToken token);
 <a name='QuickJSON_JTokenExtensionsGet_Enum_T_(QuickJSON_JToken_T)'></a>
 ***
 ### JTokenExtensionsGet.Enum&lt;T&gt;(JToken, T) Method
-Return the enumeration of T from a JToken Long representation of the value of the enumeration. Return def if token is null or not a long
+Return the enumeration of T from a JToken Long representation of the value of the enumeration. Return def if token is not present, null or not a long
 ```csharp
 public static T Enum<T>(this QuickJSON.JToken token, T def);
 ```
@@ -226,7 +246,7 @@ Enumeration, or def if converstion fails.
 <a name='QuickJSON_JTokenExtensionsGet_EnumStr_T_(QuickJSON_JToken_T_bool)'></a>
 ***
 ### JTokenExtensionsGet.EnumStr&lt;T&gt;(JToken, T, bool) Method
-Return the enumeration of T from a JToken string representation of the value of the enumeration. Return def if token is null or not a string.
+Return the enumeration of T from a JToken string representation of the value of the enumeration. Return def if token is not present, null or not a string.
 ```csharp
 public static T EnumStr<T>(this QuickJSON.JToken token, T def, bool ignorecase=true)
     where T : struct;
@@ -252,7 +272,7 @@ Enumeration type to use
 <a name='QuickJSON_JTokenExtensionsGet_Float(QuickJSON_JToken_float)'></a>
 ***
 ### JTokenExtensionsGet.Float(JToken, float) Method
-Return a float. Return def if token is not a number or null
+Return a float. Return def if token is not present, not a number or null
 ```csharp
 public static float Float(this QuickJSON.JToken token, float def=0f);
 ```
@@ -266,10 +286,30 @@ public static float Float(this QuickJSON.JToken token, float def=0f);
 ##### Returns
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
   
+<a name='QuickJSON_JTokenExtensionsGet_Float(QuickJSON_JToken_float_float)'></a>
+***
+### JTokenExtensionsGet.Float(JToken, float, float) Method
+Return a float with scaling. Return def if token is not present, not a number or null.
+```csharp
+public static float Float(this QuickJSON.JToken token, float scale, float def);
+```
+##### Parameters
+<a name='QuickJSON_JTokenExtensionsGet_Float(QuickJSON_JToken_float_float)_token'></a>
+`token` [JToken](JToken 'QuickJSON.JToken')  
+  
+<a name='QuickJSON_JTokenExtensionsGet_Float(QuickJSON_JToken_float_float)_scale'></a>
+`scale` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+  
+<a name='QuickJSON_JTokenExtensionsGet_Float(QuickJSON_JToken_float_float)_def'></a>
+`def` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+  
+##### Returns
+[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+  
 <a name='QuickJSON_JTokenExtensionsGet_FloatNull(QuickJSON_JToken)'></a>
 ***
 ### JTokenExtensionsGet.FloatNull(JToken) Method
-Return a float. Return null if token is not a number or null
+Return a float. Return null if token is not present, not a number or null
 ```csharp
 public static System.Nullable<float> FloatNull(this QuickJSON.JToken token);
 ```
@@ -300,7 +340,7 @@ public static QuickJSON.JToken I(this QuickJSON.JToken token, object id);
 <a name='QuickJSON_JTokenExtensionsGet_Int(QuickJSON_JToken_int)'></a>
 ***
 ### JTokenExtensionsGet.Int(JToken, int) Method
-Return an integer. Return def if token is not a number or null
+Return an integer. Return def if token is not present, not a number or null
 ```csharp
 public static int Int(this QuickJSON.JToken token, int def=0);
 ```
@@ -317,7 +357,7 @@ public static int Int(this QuickJSON.JToken token, int def=0);
 <a name='QuickJSON_JTokenExtensionsGet_IntNull(QuickJSON_JToken)'></a>
 ***
 ### JTokenExtensionsGet.IntNull(JToken) Method
-Return an integer. Return null if token is not a number or null
+Return an integer. Return null if token is not present, not a number or null
 ```csharp
 public static System.Nullable<int> IntNull(this QuickJSON.JToken token);
 ```
@@ -396,7 +436,7 @@ public static QuickJSON.JObject JSONParseObject(this string text, QuickJSON.JTok
 <a name='QuickJSON_JTokenExtensionsGet_Long(QuickJSON_JToken_long)'></a>
 ***
 ### JTokenExtensionsGet.Long(JToken, long) Method
-Return a long. Return def if token is not a number or null
+Return a long. Return def if token is not present, not a number or null
 ```csharp
 public static long Long(this QuickJSON.JToken token, long def=0L);
 ```
@@ -413,7 +453,7 @@ public static long Long(this QuickJSON.JToken token, long def=0L);
 <a name='QuickJSON_JTokenExtensionsGet_LongNull(QuickJSON_JToken)'></a>
 ***
 ### JTokenExtensionsGet.LongNull(JToken) Method
-Return a long. Return null if token is not a number or null
+Return a long. Return null if token is not present, not a number or null
 ```csharp
 public static System.Nullable<long> LongNull(this QuickJSON.JToken token);
 ```
@@ -552,7 +592,7 @@ public static string StrNull(this QuickJSON.JToken token);
 <a name='QuickJSON_JTokenExtensionsGet_UInt(QuickJSON_JToken_uint)'></a>
 ***
 ### JTokenExtensionsGet.UInt(JToken, uint) Method
-Return an unsigned integer. Return def if token is not a number or null
+Return an unsigned integer. Return def if token is not present, not a number or null
 ```csharp
 public static uint UInt(this QuickJSON.JToken token, uint def=0u);
 ```
@@ -569,7 +609,7 @@ public static uint UInt(this QuickJSON.JToken token, uint def=0u);
 <a name='QuickJSON_JTokenExtensionsGet_UIntNull(QuickJSON_JToken)'></a>
 ***
 ### JTokenExtensionsGet.UIntNull(JToken) Method
-Return an unsigned integer. Return null if token is not a number or null
+Return an unsigned integer. Return null if token is not present, not a number or null
 ```csharp
 public static System.Nullable<uint> UIntNull(this QuickJSON.JToken token);
 ```
@@ -583,7 +623,7 @@ public static System.Nullable<uint> UIntNull(this QuickJSON.JToken token);
 <a name='QuickJSON_JTokenExtensionsGet_ULong(QuickJSON_JToken_ulong)'></a>
 ***
 ### JTokenExtensionsGet.ULong(JToken, ulong) Method
-Return an unsigned long. Return def if token is not a number or null
+Return an unsigned long. Return def if token is not present, not a number or null
 ```csharp
 public static ulong ULong(this QuickJSON.JToken token, ulong def=0uL);
 ```
@@ -600,7 +640,7 @@ public static ulong ULong(this QuickJSON.JToken token, ulong def=0uL);
 <a name='QuickJSON_JTokenExtensionsGet_ULongNull(QuickJSON_JToken)'></a>
 ***
 ### JTokenExtensionsGet.ULongNull(JToken) Method
-Return an unsigned long. Return null if token is not a number or null
+Return an unsigned long. Return null if token is not present, not a number or null
 ```csharp
 public static System.Nullable<ulong> ULongNull(this QuickJSON.JToken token);
 ```
