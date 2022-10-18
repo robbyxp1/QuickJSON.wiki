@@ -1,8 +1,7 @@
-﻿##### [QuickJSON](QuickJSON-Class-List.md 'QuickJSON-Class-List')
-#### [QuickJSON](QuickJSON-Class-List.md#QuickJSON 'QuickJSON')
+#### [QuickJSON](QuickJSON-Class-List.md 'QuickJSON-Class-List')
+### [QuickJSON](QuickJSON-Class-List.md#QuickJSON 'QuickJSON')
 
-***
-### JsonIgnoreAttribute Class
+## JsonIgnoreAttribute Class
 
 Ignore attribute. Attach to an member of a class to say don't serialise this item  
 Applicable to FromObject and ToObject

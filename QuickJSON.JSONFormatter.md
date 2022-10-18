@@ -1,8 +1,7 @@
-﻿##### [QuickJSON](QuickJSON-Class-List.md 'QuickJSON-Class-List')
-#### [QuickJSON](QuickJSON-Class-List.md#QuickJSON 'QuickJSON')
+#### [QuickJSON](QuickJSON-Class-List.md 'QuickJSON-Class-List')
+### [QuickJSON](QuickJSON-Class-List.md#QuickJSON 'QuickJSON')
 
-***
-### JSONFormatter Class
+## JSONFormatter Class
 
 Quick formatter using Fluent syntax, quick and easy way to make a JSON string
 
@@ -11,26 +10,22 @@ public class JSONFormatter
 ```
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; JSONFormatter
-***
-# Constructors
+### Constructors
 
 <a name='QuickJSON.JSONFormatter.JSONFormatter()'></a>
 
-***
-### JSONFormatter() Constructor
+## JSONFormatter() Constructor
 
 Constructor
 
 ```csharp
 public JSONFormatter();
 ```
-***
-# Properties
+### Properties
 
 <a name='QuickJSON.JSONFormatter.CurrentText'></a>
 
-***
-### JSONFormatter.CurrentText Property
+## JSONFormatter.CurrentText Property
 
 For debugging purposes, return current text state. Use Get() to properly close and get the text
 
@@ -38,58 +33,54 @@ For debugging purposes, return current text state. Use Get() to properly close a
 public string CurrentText { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
-***
-# Methods
+### Methods
 
 <a name='QuickJSON.JSONFormatter.Array(string)'></a>
 
-***
-### JSONFormatter.Array(string) Method
+## JSONFormatter.Array(string) Method
 
 Start an array, either unnamed (at start or in array) or with property name when in object
 
 ```csharp
 public QuickJSON.JSONFormatter Array(string name=null);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JSONFormatter.Array(string).name'></a>
 
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
-##### Returns
+#### Returns
 [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter')
 
-##### Exceptions
+#### Exceptions
 
 [FormatterException](QuickJSON.JSONFormatter.FormatterException.md 'QuickJSON.JSONFormatter.FormatterException')  
 Thrown if adding to an array or start with a property name, or if adding to an object without a property name
 
 <a name='QuickJSON.JSONFormatter.Close(int)'></a>
 
-***
-### JSONFormatter.Close(int) Method
+## JSONFormatter.Close(int) Method
 
 Close the current array, object. Can close multiple levels if depth is greater than one
 
 ```csharp
 public QuickJSON.JSONFormatter Close(int depth=1);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JSONFormatter.Close(int).depth'></a>
 
 `depth` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
 
-##### Returns
+#### Returns
 [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter')
 
 <a name='QuickJSON.JSONFormatter.Get()'></a>
 
-***
-### JSONFormatter.Get() Method
+## JSONFormatter.Get() Method
 
 Close the JSON stream and return the JSON string representation
 
@@ -97,13 +88,12 @@ Close the JSON stream and return the JSON string representation
 public string Get();
 ```
 
-##### Returns
+#### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
 <a name='QuickJSON.JSONFormatter.LF()'></a>
 
-***
-### JSONFormatter.LF() Method
+## JSONFormatter.LF() Method
 
 Format the JSON output with a LF at this point
 
@@ -111,164 +101,157 @@ Format the JSON output with a LF at this point
 public QuickJSON.JSONFormatter LF();
 ```
 
-##### Returns
+#### Returns
 [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter')
 
 <a name='QuickJSON.JSONFormatter.Object(string)'></a>
 
-***
-### JSONFormatter.Object(string) Method
+## JSONFormatter.Object(string) Method
 
 Start an object, either unnamed (at start or in array) or property name
 
 ```csharp
 public QuickJSON.JSONFormatter Object(string name=null);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JSONFormatter.Object(string).name'></a>
 
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
-##### Returns
+#### Returns
 [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter')
 
-##### Exceptions
+#### Exceptions
 
 [FormatterException](QuickJSON.JSONFormatter.FormatterException.md 'QuickJSON.JSONFormatter.FormatterException')  
 Thrown if adding to an array or start with a property name, or if adding to an object without a property name
 
 <a name='QuickJSON.JSONFormatter.V(bool)'></a>
 
-***
-### JSONFormatter.V(bool) Method
+## JSONFormatter.V(bool) Method
 
 Add an array element with bool value
 
 ```csharp
 public QuickJSON.JSONFormatter V(bool value);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JSONFormatter.V(bool).value'></a>
 
 `value` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
-##### Returns
+#### Returns
 [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter')
 
-##### Exceptions
+#### Exceptions
 
 [FormatterException](QuickJSON.JSONFormatter.FormatterException.md 'QuickJSON.JSONFormatter.FormatterException')  
 Thrown if adding to an object because of no property name or if first element added
 
 <a name='QuickJSON.JSONFormatter.V(double)'></a>
 
-***
-### JSONFormatter.V(double) Method
+## JSONFormatter.V(double) Method
 
 Add an array element with a double value
 
 ```csharp
 public QuickJSON.JSONFormatter V(double value);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JSONFormatter.V(double).value'></a>
 
 `value` [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')
 
-##### Returns
+#### Returns
 [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter')
 
-##### Exceptions
+#### Exceptions
 
 [FormatterException](QuickJSON.JSONFormatter.FormatterException.md 'QuickJSON.JSONFormatter.FormatterException')  
 Thrown if adding to an object because of no property name or if first element added
 
 <a name='QuickJSON.JSONFormatter.V(int)'></a>
 
-***
-### JSONFormatter.V(int) Method
+## JSONFormatter.V(int) Method
 
 Add an array element with int value
 
 ```csharp
 public QuickJSON.JSONFormatter V(int value);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JSONFormatter.V(int).value'></a>
 
 `value` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
 
-##### Returns
+#### Returns
 [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter')
 
-##### Exceptions
+#### Exceptions
 
 [FormatterException](QuickJSON.JSONFormatter.FormatterException.md 'QuickJSON.JSONFormatter.FormatterException')  
 Thrown if adding to an object because of no property name or if first element added
 
 <a name='QuickJSON.JSONFormatter.V(long)'></a>
 
-***
-### JSONFormatter.V(long) Method
+## JSONFormatter.V(long) Method
 
 Add an array element with long value
 
 ```csharp
 public QuickJSON.JSONFormatter V(long value);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JSONFormatter.V(long).value'></a>
 
 `value` [System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')
 
-##### Returns
+#### Returns
 [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter')
 
-##### Exceptions
+#### Exceptions
 
 [FormatterException](QuickJSON.JSONFormatter.FormatterException.md 'QuickJSON.JSONFormatter.FormatterException')  
 Thrown if adding to an object because of no property name or if first element added
 
 <a name='QuickJSON.JSONFormatter.V(string)'></a>
 
-***
-### JSONFormatter.V(string) Method
+## JSONFormatter.V(string) Method
 
 Add an array element with string data
 
 ```csharp
 public QuickJSON.JSONFormatter V(string data);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JSONFormatter.V(string).data'></a>
 
 `data` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
-##### Returns
+#### Returns
 [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter')
 
-##### Exceptions
+#### Exceptions
 
 [FormatterException](QuickJSON.JSONFormatter.FormatterException.md 'QuickJSON.JSONFormatter.FormatterException')  
 Thrown if adding to an object because of no property name or if first element added
 
 <a name='QuickJSON.JSONFormatter.V(string,bool)'></a>
 
-***
-### JSONFormatter.V(string, bool) Method
+## JSONFormatter.V(string, bool) Method
 
 Add a property called name with bool value
 
 ```csharp
 public QuickJSON.JSONFormatter V(string name, bool value);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JSONFormatter.V(string,bool).name'></a>
 
@@ -278,25 +261,24 @@ public QuickJSON.JSONFormatter V(string name, bool value);
 
 `value` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
-##### Returns
+#### Returns
 [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter')
 
-##### Exceptions
+#### Exceptions
 
 [FormatterException](QuickJSON.JSONFormatter.FormatterException.md 'QuickJSON.JSONFormatter.FormatterException')  
 Thrown if adding to an array or start with a property name
 
 <a name='QuickJSON.JSONFormatter.V(string,double)'></a>
 
-***
-### JSONFormatter.V(string, double) Method
+## JSONFormatter.V(string, double) Method
 
 Add a property called name with a double value
 
 ```csharp
 public QuickJSON.JSONFormatter V(string name, double value);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JSONFormatter.V(string,double).name'></a>
 
@@ -306,25 +288,24 @@ public QuickJSON.JSONFormatter V(string name, double value);
 
 `value` [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')
 
-##### Returns
+#### Returns
 [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter')
 
-##### Exceptions
+#### Exceptions
 
 [FormatterException](QuickJSON.JSONFormatter.FormatterException.md 'QuickJSON.JSONFormatter.FormatterException')  
 Thrown if adding to an array or start with a property name
 
 <a name='QuickJSON.JSONFormatter.V(string,int)'></a>
 
-***
-### JSONFormatter.V(string, int) Method
+## JSONFormatter.V(string, int) Method
 
 Add a property called name with int value
 
 ```csharp
 public QuickJSON.JSONFormatter V(string name, int value);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JSONFormatter.V(string,int).name'></a>
 
@@ -334,25 +315,24 @@ public QuickJSON.JSONFormatter V(string name, int value);
 
 `value` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
 
-##### Returns
+#### Returns
 [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter')
 
-##### Exceptions
+#### Exceptions
 
 [FormatterException](QuickJSON.JSONFormatter.FormatterException.md 'QuickJSON.JSONFormatter.FormatterException')  
 Thrown if adding to an array with a property name or if first element added
 
 <a name='QuickJSON.JSONFormatter.V(string,long)'></a>
 
-***
-### JSONFormatter.V(string, long) Method
+## JSONFormatter.V(string, long) Method
 
 Add a property called name with long value
 
 ```csharp
 public QuickJSON.JSONFormatter V(string name, long value);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JSONFormatter.V(string,long).name'></a>
 
@@ -362,25 +342,24 @@ public QuickJSON.JSONFormatter V(string name, long value);
 
 `value` [System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')
 
-##### Returns
+#### Returns
 [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter')
 
-##### Exceptions
+#### Exceptions
 
 [FormatterException](QuickJSON.JSONFormatter.FormatterException.md 'QuickJSON.JSONFormatter.FormatterException')  
 Thrown if adding to an array or start with a property name
 
 <a name='QuickJSON.JSONFormatter.V(string,string)'></a>
 
-***
-### JSONFormatter.V(string, string) Method
+## JSONFormatter.V(string, string) Method
 
 Add a property called name with string data
 
 ```csharp
 public QuickJSON.JSONFormatter V(string name, string data);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JSONFormatter.V(string,string).name'></a>
 
@@ -390,25 +369,24 @@ public QuickJSON.JSONFormatter V(string name, string data);
 
 `data` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
-##### Returns
+#### Returns
 [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter')
 
-##### Exceptions
+#### Exceptions
 
 [FormatterException](QuickJSON.JSONFormatter.FormatterException.md 'QuickJSON.JSONFormatter.FormatterException')  
 Thrown if adding to an array or start with a property name
 
 <a name='QuickJSON.JSONFormatter.V(string,System.DateTime)'></a>
 
-***
-### JSONFormatter.V(string, DateTime) Method
+## JSONFormatter.V(string, DateTime) Method
 
 Add a property called name with a DateTime value formatted in Zulu time
 
 ```csharp
 public QuickJSON.JSONFormatter V(string name, System.DateTime value);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JSONFormatter.V(string,System.DateTime).name'></a>
 
@@ -418,34 +396,33 @@ public QuickJSON.JSONFormatter V(string name, System.DateTime value);
 
 `value` [System.DateTime](https://docs.microsoft.com/en-us/dotnet/api/System.DateTime 'System.DateTime')
 
-##### Returns
+#### Returns
 [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter')
 
-##### Exceptions
+#### Exceptions
 
 [FormatterException](QuickJSON.JSONFormatter.FormatterException.md 'QuickJSON.JSONFormatter.FormatterException')  
 Thrown if adding to an array or start with a property name
 
 <a name='QuickJSON.JSONFormatter.V(System.DateTime)'></a>
 
-***
-### JSONFormatter.V(DateTime) Method
+## JSONFormatter.V(DateTime) Method
 
 Add an array element with a DateTime value formatted in Zulu time
 
 ```csharp
 public QuickJSON.JSONFormatter V(System.DateTime value);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JSONFormatter.V(System.DateTime).value'></a>
 
 `value` [System.DateTime](https://docs.microsoft.com/en-us/dotnet/api/System.DateTime 'System.DateTime')
 
-##### Returns
+#### Returns
 [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter')
 
-##### Exceptions
+#### Exceptions
 
 [FormatterException](QuickJSON.JSONFormatter.FormatterException.md 'QuickJSON.JSONFormatter.FormatterException')  
 Thrown if adding to an object because of no property name or if first element added

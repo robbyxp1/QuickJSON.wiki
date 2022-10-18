@@ -1,8 +1,7 @@
-﻿##### [QuickJSON](QuickJSON-Class-List.md 'QuickJSON-Class-List')
-#### [QuickJSON.Utils](QuickJSON-Class-List.md#QuickJSON.Utils 'QuickJSON.Utils')
+#### [QuickJSON](QuickJSON-Class-List.md 'QuickJSON-Class-List')
+### [QuickJSON.Utils](QuickJSON-Class-List.md#QuickJSON.Utils 'QuickJSON.Utils')
 
-***
-### IStringParserQuick Interface
+## IStringParserQuick Interface
 
 Interface for parsers for QuickJSON
 
@@ -13,13 +12,11 @@ public interface IStringParserQuick
 Derived  
 &#8627; [StringParserQuick](QuickJSON.Utils.StringParserQuick.md 'QuickJSON.Utils.StringParserQuick')  
 &#8627; [StringParserQuickTextReader](QuickJSON.Utils.StringParserQuickTextReader.md 'QuickJSON.Utils.StringParserQuickTextReader')
-***
-# Properties
+### Properties
 
 <a name='QuickJSON.Utils.IStringParserQuick.Line'></a>
 
-***
-### IStringParserQuick.Line Property
+## IStringParserQuick.Line Property
 
 Text of line in whole
 
@@ -27,13 +24,12 @@ Text of line in whole
 string Line { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
 <a name='QuickJSON.Utils.IStringParserQuick.Position'></a>
 
-***
-### IStringParserQuick.Position Property
+## IStringParserQuick.Position Property
 
 Current parse position
 
@@ -41,15 +37,13 @@ Current parse position
 int Position { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
-***
-# Methods
+### Methods
 
 <a name='QuickJSON.Utils.IStringParserQuick.BackUp()'></a>
 
-***
-### IStringParserQuick.BackUp() Method
+## IStringParserQuick.BackUp() Method
 
 Backup one position
 
@@ -59,8 +53,7 @@ void BackUp();
 
 <a name='QuickJSON.Utils.IStringParserQuick.GetChar()'></a>
 
-***
-### IStringParserQuick.GetChar() Method
+## IStringParserQuick.GetChar() Method
 
 Get next character. Space if at EOL.
 
@@ -68,20 +61,19 @@ Get next character. Space if at EOL.
 char GetChar();
 ```
 
-##### Returns
+#### Returns
 [System.Char](https://docs.microsoft.com/en-us/dotnet/api/System.Char 'System.Char')
 
 <a name='QuickJSON.Utils.IStringParserQuick.IsCharMoveOn(char,bool)'></a>
 
-***
-### IStringParserQuick.IsCharMoveOn(char, bool) Method
+## IStringParserQuick.IsCharMoveOn(char, bool) Method
 
 Is this character at the current position, if so, skip it. Optionally skip space afterwards
 
 ```csharp
 bool IsCharMoveOn(char t, bool skipspace=true);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.Utils.IStringParserQuick.IsCharMoveOn(char,bool).t'></a>
 
@@ -91,13 +83,12 @@ bool IsCharMoveOn(char t, bool skipspace=true);
 
 `skipspace` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
-##### Returns
+#### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.Utils.IStringParserQuick.IsEOL()'></a>
 
-***
-### IStringParserQuick.IsEOL() Method
+## IStringParserQuick.IsEOL() Method
 
 Is at End of Line
 
@@ -105,39 +96,37 @@ Is at End of Line
 bool IsEOL();
 ```
 
-##### Returns
+#### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.Utils.IStringParserQuick.IsStringMoveOn(string)'></a>
 
-***
-### IStringParserQuick.IsStringMoveOn(string) Method
+## IStringParserQuick.IsStringMoveOn(string) Method
 
 Is this string at the current position, if so, skip it and skip space
 
 ```csharp
 bool IsStringMoveOn(string s);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.Utils.IStringParserQuick.IsStringMoveOn(string).s'></a>
 
 `s` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
-##### Returns
+#### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.Utils.IStringParserQuick.JNextNumber(bool)'></a>
 
-***
-### IStringParserQuick.JNextNumber(bool) Method
+## IStringParserQuick.JNextNumber(bool) Method
 
 Read next number: long, ulong, bigint or double.
 
 ```csharp
 QuickJSON.JToken JNextNumber(bool sign);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.Utils.IStringParserQuick.JNextNumber(bool).sign'></a>
 
@@ -145,21 +134,20 @@ QuickJSON.JToken JNextNumber(bool sign);
 
 True if negative.  Sign has been removed
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')  
 New JToken of number, Long, BigInt or Double. Null if failed
 
 <a name='QuickJSON.Utils.IStringParserQuick.NextQuotedString(char,char[],bool)'></a>
 
-***
-### IStringParserQuick.NextQuotedString(char, char[], bool) Method
+## IStringParserQuick.NextQuotedString(char, char[], bool) Method
 
 Get the next quoted string into buffer. Quote has already been removed.
 
 ```csharp
 int NextQuotedString(char quote, char[] buffer, bool replaceescape=false);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.Utils.IStringParserQuick.NextQuotedString(char,char[],bool).quote'></a>
 
@@ -179,14 +167,13 @@ Buffer to place string into
 
 True to replace escape sequences \\, \/, \b, \f, \n, \r, \t, uNNNN
 
-##### Returns
+#### Returns
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 Number of characters in buffe. -1 if it runs out of buffer space
 
 <a name='QuickJSON.Utils.IStringParserQuick.PeekChar()'></a>
 
-***
-### IStringParserQuick.PeekChar() Method
+## IStringParserQuick.PeekChar() Method
 
 Peek next character. Space if at EOL.
 
@@ -194,13 +181,12 @@ Peek next character. Space if at EOL.
 char PeekChar();
 ```
 
-##### Returns
+#### Returns
 [System.Char](https://docs.microsoft.com/en-us/dotnet/api/System.Char 'System.Char')
 
 <a name='QuickJSON.Utils.IStringParserQuick.SkipSpace()'></a>
 
-***
-### IStringParserQuick.SkipSpace() Method
+## IStringParserQuick.SkipSpace() Method
 
 Skip all white space
 

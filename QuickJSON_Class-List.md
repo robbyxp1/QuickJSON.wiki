@@ -1,18 +1,14 @@
-﻿##### [QuickJSON](Class-List.md 'QuickJSON-Class-List')
+#### [QuickJSON](QuickJSON-Class-List.md 'QuickJSON-Class-List')
 
-***
-### QuickJSON Assembly
-#### Namespaces
+## QuickJSON Assembly
+### Namespaces
 
 <a name='QuickJSON'></a>
 
-***
-### QuickJSON Namespace
+## QuickJSON Namespace
 
 This namespace contains the Quick JSON parser
 
-***
-# Classes
 | Classes | |
 | :--- | :--- |
 | [JArray](QuickJSON.JArray.md 'QuickJSON.JArray') | JSON Array object, holding a ordered list of JTokens |
@@ -27,21 +23,18 @@ This namespace contains the Quick JSON parser
 | [JTokenExtensions](QuickJSON.JTokenExtensions.md 'QuickJSON.JTokenExtensions') | Class with extensions for JToken |
 | [JTokenExtensions.ToObjectError](QuickJSON.JTokenExtensions.ToObjectError.md 'QuickJSON.JTokenExtensions.ToObjectError') | Class to hold an conversion error |
 | [JTokenExtensionsGet](QuickJSON.JTokenExtensionsGet.md 'QuickJSON.JTokenExtensionsGet') | Extension class helpers for getting safely information from JTokens. <br/>Null may be passed as the JToken and it will return the default. this allows token["propertyname"].Str() safely even if propertyname does not exist. |
-***
-# Enums
+### Enums
 
 <a name='QuickJSON.JToken.ParseOptions'></a>
 
-***
-### JToken.ParseOptions Enum
+## JToken.ParseOptions Enum
 
 Parse options for QuickJSON Parser
 
 ```csharp
 public enum JToken.ParseOptions
 ```
-***
-# Fields
+### Fields
 
 <a name='QuickJSON.JToken.ParseOptions.AllowTrailingCommas'></a>
 
@@ -81,16 +74,14 @@ Throw a JsonException if an error is encountered. If not, null will be returned
 
 <a name='QuickJSON.JToken.TType'></a>
 
-***
-### JToken.TType Enum
+## JToken.TType Enum
 
 Token Type
 
 ```csharp
 public enum JToken.TType
 ```
-***
-# Fields
+### Fields
 
 <a name='QuickJSON.JToken.TType.Array'></a>
 
@@ -166,13 +157,10 @@ JSON Number, unsigned long (64 bits)
 
 <a name='QuickJSON.Utils'></a>
 
-***
-### QuickJSON.Utils Namespace
+## QuickJSON.Utils Namespace
 
 This namespace contains the Quick JSON Utilities
 
-***
-# Classes
 | Classes | |
 | :--- | :--- |
 | [StringParserQuick](QuickJSON.Utils.StringParserQuick.md 'QuickJSON.Utils.StringParserQuick') | String Parser Quick for JSON system. |

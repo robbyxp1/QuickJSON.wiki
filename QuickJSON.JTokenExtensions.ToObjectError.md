@@ -1,8 +1,7 @@
-﻿##### [QuickJSON](QuickJSON-Class-List.md 'QuickJSON-Class-List')
-#### [QuickJSON](QuickJSON-Class-List.md#QuickJSON 'QuickJSON').[JTokenExtensions](QuickJSON.JTokenExtensions.md 'QuickJSON.JTokenExtensions')
+#### [QuickJSON](QuickJSON-Class-List.md 'QuickJSON-Class-List')
+### [QuickJSON](QuickJSON-Class-List.md#QuickJSON 'QuickJSON').[JTokenExtensions](QuickJSON.JTokenExtensions.md 'QuickJSON.JTokenExtensions')
 
-***
-### JTokenExtensions.ToObjectError Class
+## JTokenExtensions.ToObjectError Class
 
 Class to hold an conversion error
 
@@ -11,31 +10,27 @@ public class JTokenExtensions.ToObjectError
 ```
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; ToObjectError
-***
-# Constructors
+### Constructors
 
 <a name='QuickJSON.JTokenExtensions.ToObjectError.ToObjectError(string)'></a>
 
-***
-### ToObjectError(string) Constructor
+## ToObjectError(string) Constructor
 
 Constructor
 
 ```csharp
 public ToObjectError(string s);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JTokenExtensions.ToObjectError.ToObjectError(string).s'></a>
 
 `s` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
-***
-# Fields
+### Fields
 
 <a name='QuickJSON.JTokenExtensions.ToObjectError.ErrorString'></a>
 
-***
-### JTokenExtensions.ToObjectError.ErrorString Field
+## JTokenExtensions.ToObjectError.ErrorString Field
 
 Error string
 
@@ -43,13 +38,12 @@ Error string
 public string ErrorString;
 ```
 
-##### Field Value
+#### Field Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
 <a name='QuickJSON.JTokenExtensions.ToObjectError.PropertyName'></a>
 
-***
-### JTokenExtensions.ToObjectError.PropertyName Field
+## JTokenExtensions.ToObjectError.PropertyName Field
 
 Property name causing the error, if applicable. Null otherwise
 
@@ -57,5 +51,5 @@ Property name causing the error, if applicable. Null otherwise
 public string PropertyName;
 ```
 
-##### Field Value
+#### Field Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')

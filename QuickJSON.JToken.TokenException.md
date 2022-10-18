@@ -1,8 +1,7 @@
-﻿##### [QuickJSON](QuickJSON-Class-List.md 'QuickJSON-Class-List')
-#### [QuickJSON](QuickJSON-Class-List.md#QuickJSON 'QuickJSON').[JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
+#### [QuickJSON](QuickJSON-Class-List.md 'QuickJSON-Class-List')
+### [QuickJSON](QuickJSON-Class-List.md#QuickJSON 'QuickJSON').[JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-***
-### JToken.TokenException Class
+## JToken.TokenException Class
 
 Exception when the token reader fails
 
@@ -11,31 +10,27 @@ public class JToken.TokenException : System.Exception
 ```
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [System.Exception](https://docs.microsoft.com/en-us/dotnet/api/System.Exception 'System.Exception') &#129106; TokenException
-***
-# Constructors
+### Constructors
 
 <a name='QuickJSON.JToken.TokenException.TokenException(string)'></a>
 
-***
-### TokenException(string) Constructor
+## TokenException(string) Constructor
 
 Constructor
 
 ```csharp
 public TokenException(string s);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.TokenException.TokenException(string).s'></a>
 
 `s` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
-***
-# Properties
+### Properties
 
 <a name='QuickJSON.JToken.TokenException.Error'></a>
 
-***
-### JToken.TokenException.Error Property
+## JToken.TokenException.Error Property
 
 Error text
 
@@ -43,5 +38,5 @@ Error text
 public string Error { get; set; }
 ```
 
-##### Property Value
+#### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')

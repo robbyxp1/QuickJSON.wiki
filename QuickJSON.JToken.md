@@ -1,8 +1,7 @@
-﻿##### [QuickJSON](QuickJSON-Class-List.md 'QuickJSON-Class-List')
-#### [QuickJSON](QuickJSON-Class-List.md#QuickJSON 'QuickJSON')
+#### [QuickJSON](QuickJSON-Class-List.md 'QuickJSON-Class-List')
+### [QuickJSON](QuickJSON-Class-List.md#QuickJSON 'QuickJSON')
 
-***
-### JToken Class
+## JToken Class
 
 JToken is the base type of all JSON Tokens.  JObject and JArray are derived from this  
 Provides Parsers and Decoders for all JSON properties
@@ -20,13 +19,11 @@ Derived
 &#8627; [JObject](QuickJSON.JObject.md 'QuickJSON.JObject')
 
 Implements [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[JToken](QuickJSON.JToken.md 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1'), [System.Collections.IEnumerable](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.IEnumerable 'System.Collections.IEnumerable')
-***
-# Constructors
+### Constructors
 
 <a name='QuickJSON.JToken.JToken()'></a>
 
-***
-### JToken() Constructor
+## JToken() Constructor
 
 Construct a JSON Null token (default)
 
@@ -36,15 +33,14 @@ public JToken();
 
 <a name='QuickJSON.JToken.JToken(QuickJSON.JToken)'></a>
 
-***
-### JToken(JToken) Constructor
+## JToken(JToken) Constructor
 
 Construct a copy of another JToken
 
 ```csharp
 public JToken(QuickJSON.JToken other);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.JToken(QuickJSON.JToken).other'></a>
 
@@ -52,15 +48,14 @@ public JToken(QuickJSON.JToken other);
 
 <a name='QuickJSON.JToken.JToken(QuickJSON.JToken.TType,object)'></a>
 
-***
-### JToken(TType, object) Constructor
+## JToken(TType, object) Constructor
 
 Create a token
 
 ```csharp
 public JToken(QuickJSON.JToken.TType tokentype, object value=null);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.JToken(QuickJSON.JToken.TType,object).tokentype'></a>
 
@@ -73,13 +68,11 @@ Token type to make
 `value` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')
 
 Optional, value of token
-***
-# Properties
+### Properties
 
 <a name='QuickJSON.JToken.Count'></a>
 
-***
-### JToken.Count Property
+## JToken.Count Property
 
 Get number of JArray or JObject items (of 0 for JToken)
 
@@ -87,13 +80,12 @@ Get number of JArray or JObject items (of 0 for JToken)
 public virtual int Count { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
 
 <a name='QuickJSON.JToken.HasValue'></a>
 
-***
-### JToken.HasValue Property
+## JToken.HasValue Property
 
 Does the object have a Value. True for bool/string/number
 
@@ -101,13 +93,12 @@ Does the object have a Value. True for bool/string/number
 public bool HasValue { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.JToken.IsArray'></a>
 
-***
-### JToken.IsArray Property
+## JToken.IsArray Property
 
 Is the token a JSON Array
 
@@ -115,13 +106,12 @@ Is the token a JSON Array
 public bool IsArray { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.JToken.IsBigInt'></a>
 
-***
-### JToken.IsBigInt Property
+## JToken.IsBigInt Property
 
 Is the token a BigInt
 
@@ -129,13 +119,12 @@ Is the token a BigInt
 public bool IsBigInt { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.JToken.IsBool'></a>
 
-***
-### JToken.IsBool Property
+## JToken.IsBool Property
 
 Is the token a Boolean
 
@@ -143,13 +132,12 @@ Is the token a Boolean
 public bool IsBool { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.JToken.IsDouble'></a>
 
-***
-### JToken.IsDouble Property
+## JToken.IsDouble Property
 
 Is the token a Real Number
 
@@ -157,13 +145,12 @@ Is the token a Real Number
 public bool IsDouble { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.JToken.IsEndArray'></a>
 
-***
-### JToken.IsEndArray Property
+## JToken.IsEndArray Property
 
 Is the token a End Array marker
 
@@ -171,13 +158,12 @@ Is the token a End Array marker
 public bool IsEndArray { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.JToken.IsEndObject'></a>
 
-***
-### JToken.IsEndObject Property
+## JToken.IsEndObject Property
 
 Is the token a End Object marker
 
@@ -185,13 +171,12 @@ Is the token a End Object marker
 public bool IsEndObject { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.JToken.IsInError'></a>
 
-***
-### JToken.IsInError Property
+## JToken.IsInError Property
 
 Is the token an error token
 
@@ -199,13 +184,12 @@ Is the token an error token
 public bool IsInError { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.JToken.IsInt'></a>
 
-***
-### JToken.IsInt Property
+## JToken.IsInt Property
 
 Is the token a Integer Number
 
@@ -213,13 +197,12 @@ Is the token a Integer Number
 public bool IsInt { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.JToken.IsLong'></a>
 
-***
-### JToken.IsLong Property
+## JToken.IsLong Property
 
 Is the token a Long
 
@@ -227,13 +210,12 @@ Is the token a Long
 public bool IsLong { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.JToken.IsNull'></a>
 
-***
-### JToken.IsNull Property
+## JToken.IsNull Property
 
 Is the token a Null
 
@@ -241,13 +223,12 @@ Is the token a Null
 public bool IsNull { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.JToken.IsObject'></a>
 
-***
-### JToken.IsObject Property
+## JToken.IsObject Property
 
 Is the token a JSON Object
 
@@ -255,13 +236,12 @@ Is the token a JSON Object
 public bool IsObject { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.JToken.IsProperty'></a>
 
-***
-### JToken.IsProperty Property
+## JToken.IsProperty Property
 
 Is the token a property of an Object
 
@@ -269,13 +249,12 @@ Is the token a property of an Object
 public bool IsProperty { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.JToken.IsString'></a>
 
-***
-### JToken.IsString Property
+## JToken.IsString Property
 
 Is the token a string
 
@@ -283,13 +262,12 @@ Is the token a string
 public bool IsString { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.JToken.IsULong'></a>
 
-***
-### JToken.IsULong Property
+## JToken.IsULong Property
 
 Is the token a Unsigned Long
 
@@ -297,13 +275,12 @@ Is the token a Unsigned Long
 public bool IsULong { get; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.JToken.Name'></a>
 
-***
-### JToken.Name Property
+## JToken.Name Property
 
 Name of token if its a property of an JSON Object
 
@@ -311,13 +288,12 @@ Name of token if its a property of an JSON Object
 public string Name { get; set; }
 ```
 
-##### Property Value
+#### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
 <a name='QuickJSON.JToken.this[object]'></a>
 
-***
-### JToken.this[object] Property
+## JToken.this[object] Property
 
 Access JToken in JArray or JObject by indexer. For JArray its an integer index (0+) and for JObject its the property string key name.  
            Returns JToken found by indexer, or null if noRobet present, indexer out of range (JArray) or indexer is not the right type
@@ -325,16 +301,16 @@ Access JToken in JArray or JObject by indexer. For JArray its an integer index (
 ```csharp
 public virtual QuickJSON.JToken this[object key] { get; set; }
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.this[object].key'></a>
 
 `key` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')
 
-##### Property Value
+#### Property Value
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Exceptions
+#### Exceptions
 
 [System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
 Thrown if used on an non indexed object
@@ -347,8 +323,7 @@ If indexer is not of right type for object on set
 
 <a name='QuickJSON.JToken.TokenType'></a>
 
-***
-### JToken.TokenType Property
+## JToken.TokenType Property
 
 The JToken type
 
@@ -356,13 +331,12 @@ The JToken type
 public QuickJSON.JToken.TType TokenType { get; set; }
 ```
 
-##### Property Value
+#### Property Value
 [TType](QuickJSON.JToken.md#QuickJSON.JToken.TType 'QuickJSON.JToken.TType')
 
 <a name='QuickJSON.JToken.Value'></a>
 
-***
-### JToken.Value Property
+## JToken.Value Property
 
 Value of the token, if it has one
 
@@ -370,15 +344,13 @@ Value of the token, if it has one
 public object Value { get; set; }
 ```
 
-##### Property Value
+#### Property Value
 [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')
-***
-# Methods
+### Methods
 
 <a name='QuickJSON.JToken.Clear()'></a>
 
-***
-### JToken.Clear() Method
+## JToken.Clear() Method
 
 Clear JArray or JObject of items
 
@@ -386,15 +358,14 @@ Clear JArray or JObject of items
 public virtual void Clear();
 ```
 
-##### Exceptions
+#### Exceptions
 
 [System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
 Thrown if used on an non indexed object
 
 <a name='QuickJSON.JToken.Clone()'></a>
 
-***
-### JToken.Clone() Method
+## JToken.Clone() Method
 
 Return a copy of this JToken
 
@@ -402,13 +373,12 @@ Return a copy of this JToken
 public QuickJSON.JToken Clone();
 ```
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.CreateToken(object,bool)'></a>
 
-***
-### JToken.CreateToken(object, bool) Method
+## JToken.CreateToken(object, bool) Method
 
 Creata a token from an object   
            * Will convert null, string  
@@ -419,7 +389,7 @@ Creata a token from an object
 ```csharp
 public static QuickJSON.JToken CreateToken(object obj, bool except=true);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.CreateToken(object,bool).obj'></a>
 
@@ -433,13 +403,12 @@ Object to make token from
 
 True to except on error, else return null
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.DeepEquals(QuickJSON.JToken)'></a>
 
-***
-### JToken.DeepEquals(JToken) Method
+## JToken.DeepEquals(JToken) Method
 
 Perform an equality test for all values in the JToken   
            * Doubles use an approximate equals dependent on size to find equality.  
@@ -450,7 +419,7 @@ Perform an equality test for all values in the JToken
 ```csharp
 public bool DeepEquals(QuickJSON.JToken other);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.DeepEquals(QuickJSON.JToken).other'></a>
 
@@ -458,21 +427,20 @@ public bool DeepEquals(QuickJSON.JToken other);
 
 JToken to compare with
 
-##### Returns
+#### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 True if all values are the same.
 
 <a name='QuickJSON.JToken.DeepEquals(QuickJSON.JToken,QuickJSON.JToken)'></a>
 
-***
-### JToken.DeepEquals(JToken, JToken) Method
+## JToken.DeepEquals(JToken, JToken) Method
 
 Static interface to Deep Equals
 
 ```csharp
 public static bool DeepEquals(QuickJSON.JToken left, QuickJSON.JToken right);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.DeepEquals(QuickJSON.JToken,QuickJSON.JToken).left'></a>
 
@@ -482,13 +450,12 @@ public static bool DeepEquals(QuickJSON.JToken left, QuickJSON.JToken right);
 
 `right` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
 <a name='QuickJSON.JToken.First()'></a>
 
-***
-### JToken.First() Method
+## JToken.First() Method
 
 Get the first JToken
 
@@ -496,10 +463,10 @@ Get the first JToken
 public virtual QuickJSON.JToken First();
 ```
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Exceptions
+#### Exceptions
 
 [System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
 Thrown if used on an non indexed object
@@ -509,8 +476,7 @@ If no items are present
 
 <a name='QuickJSON.JToken.FirstOrDefault()'></a>
 
-***
-### JToken.FirstOrDefault() Method
+## JToken.FirstOrDefault() Method
 
 Get the first JToken or null if no elements are in the list
 
@@ -518,18 +484,17 @@ Get the first JToken or null if no elements are in the list
 public virtual QuickJSON.JToken FirstOrDefault();
 ```
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Exceptions
+#### Exceptions
 
 [System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
 Thrown if used on an non indexed object
 
 <a name='QuickJSON.JToken.FromObject(object)'></a>
 
-***
-### JToken.FromObject(object) Method
+## JToken.FromObject(object) Method
 
 Convert Object to JToken tree   
            Beware of using this except for the simpliest classes, use one below and control the ignored/max recursion
@@ -537,7 +502,7 @@ Convert Object to JToken tree
 ```csharp
 public static QuickJSON.JToken FromObject(object obj);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.FromObject(object).obj'></a>
 
@@ -545,21 +510,20 @@ public static QuickJSON.JToken FromObject(object obj);
 
 Object to convert from
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')  
 JToken tree
 
 <a name='QuickJSON.JToken.FromObject(object,bool,System.Type[],int,System.Reflection.BindingFlags)'></a>
 
-***
-### JToken.FromObject(object, bool, Type[], int, BindingFlags) Method
+## JToken.FromObject(object, bool, Type[], int, BindingFlags) Method
 
 Convert Object to JToken tree
 
 ```csharp
 public static QuickJSON.JToken FromObject(object obj, bool ignoreunserialisable, System.Type[] ignored=null, int maxrecursiondepth=256, System.Reflection.BindingFlags membersearchflags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.FromObject(object,bool,System.Type[],int,System.Reflection.BindingFlags).obj'></a>
 
@@ -591,21 +555,20 @@ Maximum depth to recurse through the objects heirarchy
 
 Member search flags, to select what types of members are serialised
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')  
 Null if can't convert (error detected) or JToken tree
 
 <a name='QuickJSON.JToken.FromObjectWithError(object,bool,System.Type[],int,System.Reflection.BindingFlags)'></a>
 
-***
-### JToken.FromObjectWithError(object, bool, Type[], int, BindingFlags) Method
+## JToken.FromObjectWithError(object, bool, Type[], int, BindingFlags) Method
 
 Convert Object to JToken tree
 
 ```csharp
 public static QuickJSON.JToken FromObjectWithError(object obj, bool ignoreunserialisable, System.Type[] ignored=null, int maxrecursiondepth=256, System.Reflection.BindingFlags membersearchflags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.FromObjectWithError(object,bool,System.Type[],int,System.Reflection.BindingFlags).obj'></a>
 
@@ -637,14 +600,13 @@ Maximum depth to recurse through the objects heirarchy
 
 Member search flags, to select what types of members are serialised
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')  
 JToken error type if can't convert (check with IsInError, value has error reason) or JToken tree
 
 <a name='QuickJSON.JToken.GetEnumerator()'></a>
 
-***
-### JToken.GetEnumerator() Method
+## JToken.GetEnumerator() Method
 
 Get an Enumerator for the JToken
 
@@ -654,18 +616,17 @@ public System.Collections.Generic.IEnumerator<QuickJSON.JToken> GetEnumerator();
 
 Implements [GetEnumerator()](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1.GetEnumerator 'System.Collections.Generic.IEnumerable`1.GetEnumerator'), [GetEnumerator()](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.IEnumerable.GetEnumerator 'System.Collections.IEnumerable.GetEnumerator')
 
-##### Returns
+#### Returns
 [System.Collections.Generic.IEnumerator&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerator-1 'System.Collections.Generic.IEnumerator`1')[JToken](QuickJSON.JToken.md 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerator-1 'System.Collections.Generic.IEnumerator`1')
 
-##### Exceptions
+#### Exceptions
 
 [System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
 Thrown if used on an non indexed object
 
 <a name='QuickJSON.JToken.Last()'></a>
 
-***
-### JToken.Last() Method
+## JToken.Last() Method
 
 Get the last JToken
 
@@ -673,10 +634,10 @@ Get the last JToken
 public virtual QuickJSON.JToken Last();
 ```
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Exceptions
+#### Exceptions
 
 [System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
 Thrown if used on an non indexed object
@@ -686,8 +647,7 @@ If no items are present
 
 <a name='QuickJSON.JToken.LastOrDefault()'></a>
 
-***
-### JToken.LastOrDefault() Method
+## JToken.LastOrDefault() Method
 
 Get the last JToken or null if no elements are in the list
 
@@ -695,25 +655,24 @@ Get the last JToken or null if no elements are in the list
 public virtual QuickJSON.JToken LastOrDefault();
 ```
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Exceptions
+#### Exceptions
 
 [System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
 Thrown if used on an non indexed object
 
 <a name='QuickJSON.JToken.LoadTokens(System.Collections.Generic.IEnumerator_QuickJSON.JToken_)'></a>
 
-***
-### JToken.LoadTokens(IEnumerator<JToken>) Method
+## JToken.LoadTokens(IEnumerator<JToken>) Method
 
 Read the token stream at the current heirarchy level into the current enumerator JToken
 
 ```csharp
 public static bool LoadTokens(System.Collections.Generic.IEnumerator<QuickJSON.JToken> enumerator);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.LoadTokens(System.Collections.Generic.IEnumerator_QuickJSON.JToken_).enumerator'></a>
 
@@ -721,14 +680,13 @@ public static bool LoadTokens(System.Collections.Generic.IEnumerator<QuickJSON.J
 
 Current enumerator position. Will load the item at the enumerator will all fields found and then stop
 
-##### Returns
+#### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 true if loaded correctly
 
 <a name='QuickJSON.JToken.Null()'></a>
 
-***
-### JToken.Null() Method
+## JToken.Null() Method
 
 Creates a Null JToken
 
@@ -736,20 +694,19 @@ Creates a Null JToken
 public static QuickJSON.JToken Null();
 ```
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.Parse(QuickJSON.Utils.IStringParserQuick,string,QuickJSON.JToken.ParseOptions,char[],int)'></a>
 
-***
-### JToken.Parse(IStringParserQuick, string, ParseOptions, char[], int) Method
+## JToken.Parse(IStringParserQuick, string, ParseOptions, char[], int) Method
 
 Parse JSON text and produce a JToken tree. This is the lowest level parser allowing a buffer to be fed into it
 
 ```csharp
 public static QuickJSON.JToken Parse(QuickJSON.Utils.IStringParserQuick parser, out string error, QuickJSON.JToken.ParseOptions flags, char[] textbuffer, int stackdepth);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.Parse(QuickJSON.Utils.IStringParserQuick,string,QuickJSON.JToken.ParseOptions,char[],int).parser'></a>
 
@@ -781,26 +738,25 @@ Buffer to store JSON elements in
 
 Maximum depth of objects allowed in JSON
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')  
 JToken tree or null on error
 
-##### Exceptions
+#### Exceptions
 
 [JsonException](QuickJSON.JToken.JsonException.md 'QuickJSON.JToken.JsonException')  
 On error, and flags indicate throw on error, exception is thrown with the exception holding the reason
 
 <a name='QuickJSON.JToken.Parse(QuickJSON.Utils.IStringParserQuick,string,QuickJSON.JToken.ParseOptions,int,int)'></a>
 
-***
-### JToken.Parse(IStringParserQuick, string, ParseOptions, int, int) Method
+## JToken.Parse(IStringParserQuick, string, ParseOptions, int, int) Method
 
 Parse JSON text and produce a JToken tree
 
 ```csharp
 public static QuickJSON.JToken Parse(QuickJSON.Utils.IStringParserQuick parser, out string error, QuickJSON.JToken.ParseOptions flags, int charbufsize, int stackdepth);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.Parse(QuickJSON.Utils.IStringParserQuick,string,QuickJSON.JToken.ParseOptions,int,int).parser'></a>
 
@@ -832,26 +788,25 @@ Maximum length of a JSON element
 
 Maximum depth of objects allowed in JSON
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')  
 JToken tree or null on error
 
-##### Exceptions
+#### Exceptions
 
 [JsonException](QuickJSON.JToken.JsonException.md 'QuickJSON.JToken.JsonException')  
 On error, and flags indicate throw on error, exception is thrown with the exception holding the reason
 
 <a name='QuickJSON.JToken.Parse(string,QuickJSON.JToken.ParseOptions)'></a>
 
-***
-### JToken.Parse(string, ParseOptions) Method
+## JToken.Parse(string, ParseOptions) Method
 
 Parse JSON text and produce a JToken tree
 
 ```csharp
 public static QuickJSON.JToken Parse(string text, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.Parse(string,QuickJSON.JToken.ParseOptions).text'></a>
 
@@ -865,26 +820,25 @@ Text to parse
 
 Parser flags
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')  
 Null on error, or JToken tree
 
-##### Exceptions
+#### Exceptions
 
 [JsonException](QuickJSON.JToken.JsonException.md 'QuickJSON.JToken.JsonException')  
 On error, and flags indicate throw on error, exception is thrown with the exception holding the reason
 
 <a name='QuickJSON.JToken.Parse(string,string,QuickJSON.JToken.ParseOptions)'></a>
 
-***
-### JToken.Parse(string, string, ParseOptions) Method
+## JToken.Parse(string, string, ParseOptions) Method
 
 Parse JSON text and produce a JToken tree
 
 ```csharp
 public static QuickJSON.JToken Parse(string text, out string error, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.Parse(string,string,QuickJSON.JToken.ParseOptions).text'></a>
 
@@ -904,26 +858,25 @@ Null on success, or error text
 
 Parser flags
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')  
 JToken tree or null on error
 
-##### Exceptions
+#### Exceptions
 
 [JsonException](QuickJSON.JToken.JsonException.md 'QuickJSON.JToken.JsonException')  
 On error, and flags indicate throw on error, exception is thrown with the exception holding the reason
 
 <a name='QuickJSON.JToken.Parse(System.IO.TextReader,string,QuickJSON.JToken.ParseOptions,int,int)'></a>
 
-***
-### JToken.Parse(TextReader, string, ParseOptions, int, int) Method
+## JToken.Parse(TextReader, string, ParseOptions, int, int) Method
 
 Parse JSON text and produce a JToken tree
 
 ```csharp
 public static QuickJSON.JToken Parse(System.IO.TextReader trx, out string error, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None, int chunksize=16384, int charbufsize=16384);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.Parse(System.IO.TextReader,string,QuickJSON.JToken.ParseOptions,int,int).trx'></a>
 
@@ -955,26 +908,25 @@ Text reader chunk buffer size, bigger the better
 
 Maximum length of a JSON element
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')  
 JToken tree or null on error
 
-##### Exceptions
+#### Exceptions
 
 [JsonException](QuickJSON.JToken.JsonException.md 'QuickJSON.JToken.JsonException')  
 On error, and flags indicate throw on error, exception is thrown with the exception holding the reason
 
 <a name='QuickJSON.JToken.ParseThrow(string,QuickJSON.JToken.ParseOptions)'></a>
 
-***
-### JToken.ParseThrow(string, ParseOptions) Method
+## JToken.ParseThrow(string, ParseOptions) Method
 
 Parse JSON text and produce a JToken tree. Throw a exception on error
 
 ```csharp
 public static QuickJSON.JToken ParseThrow(string text, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.ParseThrow(string,QuickJSON.JToken.ParseOptions).text'></a>
 
@@ -988,19 +940,18 @@ Text to parse
 
 Parser flags
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')  
 JToken tree
 
-##### Exceptions
+#### Exceptions
 
 [JsonException](QuickJSON.JToken.JsonException.md 'QuickJSON.JToken.JsonException')  
 On error exception is thrown with the exception holding the reason
 
 <a name='QuickJSON.JToken.ParseThrowCommaEOL(string)'></a>
 
-***
-### JToken.ParseThrowCommaEOL(string) Method
+## JToken.ParseThrowCommaEOL(string) Method
 
 Parse JSON text and produce a JToken tree.   
            Parse flags are AllowTrailingCommas | CheckEOL | ThrowOnError
@@ -1008,7 +959,7 @@ Parse JSON text and produce a JToken tree.
 ```csharp
 public static QuickJSON.JToken ParseThrowCommaEOL(string text);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.ParseThrowCommaEOL(string).text'></a>
 
@@ -1016,19 +967,18 @@ public static QuickJSON.JToken ParseThrowCommaEOL(string text);
 
 Text to parse
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')  
 JToken tree
 
-##### Exceptions
+#### Exceptions
 
 [JsonException](QuickJSON.JToken.JsonException.md 'QuickJSON.JToken.JsonException')  
 On error exception is thrown with the exception holding the reason
 
 <a name='QuickJSON.JToken.ParseToken(QuickJSON.Utils.IStringParserQuick,QuickJSON.JToken.ParseOptions,int)'></a>
 
-***
-### JToken.ParseToken(IStringParserQuick, ParseOptions, int) Method
+## JToken.ParseToken(IStringParserQuick, ParseOptions, int) Method
 
 Read a token string and return one by one the JTokens.   
            Will return JToken EndArray and JToken EndObject to indicate end of those objects
@@ -1036,7 +986,7 @@ Read a token string and return one by one the JTokens.
 ```csharp
 public static System.Collections.Generic.IEnumerable<QuickJSON.JToken> ParseToken(QuickJSON.Utils.IStringParserQuick parser, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None, int charbufsize=16384);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.ParseToken(QuickJSON.Utils.IStringParserQuick,QuickJSON.JToken.ParseOptions,int).parser'></a>
 
@@ -1056,19 +1006,18 @@ JSON Parser flags
 
 Maximum length of a JSON element
 
-##### Returns
+#### Returns
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[JToken](QuickJSON.JToken.md 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 Next token, or Null at end of text
 
-##### Exceptions
+#### Exceptions
 
 [TokenException](QuickJSON.JToken.TokenException.md 'QuickJSON.JToken.TokenException')  
 Exception when token reader fails
 
 <a name='QuickJSON.JToken.ParseToken(string,QuickJSON.JToken.ParseOptions,int)'></a>
 
-***
-### JToken.ParseToken(string, ParseOptions, int) Method
+## JToken.ParseToken(string, ParseOptions, int) Method
 
 Read a token string and return one by one the JTokens.   
            Will return JToken EndArray and JToken EndObject to indicate end of those objects
@@ -1076,7 +1025,7 @@ Read a token string and return one by one the JTokens.
 ```csharp
 public static System.Collections.Generic.IEnumerable<QuickJSON.JToken> ParseToken(string text, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None, int charbufsize=16384);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.ParseToken(string,QuickJSON.JToken.ParseOptions,int).text'></a>
 
@@ -1096,19 +1045,18 @@ JSON Parser flags
 
 Maximum length of a JSON element
 
-##### Returns
+#### Returns
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[JToken](QuickJSON.JToken.md 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 Next token, or Null at end of text
 
-##### Exceptions
+#### Exceptions
 
 [TokenException](QuickJSON.JToken.TokenException.md 'QuickJSON.JToken.TokenException')  
 Exception when token reader fails
 
 <a name='QuickJSON.JToken.ParseToken(System.IO.TextReader,QuickJSON.JToken.ParseOptions,int)'></a>
 
-***
-### JToken.ParseToken(TextReader, ParseOptions, int) Method
+## JToken.ParseToken(TextReader, ParseOptions, int) Method
 
 Read a token string and return one by one the JTokens.   
            Will return JToken EndArray and JToken EndObject to indicate end of those objects
@@ -1116,7 +1064,7 @@ Read a token string and return one by one the JTokens.
 ```csharp
 public static System.Collections.Generic.IEnumerable<QuickJSON.JToken> ParseToken(System.IO.TextReader tr, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None, int charbufsize=16384);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.ParseToken(System.IO.TextReader,QuickJSON.JToken.ParseOptions,int).tr'></a>
 
@@ -1136,19 +1084,18 @@ JSON Parser flags
 
 Maximum length of a JSON element
 
-##### Returns
+#### Returns
 [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[JToken](QuickJSON.JToken.md 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
 Next token, or Null at end of text
 
-##### Exceptions
+#### Exceptions
 
 [TokenException](QuickJSON.JToken.TokenException.md 'QuickJSON.JToken.TokenException')  
 Exception when token reader fails
 
 <a name='QuickJSON.JToken.ToString()'></a>
 
-***
-### JToken.ToString() Method
+## JToken.ToString() Method
 
 Convert to string default settings
 
@@ -1156,21 +1103,20 @@ Convert to string default settings
 public override string ToString();
 ```
 
-##### Returns
+#### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 JSON string representation
 
 <a name='QuickJSON.JToken.ToString(bool,string)'></a>
 
-***
-### JToken.ToString(bool, string) Method
+## JToken.ToString(bool, string) Method
 
 Convert to string
 
 ```csharp
 public string ToString(bool verbose=false, string oapad="  ");
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.ToString(bool,string).verbose'></a>
 
@@ -1184,21 +1130,20 @@ If verbose, pad the structure out
 
 Pad before objects or arrays are outputted (only for verbose=true) mode
 
-##### Returns
+#### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 JSON string representation
 
 <a name='QuickJSON.JToken.ToString(QuickJSON.JToken,string,string,string,bool)'></a>
 
-***
-### JToken.ToString(JToken, string, string, string, bool) Method
+## JToken.ToString(JToken, string, string, string, bool) Method
 
 Convert to string
 
 ```csharp
 public static string ToString(QuickJSON.JToken token, string prepad, string postpad, string oapad, bool stringliterals);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.ToString(QuickJSON.JToken,string,string,string,bool).token'></a>
 
@@ -1230,21 +1175,20 @@ Pad before objects or arrays are outputted
 
 true to output strings without escaping or quoting
 
-##### Returns
+#### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 JSON string representation
 
 <a name='QuickJSON.JToken.ToString(string)'></a>
 
-***
-### JToken.ToString(string) Method
+## JToken.ToString(string) Method
 
 Convert to string with ability to control the array/output pad
 
 ```csharp
 public string ToString(string oapad);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.ToString(string).oapad'></a>
 
@@ -1252,14 +1196,13 @@ public string ToString(string oapad);
 
 Pad before objects or arrays are outputted
 
-##### Returns
+#### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 JSON string representation
 
 <a name='QuickJSON.JToken.ToStringLiteral()'></a>
 
-***
-### JToken.ToStringLiteral() Method
+## JToken.ToStringLiteral() Method
 
 Convert to string with strings themselves being unquoted or escaped.  
            Useful for data extraction purposes
@@ -1268,582 +1211,553 @@ Convert to string with strings themselves being unquoted or escaped.
 public string ToStringLiteral();
 ```
 
-##### Returns
+#### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 JSON string representation
 
 <a name='QuickJSON.JToken.ValueEquals(object)'></a>
 
-***
-### JToken.ValueEquals(object) Method
+## JToken.ValueEquals(object) Method
 
 Is this token equal to another tokens value. Only for object types of string, int, uint, long, ulong, bool
 
 ```csharp
 public bool ValueEquals(object value);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.ValueEquals(object).value'></a>
 
 `value` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')
 
-##### Returns
+#### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
-#### Operators
+### Operators
 
 <a name='QuickJSON.JToken.op_Explicitbool(QuickJSON.JToken)'></a>
 
-***
-### JToken.explicit operator bool(JToken) Operator
+## JToken.explicit operator bool(JToken) Operator
 
 Explicit conversion of a JSON Token Boolean or Long to a bool.
 
 ```csharp
 public static bool explicit operator bool(QuickJSON.JToken tk);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_Explicitbool(QuickJSON.JToken).tk'></a>
 
 `tk` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
-##### Exceptions
+#### Exceptions
 
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')  
 If JToken is not of the right type
 
 <a name='QuickJSON.JToken.op_Explicitdouble(QuickJSON.JToken)'></a>
 
-***
-### JToken.explicit operator double(JToken) Operator
+## JToken.explicit operator double(JToken) Operator
 
 Explicit conversion of a JSON Token Unsigned Long, Long, BigInt or Double to a double.
 
 ```csharp
 public static double explicit operator double(QuickJSON.JToken tk);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_Explicitdouble(QuickJSON.JToken).tk'></a>
 
 `tk` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')
 
-##### Exceptions
+#### Exceptions
 
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')  
 If JToken is not of the right type
 
 <a name='QuickJSON.JToken.op_Explicitfloat(QuickJSON.JToken)'></a>
 
-***
-### JToken.explicit operator float(JToken) Operator
+## JToken.explicit operator float(JToken) Operator
 
 Explicit conversion of a JSON Token Unsigned Long, Long, BigInt or Double to an float.
 
 ```csharp
 public static float explicit operator float(QuickJSON.JToken tk);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_Explicitfloat(QuickJSON.JToken).tk'></a>
 
 `tk` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
 
-##### Exceptions
+#### Exceptions
 
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')  
 If JToken is not of the right type
 
 <a name='QuickJSON.JToken.op_Explicitint(QuickJSON.JToken)'></a>
 
-***
-### JToken.explicit operator int(JToken) Operator
+## JToken.explicit operator int(JToken) Operator
 
 Explicit conversion of a JSON Token Long or Double to an int.
 
 ```csharp
 public static int explicit operator int(QuickJSON.JToken tk);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_Explicitint(QuickJSON.JToken).tk'></a>
 
 `tk` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
 
-##### Exceptions
+#### Exceptions
 
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')  
 If JToken is not a Long or Double
 
 <a name='QuickJSON.JToken.op_Explicitlong(QuickJSON.JToken)'></a>
 
-***
-### JToken.explicit operator long(JToken) Operator
+## JToken.explicit operator long(JToken) Operator
 
 Explicit conversion of a JSON Token Long or Double to a long.
 
 ```csharp
 public static long explicit operator long(QuickJSON.JToken tk);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_Explicitlong(QuickJSON.JToken).tk'></a>
 
 `tk` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')
 
-##### Exceptions
+#### Exceptions
 
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')  
 If JToken is not a Long or Double
 
 <a name='QuickJSON.JToken.op_Explicitstring(QuickJSON.JToken)'></a>
 
-***
-### JToken.explicit operator string(JToken) Operator
+## JToken.explicit operator string(JToken) Operator
 
 Explicit conversion of a JSON Token Null or String to a string. Return null if JToken is not a Null or String
 
 ```csharp
 public static string explicit operator string(QuickJSON.JToken tk);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_Explicitstring(QuickJSON.JToken).tk'></a>
 
 `tk` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
 <a name='QuickJSON.JToken.op_ExplicitSystem.DateTime(QuickJSON.JToken)'></a>
 
-***
-### JToken.explicit operator DateTime(JToken) Operator
+## JToken.explicit operator DateTime(JToken) Operator
 
 Explicit conversion of a JSON Token String to a date. Return MinValue if JToken is not of the right type or date conversion fails
 
 ```csharp
 public static System.DateTime explicit operator DateTime(QuickJSON.JToken t);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ExplicitSystem.DateTime(QuickJSON.JToken).t'></a>
 
 `t` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.DateTime](https://docs.microsoft.com/en-us/dotnet/api/System.DateTime 'System.DateTime')
 
 <a name='QuickJSON.JToken.op_ExplicitSystem.Nullable_bool_(QuickJSON.JToken)'></a>
 
-***
-### JToken.explicit operator Nullable<bool>(JToken) Operator
+## JToken.explicit operator Nullable<bool>(JToken) Operator
 
 Explicit conversion of a JSON Token Boolean or Long to a bool. Return null if JToken is not of the right type
 
 ```csharp
 public static System.Nullable<bool> explicit operator Nullable<bool>(QuickJSON.JToken tk);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ExplicitSystem.Nullable_bool_(QuickJSON.JToken).tk'></a>
 
 `tk` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
 
 <a name='QuickJSON.JToken.op_ExplicitSystem.Nullable_double_(QuickJSON.JToken)'></a>
 
-***
-### JToken.explicit operator Nullable<double>(JToken) Operator
+## JToken.explicit operator Nullable<double>(JToken) Operator
 
 Explicit conversion of a JSON Token Long, Unsigned Long, BigInt or Double to a double?. Return null if JToken is not of the right type
 
 ```csharp
 public static System.Nullable<double> explicit operator Nullable<double>(QuickJSON.JToken tk);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ExplicitSystem.Nullable_double_(QuickJSON.JToken).tk'></a>
 
 `tk` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
 
 <a name='QuickJSON.JToken.op_ExplicitSystem.Nullable_float_(QuickJSON.JToken)'></a>
 
-***
-### JToken.explicit operator Nullable<float>(JToken) Operator
+## JToken.explicit operator Nullable<float>(JToken) Operator
 
 Explicit conversion of a JSON Token Long, Unsigned Long, BigInt or Double to a float?. Return null if JToken is not of the right type
 
 ```csharp
 public static System.Nullable<float> explicit operator Nullable<float>(QuickJSON.JToken tk);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ExplicitSystem.Nullable_float_(QuickJSON.JToken).tk'></a>
 
 `tk` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
 
 <a name='QuickJSON.JToken.op_ExplicitSystem.Nullable_int_(QuickJSON.JToken)'></a>
 
-***
-### JToken.explicit operator Nullable<int>(JToken) Operator
+## JToken.explicit operator Nullable<int>(JToken) Operator
 
 Explicit conversion of a JSON Token Long or Double to an int?. Return null if JToken is not a Long or Double
 
 ```csharp
 public static System.Nullable<int> explicit operator Nullable<int>(QuickJSON.JToken tk);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ExplicitSystem.Nullable_int_(QuickJSON.JToken).tk'></a>
 
 `tk` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
 
 <a name='QuickJSON.JToken.op_ExplicitSystem.Nullable_long_(QuickJSON.JToken)'></a>
 
-***
-### JToken.explicit operator Nullable<long>(JToken) Operator
+## JToken.explicit operator Nullable<long>(JToken) Operator
 
 Explicit conversion of a JSON Token Long or Double to a long?. Return null if JToken is not a Long or Double
 
 ```csharp
 public static System.Nullable<long> explicit operator Nullable<long>(QuickJSON.JToken tk);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ExplicitSystem.Nullable_long_(QuickJSON.JToken).tk'></a>
 
 `tk` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
 
 <a name='QuickJSON.JToken.op_ExplicitSystem.Nullable_uint_(QuickJSON.JToken)'></a>
 
-***
-### JToken.explicit operator Nullable<uint>(JToken) Operator
+## JToken.explicit operator Nullable<uint>(JToken) Operator
 
 Explicit conversion of a JSON Token Long or Double to an uint?. Return null if JToken is not a Long or Double or negative
 
 ```csharp
 public static System.Nullable<uint> explicit operator Nullable<uint>(QuickJSON.JToken tk);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ExplicitSystem.Nullable_uint_(QuickJSON.JToken).tk'></a>
 
 `tk` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.UInt32](https://docs.microsoft.com/en-us/dotnet/api/System.UInt32 'System.UInt32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
 
 <a name='QuickJSON.JToken.op_ExplicitSystem.Nullable_ulong_(QuickJSON.JToken)'></a>
 
-***
-### JToken.explicit operator Nullable<ulong>(JToken) Operator
+## JToken.explicit operator Nullable<ulong>(JToken) Operator
 
 Explicit conversion of a JSON Token Unsigned Long, Long or Double to an unsigned long?. Return null if JToken is not a Long or Double or negative
 
 ```csharp
 public static System.Nullable<ulong> explicit operator Nullable<ulong>(QuickJSON.JToken tk);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ExplicitSystem.Nullable_ulong_(QuickJSON.JToken).tk'></a>
 
 `tk` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.UInt64](https://docs.microsoft.com/en-us/dotnet/api/System.UInt64 'System.UInt64')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')
 
 <a name='QuickJSON.JToken.op_Explicituint(QuickJSON.JToken)'></a>
 
-***
-### JToken.explicit operator uint(JToken) Operator
+## JToken.explicit operator uint(JToken) Operator
 
 Explicit conversion of a JSON Token Long or Double to an unsigned int.
 
 ```csharp
 public static uint explicit operator uint(QuickJSON.JToken tk);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_Explicituint(QuickJSON.JToken).tk'></a>
 
 `tk` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.UInt32](https://docs.microsoft.com/en-us/dotnet/api/System.UInt32 'System.UInt32')
 
-##### Exceptions
+#### Exceptions
 
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')  
 If JToken is not a Long or Double or negative.
 
 <a name='QuickJSON.JToken.op_Explicitulong(QuickJSON.JToken)'></a>
 
-***
-### JToken.explicit operator ulong(JToken) Operator
+## JToken.explicit operator ulong(JToken) Operator
 
 Explicit conversion of a JSON Token Unsigned Long, Long or Double to an unsigned long.
 
 ```csharp
 public static ulong explicit operator ulong(QuickJSON.JToken tk);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_Explicitulong(QuickJSON.JToken).tk'></a>
 
 `tk` [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
-##### Returns
+#### Returns
 [System.UInt64](https://docs.microsoft.com/en-us/dotnet/api/System.UInt64 'System.UInt64')
 
-##### Exceptions
+#### Exceptions
 
 [System.InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidOperationException 'System.InvalidOperationException')  
 If JToken is not of the right type or negative
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(bool)'></a>
 
-***
-### JToken.implicit operator JToken(bool) Operator
+## JToken.implicit operator JToken(bool) Operator
 
 Implicit conversion of a bool to a JSON token of the type Bool
 
 ```csharp
 public static QuickJSON.JToken implicit operator JToken(bool v);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(bool).v'></a>
 
 `v` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(byte)'></a>
 
-***
-### JToken.implicit operator JToken(byte) Operator
+## JToken.implicit operator JToken(byte) Operator
 
 Implicit conversion of a byte to a JSON token of the type Long
 
 ```csharp
 public static QuickJSON.JToken implicit operator JToken(byte v);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(byte).v'></a>
 
 `v` [System.Byte](https://docs.microsoft.com/en-us/dotnet/api/System.Byte 'System.Byte')
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(char)'></a>
 
-***
-### JToken.implicit operator JToken(char) Operator
+## JToken.implicit operator JToken(char) Operator
 
 Implicit conversion of a character to a JSON token of the type String
 
 ```csharp
 public static QuickJSON.JToken implicit operator JToken(char v);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(char).v'></a>
 
 `v` [System.Char](https://docs.microsoft.com/en-us/dotnet/api/System.Char 'System.Char')
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(decimal)'></a>
 
-***
-### JToken.implicit operator JToken(decimal) Operator
+## JToken.implicit operator JToken(decimal) Operator
 
 Implicit conversion of a decimal to a JSON token of the type Long
 
 ```csharp
 public static QuickJSON.JToken implicit operator JToken(decimal v);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(decimal).v'></a>
 
 `v` [System.Decimal](https://docs.microsoft.com/en-us/dotnet/api/System.Decimal 'System.Decimal')
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(double)'></a>
 
-***
-### JToken.implicit operator JToken(double) Operator
+## JToken.implicit operator JToken(double) Operator
 
 Implicit conversion of a double to a JSON token of the type Double
 
 ```csharp
 public static QuickJSON.JToken implicit operator JToken(double v);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(double).v'></a>
 
 `v` [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(float)'></a>
 
-***
-### JToken.implicit operator JToken(float) Operator
+## JToken.implicit operator JToken(float) Operator
 
 Implicit conversion of a float to a JSON token of the type Double
 
 ```csharp
 public static QuickJSON.JToken implicit operator JToken(float v);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(float).v'></a>
 
 `v` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(int)'></a>
 
-***
-### JToken.implicit operator JToken(int) Operator
+## JToken.implicit operator JToken(int) Operator
 
 Implicit conversion of a int to a JSON token of the type Long
 
 ```csharp
 public static QuickJSON.JToken implicit operator JToken(int v);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(int).v'></a>
 
 `v` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(long)'></a>
 
-***
-### JToken.implicit operator JToken(long) Operator
+## JToken.implicit operator JToken(long) Operator
 
 Implicit conversion of a long to a JSON token of the type Long
 
 ```csharp
 public static QuickJSON.JToken implicit operator JToken(long v);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(long).v'></a>
 
 `v` [System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(sbyte)'></a>
 
-***
-### JToken.implicit operator JToken(sbyte) Operator
+## JToken.implicit operator JToken(sbyte) Operator
 
 Implicit conversion of a sbyte to a JSON token of the type Long
 
 ```csharp
 public static QuickJSON.JToken implicit operator JToken(sbyte v);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(sbyte).v'></a>
 
 `v` [System.SByte](https://docs.microsoft.com/en-us/dotnet/api/System.SByte 'System.SByte')
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(short)'></a>
 
-***
-### JToken.implicit operator JToken(short) Operator
+## JToken.implicit operator JToken(short) Operator
 
 Implicit conversion of a short to a JSON token of the type Long
 
 ```csharp
 public static QuickJSON.JToken implicit operator JToken(short v);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(short).v'></a>
 
 `v` [System.Int16](https://docs.microsoft.com/en-us/dotnet/api/System.Int16 'System.Int16')
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(string)'></a>
 
-***
-### JToken.implicit operator JToken(string) Operator
+## JToken.implicit operator JToken(string) Operator
 
 Implicit conversion of a string to a JSON token of the type String
 
 ```csharp
 public static QuickJSON.JToken implicit operator JToken(string v);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(string).v'></a>
 
 `v` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(System.DateTime)'></a>
 
-***
-### JToken.implicit operator JToken(DateTime) Operator
+## JToken.implicit operator JToken(DateTime) Operator
 
 Implicit conversion of a DateTime to a JSON token of the type String.   
            In the zulu format yyyy-mm-ddThh-mm-ssZ or yyyy-mm-ddThh-mm-ss.fffZ
@@ -1851,77 +1765,73 @@ Implicit conversion of a DateTime to a JSON token of the type String.
 ```csharp
 public static QuickJSON.JToken implicit operator JToken(System.DateTime v);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(System.DateTime).v'></a>
 
 `v` [System.DateTime](https://docs.microsoft.com/en-us/dotnet/api/System.DateTime 'System.DateTime')
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(uint)'></a>
 
-***
-### JToken.implicit operator JToken(uint) Operator
+## JToken.implicit operator JToken(uint) Operator
 
 Implicit conversion of a unsigned int to a JSON token of the type Long
 
 ```csharp
 public static QuickJSON.JToken implicit operator JToken(uint v);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(uint).v'></a>
 
 `v` [System.UInt32](https://docs.microsoft.com/en-us/dotnet/api/System.UInt32 'System.UInt32')
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(ulong)'></a>
 
-***
-### JToken.implicit operator JToken(ulong) Operator
+## JToken.implicit operator JToken(ulong) Operator
 
 Implicit conversion of a ulong to a JSON token of the type Unsigned Long
 
 ```csharp
 public static QuickJSON.JToken implicit operator JToken(ulong v);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(ulong).v'></a>
 
 `v` [System.UInt64](https://docs.microsoft.com/en-us/dotnet/api/System.UInt64 'System.UInt64')
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(ushort)'></a>
 
-***
-### JToken.implicit operator JToken(ushort) Operator
+## JToken.implicit operator JToken(ushort) Operator
 
 Implicit conversion of a unsigned short to a JSON token of the type Long
 
 ```csharp
 public static QuickJSON.JToken implicit operator JToken(ushort v);
 ```
-##### Parameters
+#### Parameters
 
 <a name='QuickJSON.JToken.op_ImplicitQuickJSON.JToken(ushort).v'></a>
 
 `v` [System.UInt16](https://docs.microsoft.com/en-us/dotnet/api/System.UInt16 'System.UInt16')
 
-##### Returns
+#### Returns
 [JToken](QuickJSON.JToken.md 'QuickJSON.JToken')
-#### Explicit Interface Implementations
+### Explicit Interface Implementations
 
 <a name='QuickJSON.JToken.System.Collections.IEnumerable.GetEnumerator()'></a>
 
-***
-### JToken.System.Collections.IEnumerable.GetEnumerator() Method
+## JToken.System.Collections.IEnumerable.GetEnumerator() Method
 
 Get a IEnumerator for the JToken
 
@@ -1931,7 +1841,7 @@ System.Collections.IEnumerator System.Collections.IEnumerable.GetEnumerator();
 
 Implements [GetEnumerator()](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.IEnumerable.GetEnumerator 'System.Collections.IEnumerable.GetEnumerator')
 
-##### Exceptions
+#### Exceptions
 
 [System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
 Thrown if used on an non indexed object
