@@ -505,7 +505,7 @@ public static QuickJSON.JToken Null();
 
 <a name='QuickJSON_JToken_Parse(QuickJSON_Utils_IStringParserQuick_string_QuickJSON_JToken_ParseOptions_char___int)'></a>
 ## JToken.Parse(IStringParserQuick, string, ParseOptions, char[], int) Method
-Parse JSON text and produce a JToken tree. This is the lowest level parser allowing a buffer to be fed into it
+TEST IT Parse JSON text and produce a JToken tree. This is the lowest level parser allowing a buffer to be fed into it
 ```csharp
 public static QuickJSON.JToken Parse(QuickJSON.Utils.IStringParserQuick parser, out string error, QuickJSON.JToken.ParseOptions flags, char[] textbuffer, int stackdepth);
 ```
@@ -519,7 +519,7 @@ A string parser based on IStringParserQuick
 Null on success, or error text
 
 <a name='QuickJSON_JToken_Parse(QuickJSON_Utils_IStringParserQuick_string_QuickJSON_JToken_ParseOptions_char___int)_flags'></a>
-`flags` [ParseOptions](QuickJSON_JToken#QuickJSON_JToken_Parse 'QuickJSON.JToken.ParseOptionsQuoted')
+`flags` [ParseOptions](QuickJSON_JToken#QuickJSON_JToken_ParseMainText 'QuickJSON.JToken.ParseOptionsQuoted')
 Parser flags
 
 <a name='QuickJSON_JToken_Parse(QuickJSON_Utils_IStringParserQuick_string_QuickJSON_JToken_ParseOptions_char___int)_textbuffer'></a>
