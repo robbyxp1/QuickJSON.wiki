@@ -1,4 +1,4 @@
-#### [QuickJSON](QuickJSON-Class-List.md 'QuickJSON-Class-List')
+#### [QuickJSON](QuickJSON-Class-List 'QuickJSON-Class-List')
 
 ## QuickJSON Assembly
 ### Namespaces
@@ -11,18 +11,18 @@ This namespace contains the Quick JSON parser
 
 | Classes | |
 | :--- | :--- |
-| [JArray](QuickJSON.JArray.md 'QuickJSON.JArray') | JSON Array object, holding a ordered list of JTokens |
-| [JObject](QuickJSON.JObject.md 'QuickJSON.JObject') | JSON Object, holding a list of JSON JTokens referenced by property names |
-| [JSONFormatter](QuickJSON.JSONFormatter.md 'QuickJSON.JSONFormatter') | Quick formatter using Fluent syntax, quick and easy way to make a JSON string |
-| [JSONFormatter.FormatterException](QuickJSON.JSONFormatter.FormatterException.md 'QuickJSON.JSONFormatter.FormatterException') | QuickJSONFormatter Error exception |
-| [JsonIgnoreAttribute](QuickJSON.JsonIgnoreAttribute.md 'QuickJSON.JsonIgnoreAttribute') | Ignore attribute. Attach to an member of a class to say don't serialise this item<br/>Applicable to FromObject and ToObject |
-| [JsonNameAttribute](QuickJSON.JsonNameAttribute.md 'QuickJSON.JsonNameAttribute') | Name attribute. Attach to an member of a class to indicate an alternate name to use in the JSON structure from its c# name.<br/>Applicable to FromObject and ToObject.  ToObject supports multiple names (any name in JSON will match this entry), FromObject only one. |
-| [JToken](QuickJSON.JToken.md 'QuickJSON.JToken') | JToken is the base type of all JSON Tokens.  JObject and JArray are derived from this<br/>Provides Parsers and Decoders for all JSON properties |
-| [JToken.JsonException](QuickJSON.JToken.JsonException.md 'QuickJSON.JToken.JsonException') | Exception Class for JSON Parsers. Holds Error string |
-| [JToken.TokenException](QuickJSON.JToken.TokenException.md 'QuickJSON.JToken.TokenException') | Exception when the token reader fails |
-| [JTokenExtensions](QuickJSON.JTokenExtensions.md 'QuickJSON.JTokenExtensions') | Class with extensions for JToken |
-| [JTokenExtensions.ToObjectError](QuickJSON.JTokenExtensions.ToObjectError.md 'QuickJSON.JTokenExtensions.ToObjectError') | Class to hold an conversion error |
-| [JTokenExtensionsGet](QuickJSON.JTokenExtensionsGet.md 'QuickJSON.JTokenExtensionsGet') | Extension class helpers for getting safely information from JTokens. <br/>Null may be passed as the JToken and it will return the default. this allows token["propertyname"].Str() safely even if propertyname does not exist. |
+| [JArray](QuickJSON.JArray 'QuickJSON.JArray') | JSON Array object, holding a ordered list of JTokens |
+| [JObject](QuickJSON.JObject 'QuickJSON.JObject') | JSON Object, holding a list of JSON JTokens referenced by property names |
+| [JSONFormatter](QuickJSON.JSONFormatter 'QuickJSON.JSONFormatter') | Quick formatter using Fluent syntax, quick and easy way to make a JSON string |
+| [JSONFormatter.FormatterException](QuickJSON.JSONFormatter.FormatterException 'QuickJSON.JSONFormatter.FormatterException') | QuickJSONFormatter Error exception |
+| [JsonIgnoreAttribute](QuickJSON.JsonIgnoreAttribute 'QuickJSON.JsonIgnoreAttribute') | Ignore attribute. Attach to an member of a class to say don't serialise this item<br/>Applicable to FromObject and ToObject |
+| [JsonNameAttribute](QuickJSON.JsonNameAttribute 'QuickJSON.JsonNameAttribute') | Name attribute. Attach to an member of a class to indicate an alternate name to use in the JSON structure from its c# name.<br/>Applicable to FromObject and ToObject.  ToObject supports multiple names (any name in JSON will match this entry), FromObject only one. |
+| [JToken](QuickJSON.JToken 'QuickJSON.JToken') | JToken is the base type of all JSON Tokens.  JObject and JArray are derived from this<br/>Provides Parsers and Decoders for all JSON properties |
+| [JToken.JsonException](QuickJSON.JToken.JsonException 'QuickJSON.JToken.JsonException') | Exception Class for JSON Parsers. Holds Error string |
+| [JToken.TokenException](QuickJSON.JToken.TokenException 'QuickJSON.JToken.TokenException') | Exception when the token reader fails |
+| [JTokenExtensions](QuickJSON.JTokenExtensions 'QuickJSON.JTokenExtensions') | Class with extensions for JToken |
+| [JTokenExtensions.ToObjectError](QuickJSON.JTokenExtensions.ToObjectError 'QuickJSON.JTokenExtensions.ToObjectError') | Class to hold an conversion error |
+| [JTokenExtensionsGet](QuickJSON.JTokenExtensionsGet 'QuickJSON.JTokenExtensionsGet') | Extension class helpers for getting safely information from JTokens. <br/>Null may be passed as the JToken and it will return the default. this allows token["propertyname"].Str() safely even if propertyname does not exist. |
 ### Enums
 
 <a name='QuickJSON.JToken.ParseOptions'></a>
@@ -163,9 +163,9 @@ This namespace contains the Quick JSON Utilities
 
 | Classes | |
 | :--- | :--- |
-| [StringParserQuick](QuickJSON.Utils.StringParserQuick.md 'QuickJSON.Utils.StringParserQuick') | String Parser Quick for JSON system. |
-| [StringParserQuickTextReader](QuickJSON.Utils.StringParserQuickTextReader.md 'QuickJSON.Utils.StringParserQuickTextReader') | Text Reader Parser Quick for JSON system. |
+| [StringParserQuick](QuickJSON.Utils.StringParserQuick 'QuickJSON.Utils.StringParserQuick') | String Parser Quick for JSON system. |
+| [StringParserQuickTextReader](QuickJSON.Utils.StringParserQuickTextReader 'QuickJSON.Utils.StringParserQuickTextReader') | Text Reader Parser Quick for JSON system. |
 
 | Interfaces | |
 | :--- | :--- |
-| [IStringParserQuick](QuickJSON.Utils.IStringParserQuick.md 'QuickJSON.Utils.IStringParserQuick') | Interface for parsers for QuickJSON |
+| [IStringParserQuick](QuickJSON.Utils.IStringParserQuick 'QuickJSON.Utils.IStringParserQuick') | Interface for parsers for QuickJSON |
