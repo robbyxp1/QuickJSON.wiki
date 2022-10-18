@@ -562,7 +562,7 @@ A string parser based on IStringParserQuick
 Null on success, or error text
 
 <a name='QuickJSON_JToken_Parse(QuickJSON_Utils_IStringParserQuick_string_QuickJSON_JToken_ParseOptions_char___int)_flags'></a>
-`flags` [ParseOptions](JToken#QuickJSON.JToken.ParseOptions 'QuickJSON.JToken.ParseOptions Enum')
+`flags` [ParseOptions](JToken#QuickJSON.JToken.ParseOptions 'QuickJSON.JToken.ParseOptions')
 Parser flags
 
 <a name='QuickJSON_JToken_Parse(QuickJSON_Utils_IStringParserQuick_string_QuickJSON_JToken_ParseOptions_char___int)_textbuffer'></a>
@@ -1430,7 +1430,7 @@ Implements [GetEnumerator()](https://docs.microsoft.com/en-us/dotnet/api/System.
 # Enums
 <a name='QuickJSON_JToken_ParseOptions'></a>
 ***
-### QuickJSON.JToken.ParseOptions Enum
+### QuickJSON.JToken.ParseOptions
 Parse options for QuickJSON Parser
 ```csharp
 public enum JToken.ParseOptions
