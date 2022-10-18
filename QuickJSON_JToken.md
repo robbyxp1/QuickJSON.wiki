@@ -519,7 +519,7 @@ A string parser based on IStringParserQuick
 Null on success, or error text
 
 <a name='QuickJSON_JToken_Parse(QuickJSON_Utils_IStringParserQuick_string_QuickJSON_JToken_ParseOptions_char___int)_flags'></a>
-`flags` [ParseOptions](QuickJSON_JToken#QuickJSON_JToken_Parse 'QuickJSON.JToken.ParseOptions')
+`flags` [ParseOptions](QuickJSON_JToken#QuickJSON_JToken_Parse 'QuickJSON.JToken.ParseOptionsQuoted')
 Parser flags
 
 <a name='QuickJSON_JToken_Parse(QuickJSON_Utils_IStringParserQuick_string_QuickJSON_JToken_ParseOptions_char___int)_textbuffer'></a>
