@@ -27,6 +27,7 @@ This namespace contains the Quick JSON Utilities
 # Classes
 | Classes | |
 | :--- | :--- |
+| [Extensions](Utils.Extensions 'QuickJSON.Utils.Extensions') | Extension class helpers for JSON system.<br/> |
 | [StringParserQuick](Utils.StringParserQuick 'QuickJSON.Utils.StringParserQuick') | String Parser Quick for JSON system.<br/> |
 | [StringParserQuickTextReader](Utils.StringParserQuickTextReader 'QuickJSON.Utils.StringParserQuickTextReader') | Text Reader Parser Quick for JSON system.  <br/> |
 

@@ -45,7 +45,7 @@ void BackUp();
 <a name='QuickJSON_Utils_IStringParserQuick_ChecksumCharBlock(System_Func_char_bool__bool)'></a>
 ***
 ### IStringParserQuick.ChecksumCharBlock(Func&lt;char,bool&gt;, bool) Method
-produce a checksum on the next char block
+Calculate a checksum on the next char block. 
 ```csharp
 uint ChecksumCharBlock(System.Func<char,bool> test, bool skipafter=true);
 ```
@@ -150,7 +150,7 @@ New JToken of number, Long, BigInt or Double. Null if failed
 <a name='QuickJSON_Utils_IStringParserQuick_JNextValue(char___bool)'></a>
 ***
 ### IStringParserQuick.JNextValue(char[], bool) Method
-Read next value : bool, string, number: long, ulong, bigint or double.  Then skip on
+Read next token value from string then skip on
 ```csharp
 QuickJSON.JToken JNextValue(char[] buffer, bool inarray);
 ```
@@ -165,12 +165,12 @@ True if in a json array
   
 ##### Returns
 [JToken](JToken 'QuickJSON.JToken')  
-New JToken of number, Long, BigInt or Double. Null if failed
+New JToken of string, Long, ULong, BigInt or Double, Bool. Null if failed
   
 <a name='QuickJSON_Utils_IStringParserQuick_NextCharBlock(char___System_Func_char_bool__bool)'></a>
 ***
 ### IStringParserQuick.NextCharBlock(char[], Func&lt;char,bool&gt;, bool) Method
-Read next token.
+Read a character block.
 ```csharp
 int NextCharBlock(char[] buffer, System.Func<char,bool> test, bool skipafter=true);
 ```
@@ -181,7 +181,7 @@ Buffer to place string into
   
 <a name='QuickJSON_Utils_IStringParserQuick_NextCharBlock(char___System_Func_char_bool__bool)_test'></a>
 `test` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Char](https://docs.microsoft.com/en-us/dotnet/api/System.Char 'System.Char')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')  
-Test character, if true, accept it and continue
+Test function, if true, accept it, else stop here (without removing it)
   
 <a name='QuickJSON_Utils_IStringParserQuick_NextCharBlock(char___System_Func_char_bool__bool)_skipafter'></a>
 `skipafter` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
