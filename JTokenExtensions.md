@@ -76,8 +76,10 @@ If null, object is newed. If given, start from this object. Will except if it an
 [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
 Object containing fields filled by JToken, or a object of ToObjectError on named error, or null if no tokens
 ##### Exceptions
+[System.Exception](https://docs.microsoft.com/en-us/dotnet/api/System.Exception 'System.Exception')  
+Generic exception
 [System.InvalidCastException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidCastException 'System.InvalidCastException')  
-If a type failure occurs (TBD - not sure this is still applicable.)  
+If a type failure occurs.  Other excepections could also occur.  
            
   
 <a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object)'></a>

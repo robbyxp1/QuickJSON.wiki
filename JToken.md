@@ -891,7 +891,7 @@ Pad before objects or arrays are outputted
   
 <a name='QuickJSON_JToken_ToString(QuickJSON_JToken_string_string_string_bool)_stringliterals'></a>
 `stringliterals` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-true to output strings without escaping or quoting
+true to output strings or keys without escaping or quoting
   
 ##### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
@@ -912,6 +912,39 @@ Pad before objects or arrays are outputted
 ##### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 JSON string representation
+  
+<a name='QuickJSON_JToken_ToStringBuilder(System_Text_StringBuilder_QuickJSON_JToken_string_string_string_bool)'></a>
+***
+### JToken.ToStringBuilder(StringBuilder, JToken, string, string, string, bool) Method
+Convert to string using string builder
+```csharp
+public static void ToStringBuilder(System.Text.StringBuilder str, QuickJSON.JToken token, string prepad, string postpad, string oapad, bool stringliterals);
+```
+##### Parameters
+<a name='QuickJSON_JToken_ToStringBuilder(System_Text_StringBuilder_QuickJSON_JToken_string_string_string_bool)_str'></a>
+`str` [System.Text.StringBuilder](https://docs.microsoft.com/en-us/dotnet/api/System.Text.StringBuilder 'System.Text.StringBuilder')  
+Stringbuilder to append to
+  
+<a name='QuickJSON_JToken_ToStringBuilder(System_Text_StringBuilder_QuickJSON_JToken_string_string_string_bool)_token'></a>
+`token` [JToken](JToken 'QuickJSON.JToken')  
+Token to convert
+  
+<a name='QuickJSON_JToken_ToStringBuilder(System_Text_StringBuilder_QuickJSON_JToken_string_string_string_bool)_prepad'></a>
+`prepad` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Pad before token is outputted
+  
+<a name='QuickJSON_JToken_ToStringBuilder(System_Text_StringBuilder_QuickJSON_JToken_string_string_string_bool)_postpad'></a>
+`postpad` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Pad after token is outputted
+  
+<a name='QuickJSON_JToken_ToStringBuilder(System_Text_StringBuilder_QuickJSON_JToken_string_string_string_bool)_oapad'></a>
+`oapad` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Pad before objects or arrays are outputted
+  
+<a name='QuickJSON_JToken_ToStringBuilder(System_Text_StringBuilder_QuickJSON_JToken_string_string_string_bool)_stringliterals'></a>
+`stringliterals` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true to output strings and key names without escaping or quoting
+  
   
 <a name='QuickJSON_JToken_ToStringLiteral()'></a>
 ***
@@ -1047,7 +1080,7 @@ public static string explicit operator string(QuickJSON.JToken tk);
 <a name='QuickJSON_JToken_op_ExplicitSystem_DateTime(QuickJSON_JToken)'></a>
 ***
 ### JToken.explicit operator DateTime(JToken) Operator
-Explicit conversion of a JSON Token String to a date. Return MinValue if JToken is not of the right type or date conversion fails
+Explicit conversion of a JSON Token String to a date, assuming UTC. Return MinValue if JToken is not of the right type or date conversion fails
 ```csharp
 public static System.DateTime explicit operator DateTime(QuickJSON.JToken t);
 ```

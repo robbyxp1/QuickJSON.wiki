@@ -139,7 +139,7 @@ Token to convert. Must be a string. May be null.
   
 ##### Returns
 [System.DateTime](https://docs.microsoft.com/en-us/dotnet/api/System.DateTime 'System.DateTime')  
-DateTime, or DateTime.MinValue if conversion fails
+DateTime with Kind=UTC, or DateTime.MinValue (with Kind=UTC) if conversion fails
   
 <a name='QuickJSON_JTokenExtensionsGet_Double(QuickJSON_JToken_double)'></a>
 ***
