@@ -3,7 +3,7 @@
 ***
 ### JTokenExtensionsGet Class
 Extension class helpers for getting safely information from JTokens.   
-Null may be passed as the JToken and it will return the default. this allows token["propertyname"].Str() safely even if propertyname does not exist.  )
+Null may be passed as the JToken and it will return the default. this allows token["propertyname"].Str() safely even if propertyname does not exist.  
 ```csharp
 public static class JTokenExtensionsGet
 ```

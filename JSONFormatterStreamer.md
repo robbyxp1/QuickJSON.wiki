@@ -8,7 +8,7 @@ public class JSONFormatterStreamer : QuickJSON.JSONFormatter,
 System.IDisposable
 ```
 
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [JSONFormatter](QuickJSON_JSONFormatter 'QuickJSON.JSONFormatter') &#129106; JSONFormatterStreamer  
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter') &#129106; JSONFormatterStreamer  
 
 Implements [System.IDisposable](https://docs.microsoft.com/en-us/dotnet/api/System.IDisposable 'System.IDisposable')  
 ***

@@ -1,5 +1,5 @@
 ﻿##### [QuickJSON](Class-List 'QuickJSON-Class-List')
-#### [QuickJSON](Class-List#QuickJSON 'QuickJSON').[JSONFormatter](QuickJSON_JSONFormatter 'QuickJSON.JSONFormatter')
+#### [QuickJSON](Class-List#QuickJSON 'QuickJSON').[JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter')
 ***
 ### JSONFormatter.FormatterException Class
 QuickJSONFormatter Error exception

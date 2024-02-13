@@ -7,7 +7,7 @@ JSON Array object, holding a ordered list of JTokens
 public class JArray : QuickJSON.JToken
 ```
 
-Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [JToken](QuickJSON_JToken 'QuickJSON.JToken') &#129106; JArray  
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [JToken](JToken 'QuickJSON.JToken') &#129106; JArray  
 ***
 # Constructors
 <a name='QuickJSON_JArray_JArray()'></a>
@@ -135,7 +135,7 @@ public void AddRange(System.Collections.Generic.IEnumerable<QuickJSON.JToken> o)
 ```
 ##### Parameters
 <a name='QuickJSON_JArray_AddRange(System_Collections_Generic_IEnumerable_QuickJSON_JToken_)_o'></a>
-`o` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[JToken](QuickJSON_JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+`o` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[JToken](JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
   
   
 <a name='QuickJSON_JArray_Clear()'></a>
@@ -174,7 +174,7 @@ Type to convert the value to
   
 ##### Parameters
 <a name='QuickJSON_JArray_Find_T_(System_Predicate_QuickJSON_JToken_)_predicate'></a>
-`predicate` [System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[JToken](QuickJSON_JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')  
+`predicate` [System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[JToken](JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')  
   
 ##### Returns
 [T](JArray#QuickJSON_JArray_Find_T_(System_Predicate_QuickJSON_JToken_)_T 'QuickJSON.JArray.Find&lt;T&gt;(System.Predicate&lt;QuickJSON.JToken&gt;).T')  
@@ -192,7 +192,7 @@ public QuickJSON.JToken Find(System.Predicate<QuickJSON.JToken> predicate);
 ```
 ##### Parameters
 <a name='QuickJSON_JArray_Find(System_Predicate_QuickJSON_JToken_)_predicate'></a>
-`predicate` [System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[JToken](QuickJSON_JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')  
+`predicate` [System.Predicate&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')[JToken](JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Predicate-1 'System.Predicate`1')  
   
 ##### Returns
 [JToken](JToken 'QuickJSON.JToken')  
