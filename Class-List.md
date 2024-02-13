@@ -18,7 +18,7 @@ This namespace contains the Quick JSON parser
 | [JsonNameAttribute](JsonNameAttribute 'QuickJSON.JsonNameAttribute') | Name attribute. Attach to an member of a class to indicate an alternate name to use in the JSON structure from its c# name.<br/>Applicable to FromObject and ToObject.  ToObject supports multiple names (any name in JSON will match this entry), FromObject only one.<br/> |
 | [JSONSchema](JSONSchema 'QuickJSON.JSONSchema') | JSchema is a static class holding experimental schema decoders<br/>Implements 2022-12 https://json-schema.org/specification<br/>Except If/then/else<br/>Except format (accepted but not checked)<br/> |
 | [JToken](JToken 'QuickJSON.JToken') | JToken is the base type of all JSON Tokens.  JObject and JArray are derived from this<br/>Provides Parsers and Decoders for all JSON properties<br/> |
-| [JTokenExtensions](JTokenExtensions 'QuickJSON.JTokenExtensions') | Class with extensions for JToken<br/> |
+| [JTokenExtensions](JTokenExtensions 'QuickJSON.JTokenExtensions') | Class which extends QuickJSON with the ability to create c# objects from JTokens<br/> |
 | [JTokenExtensionsGet](JTokenExtensionsGet 'QuickJSON.JTokenExtensionsGet') | Extension class helpers for getting safely information from JTokens. <br/>Null may be passed as the JToken and it will return the default. this allows token["propertyname"].Str() safely even if propertyname does not exist.<br/> |
   
 <a name='QuickJSON_Utils'></a>

@@ -2,7 +2,7 @@
 #### [QuickJSON](Class-List#QuickJSON 'QuickJSON')
 ***
 ### JTokenExtensions Class
-Class with extensions for JToken  
+Class which extends QuickJSON with the ability to create c# objects from JTokens  
 ```csharp
 public static class JTokenExtensions
 ```
@@ -37,7 +37,7 @@ Check custom attribute JsonNameAttribute and JsonIgnoreAttribute.  Setting this 
   
 ##### Returns
 [T](JTokenExtensions#QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_bool)_T 'QuickJSON.JTokenExtensions.ToObject&lt;T&gt;(QuickJSON.JToken, bool, bool).T')  
-New object T containing fields filled by JToken, or default(T) (null) on error. 
+New object T containing fields filled by JToken, or default(T) on error. 
   
 <a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object)'></a>
 ***
@@ -121,7 +121,8 @@ Object containing fields filled by JToken, or a object of ToObjectError on named
 <a name='QuickJSON_JTokenExtensions_ToObjectQ_T_(QuickJSON_JToken)'></a>
 ***
 ### JTokenExtensions.ToObjectQ&lt;T&gt;(JToken) Method
-Convert the JToken tree to an object of type T 
+Convert the JToken tree to an object of type T.   
+           Type errors are not ignored, custom attributes are not checked (increasing speed)
 ```csharp
 public static T ToObjectQ<T>(this QuickJSON.JToken token);
 ```
