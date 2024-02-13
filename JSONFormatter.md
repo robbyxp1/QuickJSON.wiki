@@ -13,6 +13,7 @@ Derived
 &#8627; [JSONFormatterStreamer](JSONFormatterStreamer 'QuickJSON.JSONFormatterStreamer')  
 ***
 # Constructors
+<a name='QuickJSON_JSONFormatter_JSONFormatter()'></a>
 ***
 ### JSONFormatter.JSONFormatter() Constructor
 Constructor 
@@ -22,6 +23,7 @@ public JSONFormatter();
   
 ***
 # Properties
+<a name='QuickJSON_JSONFormatter_CurrentText'></a>
 ***
 ### JSONFormatter.CurrentText Property
 For debugging purposes, return current text state. Use Get() to properly close and get the text 
@@ -31,6 +33,7 @@ public string CurrentText { get; }
 ##### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
   
+<a name='QuickJSON_JSONFormatter_Length'></a>
 ***
 ### JSONFormatter.Length Property
 How big is the JSON string
@@ -42,6 +45,7 @@ public int Length { get; }
   
 ***
 # Methods
+<a name='QuickJSON_JSONFormatter_Array(string)'></a>
 ***
 ### JSONFormatter.Array(string) Method
 Start an array, either unnamed (at start or in array) or with property name when in object
@@ -49,6 +53,7 @@ Start an array, either unnamed (at start or in array) or with property name when
 public QuickJSON.JSONFormatter Array(string name=null);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_Array(string)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 ##### Returns
@@ -58,6 +63,7 @@ public QuickJSON.JSONFormatter Array(string name=null);
 Thrown if adding to an array or start with a property name, or if adding to an object without a property name  
             
   
+<a name='QuickJSON_JSONFormatter_Clear()'></a>
 ***
 ### JSONFormatter.Clear() Method
 Clear the buffer
@@ -65,6 +71,7 @@ Clear the buffer
 public void Clear();
 ```
   
+<a name='QuickJSON_JSONFormatter_Close(int)'></a>
 ***
 ### JSONFormatter.Close(int) Method
 Close the current array, object. Can close multiple levels if depth is greater than one 
@@ -72,11 +79,13 @@ Close the current array, object. Can close multiple levels if depth is greater t
 public QuickJSON.JSONFormatter Close(int depth=1);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_Close(int)_depth'></a>
 `depth` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 ##### Returns
 [JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter')  
   
+<a name='QuickJSON_JSONFormatter_Get()'></a>
 ***
 ### JSONFormatter.Get() Method
 Close the JSON stream and return the JSON string representation
@@ -86,6 +95,7 @@ public string Get();
 ##### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
+<a name='QuickJSON_JSONFormatter_LF()'></a>
 ***
 ### JSONFormatter.LF() Method
 Format the JSON output with a LF at this point 
@@ -95,6 +105,7 @@ public QuickJSON.JSONFormatter LF();
 ##### Returns
 [JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter')  
   
+<a name='QuickJSON_JSONFormatter_Object(string)'></a>
 ***
 ### JSONFormatter.Object(string) Method
 Start an object, either unnamed (at start or in array) or property name 
@@ -102,6 +113,7 @@ Start an object, either unnamed (at start or in array) or property name
 public QuickJSON.JSONFormatter Object(string name=null);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_Object(string)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 ##### Returns
@@ -111,6 +123,7 @@ public QuickJSON.JSONFormatter Object(string name=null);
 Thrown if adding to an array or start with a property name, or if adding to an object without a property name  
             
   
+<a name='QuickJSON_JSONFormatter_Prefix(bool)'></a>
 ***
 ### JSONFormatter.Prefix(bool) Method
 Internal prefix function  
@@ -118,10 +131,12 @@ Internal prefix function
 protected virtual void Prefix(bool named);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_Prefix(bool)_named'></a>
 `named` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 is named parameter 
   
   
+<a name='QuickJSON_JSONFormatter_ToFluent(QuickJSON_JToken_bool)'></a>
 ***
 ### JSONFormatter.ToFluent(JToken, bool) Method
 Convert a JToken to fluent code  
@@ -129,15 +144,18 @@ Convert a JToken to fluent code
 public static string ToFluent(QuickJSON.JToken tk, bool lf=false);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_ToFluent(QuickJSON_JToken_bool)_tk'></a>
 `tk` [JToken](JToken 'QuickJSON.JToken')  
 Token tree
   
+<a name='QuickJSON_JSONFormatter_ToFluent(QuickJSON_JToken_bool)_lf'></a>
 `lf` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 if to index the code with new lines
   
 ##### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
+<a name='QuickJSON_JSONFormatter_ToFluent(QuickJSON_JToken_System_Text_StringBuilder_bool_string)'></a>
 ***
 ### JSONFormatter.ToFluent(JToken, StringBuilder, bool, string) Method
 Convert a JToken to fluent code  
@@ -145,19 +163,24 @@ Convert a JToken to fluent code
 public static void ToFluent(QuickJSON.JToken tk, System.Text.StringBuilder code, bool lf=false, string propertyname=null);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_ToFluent(QuickJSON_JToken_System_Text_StringBuilder_bool_string)_tk'></a>
 `tk` [JToken](JToken 'QuickJSON.JToken')  
 Token tree
   
+<a name='QuickJSON_JSONFormatter_ToFluent(QuickJSON_JToken_System_Text_StringBuilder_bool_string)_code'></a>
 `code` [System.Text.StringBuilder](https://docs.microsoft.com/en-us/dotnet/api/System.Text.StringBuilder 'System.Text.StringBuilder')  
 build into stringbuilder
   
+<a name='QuickJSON_JSONFormatter_ToFluent(QuickJSON_JToken_System_Text_StringBuilder_bool_string)_lf'></a>
 `lf` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 if to index the code with new lines
   
+<a name='QuickJSON_JSONFormatter_ToFluent(QuickJSON_JToken_System_Text_StringBuilder_bool_string)_propertyname'></a>
 `propertyname` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 Pass the property name to this level. Null on start
   
   
+<a name='QuickJSON_JSONFormatter_V(bool)'></a>
 ***
 ### JSONFormatter.V(bool) Method
 Add an array element with bool value
@@ -165,6 +188,7 @@ Add an array element with bool value
 public QuickJSON.JSONFormatter V(bool value);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_V(bool)_value'></a>
 `value` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 ##### Returns
@@ -174,6 +198,7 @@ public QuickJSON.JSONFormatter V(bool value);
 Thrown if adding to an object because of no property name or if first element added  
             
   
+<a name='QuickJSON_JSONFormatter_V(double)'></a>
 ***
 ### JSONFormatter.V(double) Method
 Add an array element with a double value
@@ -181,6 +206,7 @@ Add an array element with a double value
 public QuickJSON.JSONFormatter V(double value);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_V(double)_value'></a>
 `value` [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')  
   
 ##### Returns
@@ -190,6 +216,7 @@ public QuickJSON.JSONFormatter V(double value);
 Thrown if adding to an object because of no property name or if first element added  
             
   
+<a name='QuickJSON_JSONFormatter_V(float)'></a>
 ***
 ### JSONFormatter.V(float) Method
 Add an array element with a float value
@@ -197,6 +224,7 @@ Add an array element with a float value
 public QuickJSON.JSONFormatter V(float value);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_V(float)_value'></a>
 `value` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
   
 ##### Returns
@@ -206,6 +234,7 @@ public QuickJSON.JSONFormatter V(float value);
 Thrown if adding to an object because of no property name or if first element added  
             
   
+<a name='QuickJSON_JSONFormatter_V(int)'></a>
 ***
 ### JSONFormatter.V(int) Method
 Add an array element with int value
@@ -213,6 +242,7 @@ Add an array element with int value
 public QuickJSON.JSONFormatter V(int value);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_V(int)_value'></a>
 `value` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 ##### Returns
@@ -222,6 +252,7 @@ public QuickJSON.JSONFormatter V(int value);
 Thrown if adding to an object because of no property name or if first element added  
             
   
+<a name='QuickJSON_JSONFormatter_V(long)'></a>
 ***
 ### JSONFormatter.V(long) Method
 Add an array element with long value
@@ -229,6 +260,7 @@ Add an array element with long value
 public QuickJSON.JSONFormatter V(long value);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_V(long)_value'></a>
 `value` [System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')  
   
 ##### Returns
@@ -238,6 +270,7 @@ public QuickJSON.JSONFormatter V(long value);
 Thrown if adding to an object because of no property name or if first element added  
             
   
+<a name='QuickJSON_JSONFormatter_V(string)'></a>
 ***
 ### JSONFormatter.V(string) Method
 Add an array element with string data
@@ -245,6 +278,7 @@ Add an array element with string data
 public QuickJSON.JSONFormatter V(string data);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_V(string)_data'></a>
 `data` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 ##### Returns
@@ -254,6 +288,7 @@ public QuickJSON.JSONFormatter V(string data);
 Thrown if adding to an object because of no property name or if first element added  
             
   
+<a name='QuickJSON_JSONFormatter_V(string_bool)'></a>
 ***
 ### JSONFormatter.V(string, bool) Method
 Add a property called name with bool value
@@ -261,8 +296,10 @@ Add a property called name with bool value
 public QuickJSON.JSONFormatter V(string name, bool value);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_V(string_bool)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
+<a name='QuickJSON_JSONFormatter_V(string_bool)_value'></a>
 `value` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
 ##### Returns
@@ -272,6 +309,7 @@ public QuickJSON.JSONFormatter V(string name, bool value);
 Thrown if adding to an array or start with a property name  
             
   
+<a name='QuickJSON_JSONFormatter_V(string_double)'></a>
 ***
 ### JSONFormatter.V(string, double) Method
 Add a property called name with a double value
@@ -279,8 +317,10 @@ Add a property called name with a double value
 public QuickJSON.JSONFormatter V(string name, double value);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_V(string_double)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
+<a name='QuickJSON_JSONFormatter_V(string_double)_value'></a>
 `value` [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')  
   
 ##### Returns
@@ -290,6 +330,7 @@ public QuickJSON.JSONFormatter V(string name, double value);
 Thrown if adding to an array or start with a property name  
             
   
+<a name='QuickJSON_JSONFormatter_V(string_float)'></a>
 ***
 ### JSONFormatter.V(string, float) Method
 Add a property called name with a float value
@@ -297,8 +338,10 @@ Add a property called name with a float value
 public QuickJSON.JSONFormatter V(string name, float value);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_V(string_float)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
+<a name='QuickJSON_JSONFormatter_V(string_float)_value'></a>
 `value` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
   
 ##### Returns
@@ -308,6 +351,7 @@ public QuickJSON.JSONFormatter V(string name, float value);
 Thrown if adding to an array or start with a property name  
             
   
+<a name='QuickJSON_JSONFormatter_V(string_int)'></a>
 ***
 ### JSONFormatter.V(string, int) Method
 Add a property called name with int value
@@ -315,8 +359,10 @@ Add a property called name with int value
 public QuickJSON.JSONFormatter V(string name, int value);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_V(string_int)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
+<a name='QuickJSON_JSONFormatter_V(string_int)_value'></a>
 `value` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
   
 ##### Returns
@@ -326,6 +372,7 @@ public QuickJSON.JSONFormatter V(string name, int value);
 Thrown if adding to an array with a property name or if first element added  
             
   
+<a name='QuickJSON_JSONFormatter_V(string_long)'></a>
 ***
 ### JSONFormatter.V(string, long) Method
 Add a property called name with long value
@@ -333,8 +380,10 @@ Add a property called name with long value
 public QuickJSON.JSONFormatter V(string name, long value);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_V(string_long)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
+<a name='QuickJSON_JSONFormatter_V(string_long)_value'></a>
 `value` [System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')  
   
 ##### Returns
@@ -344,6 +393,7 @@ public QuickJSON.JSONFormatter V(string name, long value);
 Thrown if adding to an array or start with a property name  
             
   
+<a name='QuickJSON_JSONFormatter_V(string_string)'></a>
 ***
 ### JSONFormatter.V(string, string) Method
 Add a property called name with string data
@@ -351,8 +401,10 @@ Add a property called name with string data
 public QuickJSON.JSONFormatter V(string name, string data);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_V(string_string)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
+<a name='QuickJSON_JSONFormatter_V(string_string)_data'></a>
 `data` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
 ##### Returns
@@ -362,6 +414,7 @@ public QuickJSON.JSONFormatter V(string name, string data);
 Thrown if adding to an array or start with a property name  
             
   
+<a name='QuickJSON_JSONFormatter_V(string_System_DateTime)'></a>
 ***
 ### JSONFormatter.V(string, DateTime) Method
 Add a property called name with a DateTime value formatted in Zulu time
@@ -369,8 +422,10 @@ Add a property called name with a DateTime value formatted in Zulu time
 public QuickJSON.JSONFormatter V(string name, System.DateTime value);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_V(string_System_DateTime)_name'></a>
 `name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
+<a name='QuickJSON_JSONFormatter_V(string_System_DateTime)_value'></a>
 `value` [System.DateTime](https://docs.microsoft.com/en-us/dotnet/api/System.DateTime 'System.DateTime')  
   
 ##### Returns
@@ -380,6 +435,7 @@ public QuickJSON.JSONFormatter V(string name, System.DateTime value);
 Thrown if adding to an array or start with a property name  
             
   
+<a name='QuickJSON_JSONFormatter_V(System_DateTime)'></a>
 ***
 ### JSONFormatter.V(DateTime) Method
 Add an array element with a DateTime value formatted in Zulu time
@@ -387,6 +443,7 @@ Add an array element with a DateTime value formatted in Zulu time
 public QuickJSON.JSONFormatter V(System.DateTime value);
 ```
 ##### Parameters
+<a name='QuickJSON_JSONFormatter_V(System_DateTime)_value'></a>
 `value` [System.DateTime](https://docs.microsoft.com/en-us/dotnet/api/System.DateTime 'System.DateTime')  
   
 ##### Returns

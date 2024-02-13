@@ -12,6 +12,7 @@ public sealed class JsonIgnoreAttribute : System.Attribute
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [System.Attribute](https://docs.microsoft.com/en-us/dotnet/api/System.Attribute 'System.Attribute') &#129106; JsonIgnoreAttribute  
 ***
 # Constructors
+<a name='QuickJSON_JsonIgnoreAttribute_JsonIgnoreAttribute()'></a>
 ***
 ### JsonIgnoreAttribute.JsonIgnoreAttribute() Constructor
 FromObject and ToObject: Constructor to indicate that this member should be ignored completely. 
@@ -19,6 +20,7 @@ FromObject and ToObject: Constructor to indicate that this member should be igno
 public JsonIgnoreAttribute();
 ```
   
+<a name='QuickJSON_JsonIgnoreAttribute_JsonIgnoreAttribute(QuickJSON_JsonIgnoreAttribute_Operation_string__)'></a>
 ***
 ### JsonIgnoreAttribute.JsonIgnoreAttribute(Operation, string[]) Constructor
 FromObject: Constructor to indicate which members to enumerate to JSON.    
@@ -30,13 +32,16 @@ FromObject: Constructor to indicate which members to enumerate to JSON.
 public JsonIgnoreAttribute(QuickJSON.JsonIgnoreAttribute.Operation ignoreorinclude, params string[] names);
 ```
 ##### Parameters
+<a name='QuickJSON_JsonIgnoreAttribute_JsonIgnoreAttribute(QuickJSON_JsonIgnoreAttribute_Operation_string__)_ignoreorinclude'></a>
 `ignoreorinclude` [Operation](JsonIgnoreAttribute#QuickJSON_JsonIgnoreAttribute_Operation 'QuickJSON.JsonIgnoreAttribute.Operation')  
   
+<a name='QuickJSON_JsonIgnoreAttribute_JsonIgnoreAttribute(QuickJSON_JsonIgnoreAttribute_Operation_string__)_names'></a>
 `names` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
   
   
 ***
 # Properties
+<a name='QuickJSON_JsonIgnoreAttribute_Ignore'></a>
 ***
 ### JsonIgnoreAttribute.Ignore Property
 FromObject: If non null, list of object members to ignore completely
@@ -46,6 +51,7 @@ public string[] Ignore { get; set; }
 ##### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
   
+<a name='QuickJSON_JsonIgnoreAttribute_IncludeOnly'></a>
 ***
 ### JsonIgnoreAttribute.IncludeOnly Property
 FromObject: If non null, list of object members to include only
@@ -57,6 +63,7 @@ public string[] IncludeOnly { get; set; }
   
 ***
 # Enums
+<a name='QuickJSON_JsonIgnoreAttribute_Operation'></a>
 ***
 ### JsonIgnoreAttribute.Operation Enum
 Options for FromObject only. 
@@ -65,9 +72,11 @@ public enum JsonIgnoreAttribute.Operation
 
 ```
 ##### Fields
+<a name='QuickJSON_JsonIgnoreAttribute_Operation_Ignore'></a>
 `Ignore` 0  
 Use ignore to say the list is a set of members to ignore 
   
+<a name='QuickJSON_JsonIgnoreAttribute_Operation_Include'></a>
 `Include` 1  
 Use include to say the list is a set of members only to include 
   
