@@ -42,6 +42,20 @@ public static System.Numerics.BigInteger BigInteger(this QuickJSON.JToken token,
 ##### Returns
 [System.Numerics.BigInteger](https://docs.microsoft.com/en-us/dotnet/api/System.Numerics.BigInteger 'System.Numerics.BigInteger')  
   
+<a name='QuickJSON_JTokenExtensionsGet_BigIntegerNull(QuickJSON_JToken)'></a>
+***
+### JTokenExtensionsGet.BigIntegerNull(JToken) Method
+Return a Big Integer. Return null if token is not present, not a number or null
+```csharp
+public static System.Nullable<System.Numerics.BigInteger> BigIntegerNull(this QuickJSON.JToken token);
+```
+##### Parameters
+<a name='QuickJSON_JTokenExtensionsGet_BigIntegerNull(QuickJSON_JToken)_token'></a>
+`token` [JToken](JToken 'QuickJSON.JToken')  
+  
+##### Returns
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Numerics.BigInteger](https://docs.microsoft.com/en-us/dotnet/api/System.Numerics.BigInteger 'System.Numerics.BigInteger')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+  
 <a name='QuickJSON_JTokenExtensionsGet_Bool(QuickJSON_JToken_bool)'></a>
 ***
 ### JTokenExtensionsGet.Bool(JToken, bool) Method
@@ -498,6 +512,27 @@ public static System.Nullable<long> LongNull(this QuickJSON.JToken token);
 ##### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
   
+<a name='QuickJSON_JTokenExtensionsGet_MultiStr(QuickJSON_JObject_string_string__)'></a>
+***
+### JTokenExtensionsGet.MultiStr(JObject, string, string[]) Method
+Return a string looking for this list of property names. Return def if not found or not string   
+           This one you must supply def but you can use the params array syntax with 
+```csharp
+public static string MultiStr(this QuickJSON.JObject token, string def, params string[] propertynameslist);
+```
+##### Parameters
+<a name='QuickJSON_JTokenExtensionsGet_MultiStr(QuickJSON_JObject_string_string__)_token'></a>
+`token` [JObject](JObject 'QuickJSON.JObject')  
+  
+<a name='QuickJSON_JTokenExtensionsGet_MultiStr(QuickJSON_JObject_string_string__)_def'></a>
+`def` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+<a name='QuickJSON_JTokenExtensionsGet_MultiStr(QuickJSON_JObject_string_string__)_propertynameslist'></a>
+`propertynameslist` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+  
+##### Returns
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
 <a name='QuickJSON_JTokenExtensionsGet_MultiStr(QuickJSON_JObject_string___string)'></a>
 ***
 ### JTokenExtensionsGet.MultiStr(JObject, string[], string) Method
@@ -622,6 +657,146 @@ public static string StrNull(this QuickJSON.JToken token);
   
 ##### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+<a name='QuickJSON_JTokenExtensionsGet_TryGetBool(QuickJSON_JToken_bool)'></a>
+***
+### JTokenExtensionsGet.TryGetBool(JToken, bool) Method
+Try and get a bool  
+```csharp
+public static bool TryGetBool(this QuickJSON.JToken token, out bool value);
+```
+##### Parameters
+<a name='QuickJSON_JTokenExtensionsGet_TryGetBool(QuickJSON_JToken_bool)_token'></a>
+`token` [JToken](JToken 'QuickJSON.JToken')  
+token
+  
+<a name='QuickJSON_JTokenExtensionsGet_TryGetBool(QuickJSON_JToken_bool)_value'></a>
+`value` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+bool return
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if token is not null and is an value which can convert to an bool
+  
+<a name='QuickJSON_JTokenExtensionsGet_TryGetDouble(QuickJSON_JToken_double)'></a>
+***
+### JTokenExtensionsGet.TryGetDouble(JToken, double) Method
+Try and get an double  
+```csharp
+public static bool TryGetDouble(this QuickJSON.JToken token, out double value);
+```
+##### Parameters
+<a name='QuickJSON_JTokenExtensionsGet_TryGetDouble(QuickJSON_JToken_double)_token'></a>
+`token` [JToken](JToken 'QuickJSON.JToken')  
+token
+  
+<a name='QuickJSON_JTokenExtensionsGet_TryGetDouble(QuickJSON_JToken_double)_value'></a>
+`value` [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')  
+double return
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if token is not null and is an value which can convert to an double 
+  
+<a name='QuickJSON_JTokenExtensionsGet_TryGetFloat(QuickJSON_JToken_float)'></a>
+***
+### JTokenExtensionsGet.TryGetFloat(JToken, float) Method
+Try and get a float  
+```csharp
+public static bool TryGetFloat(this QuickJSON.JToken token, out float value);
+```
+##### Parameters
+<a name='QuickJSON_JTokenExtensionsGet_TryGetFloat(QuickJSON_JToken_float)_token'></a>
+`token` [JToken](JToken 'QuickJSON.JToken')  
+token
+  
+<a name='QuickJSON_JTokenExtensionsGet_TryGetFloat(QuickJSON_JToken_float)_value'></a>
+`value` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
+float return
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if token is not null and is an value which can convert to an float
+  
+<a name='QuickJSON_JTokenExtensionsGet_TryGetInt(QuickJSON_JToken_int)'></a>
+***
+### JTokenExtensionsGet.TryGetInt(JToken, int) Method
+Try and get an integer  
+```csharp
+public static bool TryGetInt(this QuickJSON.JToken token, out int value);
+```
+##### Parameters
+<a name='QuickJSON_JTokenExtensionsGet_TryGetInt(QuickJSON_JToken_int)_token'></a>
+`token` [JToken](JToken 'QuickJSON.JToken')  
+token
+  
+<a name='QuickJSON_JTokenExtensionsGet_TryGetInt(QuickJSON_JToken_int)_value'></a>
+`value` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+integer return
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if token is not null and is an value which can convert to an integer 
+  
+<a name='QuickJSON_JTokenExtensionsGet_TryGetLong(QuickJSON_JToken_long)'></a>
+***
+### JTokenExtensionsGet.TryGetLong(JToken, long) Method
+Try and get an integer  
+```csharp
+public static bool TryGetLong(this QuickJSON.JToken token, out long value);
+```
+##### Parameters
+<a name='QuickJSON_JTokenExtensionsGet_TryGetLong(QuickJSON_JToken_long)_token'></a>
+`token` [JToken](JToken 'QuickJSON.JToken')  
+token
+  
+<a name='QuickJSON_JTokenExtensionsGet_TryGetLong(QuickJSON_JToken_long)_value'></a>
+`value` [System.Int64](https://docs.microsoft.com/en-us/dotnet/api/System.Int64 'System.Int64')  
+integer return
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if token is not null and is an value which can convert to an integer 
+  
+<a name='QuickJSON_JTokenExtensionsGet_TryGetUInt(QuickJSON_JToken_uint)'></a>
+***
+### JTokenExtensionsGet.TryGetUInt(JToken, uint) Method
+Try and get an integer  
+```csharp
+public static bool TryGetUInt(this QuickJSON.JToken token, out uint value);
+```
+##### Parameters
+<a name='QuickJSON_JTokenExtensionsGet_TryGetUInt(QuickJSON_JToken_uint)_token'></a>
+`token` [JToken](JToken 'QuickJSON.JToken')  
+token
+  
+<a name='QuickJSON_JTokenExtensionsGet_TryGetUInt(QuickJSON_JToken_uint)_value'></a>
+`value` [System.UInt32](https://docs.microsoft.com/en-us/dotnet/api/System.UInt32 'System.UInt32')  
+integer return
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if token is not null and is an value which can convert to an integer 
+  
+<a name='QuickJSON_JTokenExtensionsGet_TryGetULong(QuickJSON_JToken_ulong)'></a>
+***
+### JTokenExtensionsGet.TryGetULong(JToken, ulong) Method
+Try and get an integer  
+```csharp
+public static bool TryGetULong(this QuickJSON.JToken token, out ulong value);
+```
+##### Parameters
+<a name='QuickJSON_JTokenExtensionsGet_TryGetULong(QuickJSON_JToken_ulong)_token'></a>
+`token` [JToken](JToken 'QuickJSON.JToken')  
+token
+  
+<a name='QuickJSON_JTokenExtensionsGet_TryGetULong(QuickJSON_JToken_ulong)_value'></a>
+`value` [System.UInt64](https://docs.microsoft.com/en-us/dotnet/api/System.UInt64 'System.UInt64')  
+integer return
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if token is not null and is an value which can convert to an integer 
   
 <a name='QuickJSON_JTokenExtensionsGet_UInt(QuickJSON_JToken_uint)'></a>
 ***

@@ -147,6 +147,65 @@ public QuickJSON.JToken Contains(string[] ids);
 ##### Returns
 [JToken](JToken 'QuickJSON.JToken')  
   
+<a name='QuickJSON_JObject_ContainsAllOfThese(string__)'></a>
+***
+### JObject.ContainsAllOfThese(string[]) Method
+Does the JObject contain all the listed properties
+```csharp
+public bool ContainsAllOfThese(params string[] name);
+```
+##### Parameters
+<a name='QuickJSON_JObject_ContainsAllOfThese(string__)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+  
+<a name='QuickJSON_JObject_ContainsAnyOf(string__)'></a>
+***
+### JObject.ContainsAnyOf(string[]) Method
+Does the JObject contain one of these?
+```csharp
+public bool ContainsAnyOf(params string[] name);
+```
+##### Parameters
+<a name='QuickJSON_JObject_ContainsAnyOf(string__)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+  
+<a name='QuickJSON_JObject_ContainsIndexOf(QuickJSON_JToken_string__)'></a>
+***
+### JObject.ContainsIndexOf(JToken, string[]) Method
+Does the JObject contain one of these? -1 no, else first one found.
+```csharp
+public int ContainsIndexOf(out QuickJSON.JToken ret, params string[] name);
+```
+##### Parameters
+<a name='QuickJSON_JObject_ContainsIndexOf(QuickJSON_JToken_string__)_ret'></a>
+`ret` [JToken](JToken 'QuickJSON.JToken')  
+  
+<a name='QuickJSON_JObject_ContainsIndexOf(QuickJSON_JToken_string__)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+  
+##### Returns
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+  
+<a name='QuickJSON_JObject_ContainsIndexOf(string__)'></a>
+***
+### JObject.ContainsIndexOf(string[]) Method
+Does the JObject contain one of these? -1 no, else first one found.
+```csharp
+public int ContainsIndexOf(params string[] name);
+```
+##### Parameters
+<a name='QuickJSON_JObject_ContainsIndexOf(string__)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+  
+##### Returns
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+  
 <a name='QuickJSON_JObject_Filter(QuickJSON_JObject_string)'></a>
 ***
 ### JObject.Filter(JObject, string) Method
@@ -247,6 +306,23 @@ public override QuickJSON.JToken LastOrDefault();
 ```
 ##### Returns
 [JToken](JToken 'QuickJSON.JToken')  
+  
+<a name='QuickJSON_JObject_Merge(QuickJSON_JObject_bool)'></a>
+***
+### JObject.Merge(JObject, bool) Method
+Merge two objects together, with overwrite protection  
+```csharp
+public void Merge(QuickJSON.JObject other, bool allowoverwrite=true);
+```
+##### Parameters
+<a name='QuickJSON_JObject_Merge(QuickJSON_JObject_bool)_other'></a>
+`other` [JObject](JObject 'QuickJSON.JObject')  
+Other JObject to merge into this
+  
+<a name='QuickJSON_JObject_Merge(QuickJSON_JObject_bool)_allowoverwrite'></a>
+`allowoverwrite` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+Allows overwriting of this object members with other
+  
   
 <a name='QuickJSON_JObject_Parse(string_QuickJSON_JToken_ParseOptions)'></a>
 ***
@@ -374,6 +450,26 @@ Property name to find. May contain * and ? wildcards
 True if case insensitive match
   
   
+<a name='QuickJSON_JObject_Rename(string_string)'></a>
+***
+### JObject.Rename(string, string) Method
+Rename a field to newname. Returns true if done.  If newname already exists it is overwritten.  
+```csharp
+public bool Rename(string fromname, string newname);
+```
+##### Parameters
+<a name='QuickJSON_JObject_Rename(string_string)_fromname'></a>
+`fromname` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Name to rename
+  
+<a name='QuickJSON_JObject_Rename(string_string)_newname'></a>
+`newname` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+New name
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if fromname exists.
+  
 <a name='QuickJSON_JObject_TryGetValue(string_QuickJSON_JToken)'></a>
 ***
 ### JObject.TryGetValue(string, JToken) Method
@@ -393,4 +489,35 @@ Where to store the found JToken
 ##### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 If property is not found, return false (null in token), else return true (token has found item)
+  
+<a name='QuickJSON_JObject_UnknownProperties(string__)'></a>
+***
+### JObject.UnknownProperties(string[]) Method
+Return other property names not in this list
+```csharp
+public System.Collections.Generic.IEnumerable<string> UnknownProperties(params string[] name);
+```
+##### Parameters
+<a name='QuickJSON_JObject_UnknownProperties(string__)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+  
+##### Returns
+[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+  
+<a name='QuickJSON_JObject_UnknownProperties(string___string__)'></a>
+***
+### JObject.UnknownProperties(string[], string[]) Method
+Return other property names not in this pair of lists
+```csharp
+public System.Collections.Generic.IEnumerable<string> UnknownProperties(string[] name, params string[] name2);
+```
+##### Parameters
+<a name='QuickJSON_JObject_UnknownProperties(string___string__)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+  
+<a name='QuickJSON_JObject_UnknownProperties(string___string__)_name2'></a>
+`name2` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+  
+##### Returns
+[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
   

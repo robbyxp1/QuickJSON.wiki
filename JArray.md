@@ -221,6 +221,20 @@ public override QuickJSON.JToken FirstOrDefault();
 ##### Returns
 [JToken](JToken 'QuickJSON.JToken')  
   
+<a name='QuickJSON_JArray_IndexOf(QuickJSON_JToken)'></a>
+***
+### JArray.IndexOf(JToken) Method
+Index of JToken 
+```csharp
+public int IndexOf(QuickJSON.JToken tk);
+```
+##### Parameters
+<a name='QuickJSON_JArray_IndexOf(QuickJSON_JToken)_tk'></a>
+`tk` [JToken](JToken 'QuickJSON.JToken')  
+  
+##### Returns
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+  
 <a name='QuickJSON_JArray_Int()'></a>
 ***
 ### JArray.Int() Method

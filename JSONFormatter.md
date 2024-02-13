@@ -8,6 +8,9 @@ public class JSONFormatter
 ```
 
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; JSONFormatter  
+
+Derived  
+&#8627; [JSONFormatterStreamer](JSONFormatterStreamer 'QuickJSON.JSONFormatterStreamer')  
 ***
 # Constructors
 <a name='QuickJSON_JSONFormatter_JSONFormatter()'></a>
@@ -30,6 +33,16 @@ public string CurrentText { get; }
 ##### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
   
+<a name='QuickJSON_JSONFormatter_Length'></a>
+***
+### JSONFormatter.Length Property
+How big is the JSON string
+```csharp
+public int Length { get; }
+```
+##### Property Value
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+  
 ***
 # Methods
 <a name='QuickJSON_JSONFormatter_Array(string)'></a>
@@ -49,6 +62,14 @@ public QuickJSON.JSONFormatter Array(string name=null);
 [FormatterException](JSONFormatter.FormatterException 'QuickJSON.JSONFormatter.FormatterException')  
 Thrown if adding to an array or start with a property name, or if adding to an object without a property name  
             
+  
+<a name='QuickJSON_JSONFormatter_Clear()'></a>
+***
+### JSONFormatter.Clear() Method
+Clear the buffer
+```csharp
+public void Clear();
+```
   
 <a name='QuickJSON_JSONFormatter_Close(int)'></a>
 ***
@@ -102,6 +123,63 @@ public QuickJSON.JSONFormatter Object(string name=null);
 Thrown if adding to an array or start with a property name, or if adding to an object without a property name  
             
   
+<a name='QuickJSON_JSONFormatter_Prefix(bool)'></a>
+***
+### JSONFormatter.Prefix(bool) Method
+Internal prefix function  
+```csharp
+protected virtual void Prefix(bool named);
+```
+##### Parameters
+<a name='QuickJSON_JSONFormatter_Prefix(bool)_named'></a>
+`named` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+is named parameter 
+  
+  
+<a name='QuickJSON_JSONFormatter_ToFluent(QuickJSON_JToken_bool)'></a>
+***
+### JSONFormatter.ToFluent(JToken, bool) Method
+Convert a JToken to fluent code  
+```csharp
+public static string ToFluent(QuickJSON.JToken tk, bool lf=false);
+```
+##### Parameters
+<a name='QuickJSON_JSONFormatter_ToFluent(QuickJSON_JToken_bool)_tk'></a>
+`tk` [JToken](JToken 'QuickJSON.JToken')  
+Token tree
+  
+<a name='QuickJSON_JSONFormatter_ToFluent(QuickJSON_JToken_bool)_lf'></a>
+`lf` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+if to index the code with new lines
+  
+##### Returns
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+<a name='QuickJSON_JSONFormatter_ToFluent(QuickJSON_JToken_System_Text_StringBuilder_bool_string)'></a>
+***
+### JSONFormatter.ToFluent(JToken, StringBuilder, bool, string) Method
+Convert a JToken to fluent code  
+```csharp
+public static void ToFluent(QuickJSON.JToken tk, System.Text.StringBuilder code, bool lf=false, string propertyname=null);
+```
+##### Parameters
+<a name='QuickJSON_JSONFormatter_ToFluent(QuickJSON_JToken_System_Text_StringBuilder_bool_string)_tk'></a>
+`tk` [JToken](JToken 'QuickJSON.JToken')  
+Token tree
+  
+<a name='QuickJSON_JSONFormatter_ToFluent(QuickJSON_JToken_System_Text_StringBuilder_bool_string)_code'></a>
+`code` [System.Text.StringBuilder](https://docs.microsoft.com/en-us/dotnet/api/System.Text.StringBuilder 'System.Text.StringBuilder')  
+build into stringbuilder
+  
+<a name='QuickJSON_JSONFormatter_ToFluent(QuickJSON_JToken_System_Text_StringBuilder_bool_string)_lf'></a>
+`lf` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+if to index the code with new lines
+  
+<a name='QuickJSON_JSONFormatter_ToFluent(QuickJSON_JToken_System_Text_StringBuilder_bool_string)_propertyname'></a>
+`propertyname` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Pass the property name to this level. Null on start
+  
+  
 <a name='QuickJSON_JSONFormatter_V(bool)'></a>
 ***
 ### JSONFormatter.V(bool) Method
@@ -130,6 +208,24 @@ public QuickJSON.JSONFormatter V(double value);
 ##### Parameters
 <a name='QuickJSON_JSONFormatter_V(double)_value'></a>
 `value` [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')  
+  
+##### Returns
+[JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter')  
+##### Exceptions
+[FormatterException](JSONFormatter.FormatterException 'QuickJSON.JSONFormatter.FormatterException')  
+Thrown if adding to an object because of no property name or if first element added  
+            
+  
+<a name='QuickJSON_JSONFormatter_V(float)'></a>
+***
+### JSONFormatter.V(float) Method
+Add an array element with a float value
+```csharp
+public QuickJSON.JSONFormatter V(float value);
+```
+##### Parameters
+<a name='QuickJSON_JSONFormatter_V(float)_value'></a>
+`value` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
   
 ##### Returns
 [JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter')  
@@ -226,6 +322,27 @@ public QuickJSON.JSONFormatter V(string name, double value);
   
 <a name='QuickJSON_JSONFormatter_V(string_double)_value'></a>
 `value` [System.Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double 'System.Double')  
+  
+##### Returns
+[JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter')  
+##### Exceptions
+[FormatterException](JSONFormatter.FormatterException 'QuickJSON.JSONFormatter.FormatterException')  
+Thrown if adding to an array or start with a property name  
+            
+  
+<a name='QuickJSON_JSONFormatter_V(string_float)'></a>
+***
+### JSONFormatter.V(string, float) Method
+Add a property called name with a float value
+```csharp
+public QuickJSON.JSONFormatter V(string name, float value);
+```
+##### Parameters
+<a name='QuickJSON_JSONFormatter_V(string_float)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+<a name='QuickJSON_JSONFormatter_V(string_float)_value'></a>
+`value` [System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')  
   
 ##### Returns
 [JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter')  

@@ -10,6 +10,22 @@ public static class Extensions
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; Extensions  
 ***
 # Methods
+<a name='QuickJSON_Utils_Extensions_AlwaysQuoteString(string)'></a>
+***
+### Extensions.AlwaysQuoteString(string) Method
+Always quote the string, and replace " with \"  
+```csharp
+public static string AlwaysQuoteString(this string obj);
+```
+##### Parameters
+<a name='QuickJSON_Utils_Extensions_AlwaysQuoteString(string)_obj'></a>
+`obj` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+string
+  
+##### Returns
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+quoted string
+  
 <a name='QuickJSON_Utils_Extensions_AppendEscapeControlCharsFull(System_Text_StringBuilder_string)'></a>
 ***
 ### Extensions.AppendEscapeControlCharsFull(StringBuilder, string) Method
@@ -105,6 +121,22 @@ public static System.Type FieldPropertyType(this System.Reflection.MemberInfo mi
   
 ##### Returns
 [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')  
+  
+<a name='QuickJSON_Utils_Extensions_InvariantParseIntNull(string)'></a>
+***
+### Extensions.InvariantParseIntNull(string) Method
+Parse integer from string invariant culture, return null if not parsed  
+```csharp
+public static System.Nullable<int> InvariantParseIntNull(this string s);
+```
+##### Parameters
+<a name='QuickJSON_Utils_Extensions_InvariantParseIntNull(string)_s'></a>
+`s` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+string
+  
+##### Returns
+[System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+null of integer
   
 <a name='QuickJSON_Utils_Extensions_RegExWildCardToRegular(string)'></a>
 ***

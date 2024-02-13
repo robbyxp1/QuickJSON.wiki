@@ -39,21 +39,25 @@ public JToken(QuickJSON.JToken other);
 `other` [JToken](JToken 'QuickJSON.JToken')  
   
   
-<a name='QuickJSON_JToken_JToken(QuickJSON_JToken_TType_object)'></a>
+<a name='QuickJSON_JToken_JToken(QuickJSON_JToken_TType_object_int)'></a>
 ***
-### JToken.JToken(TType, object) Constructor
+### JToken.JToken(TType, object, int) Constructor
 Create a token 
 ```csharp
-public JToken(QuickJSON.JToken.TType tokentype, object value=null);
+public JToken(QuickJSON.JToken.TType tokentype, object value=null, int level=0);
 ```
 ##### Parameters
-<a name='QuickJSON_JToken_JToken(QuickJSON_JToken_TType_object)_tokentype'></a>
+<a name='QuickJSON_JToken_JToken(QuickJSON_JToken_TType_object_int)_tokentype'></a>
 `tokentype` [TType](JToken#QuickJSON.JToken.TType 'QuickJSON.JToken.TType')  
 Token type to make
   
-<a name='QuickJSON_JToken_JToken(QuickJSON_JToken_TType_object)_value'></a>
+<a name='QuickJSON_JToken_JToken(QuickJSON_JToken_TType_object_int)_value'></a>
 `value` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
 Optional, value of token
+  
+<a name='QuickJSON_JToken_JToken(QuickJSON_JToken_TType_object_int)_level'></a>
+`level` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+Set the level of the token in the JSON heirarchy
   
   
 ***
@@ -178,6 +182,16 @@ public bool IsNull { get; }
 ##### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
+<a name='QuickJSON_JToken_IsNumber'></a>
+***
+### JToken.IsNumber Property
+Is the token a Real or Integer Number
+```csharp
+public bool IsNumber { get; }
+```
+##### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
 <a name='QuickJSON_JToken_IsObject'></a>
 ***
 ### JToken.IsObject Property
@@ -191,7 +205,8 @@ public bool IsObject { get; }
 <a name='QuickJSON_JToken_IsProperty'></a>
 ***
 ### JToken.IsProperty Property
-Is the token a property of an Object
+Is the token a property of an Object. Only set during Parse or ParseToken.   
+           Compiler initialiser will not have this set
 ```csharp
 public bool IsProperty { get; }
 ```
@@ -218,12 +233,48 @@ public bool IsULong { get; }
 ##### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
+<a name='QuickJSON_JToken_Level'></a>
+***
+### JToken.Level Property
+Heirachy level, 0 onwards. Set in Parse and ParseToken only
+```csharp
+public int Level { get; set; }
+```
+##### Property Value
+[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')
+  
 <a name='QuickJSON_JToken_Name'></a>
 ***
 ### JToken.Name Property
-Name of token if its a property of an JSON Object
+Name of token found during parsing if its a property of an JSON Object, or Null if not a property.  
+           Only set during Parse and ParseToken.  Not set on an compiler initialisation.  
+           On Parse, if the property name is empty it will be called !!!EmptyNameN!!! N is 0..  
+           If it is a repeat of a previous name, it will be called name[N] where N = 1..  
+           JObject [] must have unique names for all objects  
+           On ParseToken, this will be the name in the text, irrespective or empty or repeat.  
+           
 ```csharp
 public string Name { get; set; }
+```
+##### Property Value
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+  
+<a name='QuickJSON_JToken_OriginalName'></a>
+***
+### JToken.OriginalName Property
+Normally null, set to the original name in Parse only if the name is empty or a repeat
+```csharp
+public string OriginalName { get; set; }
+```
+##### Property Value
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+  
+<a name='QuickJSON_JToken_ParsedName'></a>
+***
+### JToken.ParsedName Property
+The parsed name, either Name or OriginalName (if the property name was empty or a repeat), set on Parse or ParseToken only
+```csharp
+public string ParsedName { get; }
 ```
 ##### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
@@ -409,65 +460,73 @@ Object to convert from
 [JToken](JToken 'QuickJSON.JToken')  
 JToken tree
   
-<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags)'></a>
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool)'></a>
 ***
-### JToken.FromObject(object, bool, Type[], int, BindingFlags) Method
+### JToken.FromObject(object, bool, Type[], int, BindingFlags, bool) Method
 Convert Object to JToken tree 
 ```csharp
-public static QuickJSON.JToken FromObject(object obj, bool ignoreunserialisable, System.Type[] ignored=null, int maxrecursiondepth=256, System.Reflection.BindingFlags membersearchflags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public);
+public static QuickJSON.JToken FromObject(object obj, bool ignoreunserialisable, System.Type[] ignored=null, int maxrecursiondepth=256, System.Reflection.BindingFlags membersearchflags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public, bool ignoreobjectpropertyifnull=false);
 ```
 ##### Parameters
-<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags)_obj'></a>
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool)_obj'></a>
 `obj` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
 Object to convert from
   
-<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags)_ignoreunserialisable'></a>
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool)_ignoreunserialisable'></a>
 `ignoreunserialisable` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 If true, do not stop if an unserialisable member is found. These are self referencing members which would cause an infinite loop
   
-<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags)_ignored'></a>
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool)_ignored'></a>
 `ignored` [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 List of ignored types not to serialise, may be null
   
-<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags)_maxrecursiondepth'></a>
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool)_maxrecursiondepth'></a>
 `maxrecursiondepth` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 Maximum depth to recurse through the objects heirarchy
   
-<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags)_membersearchflags'></a>
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool)_membersearchflags'></a>
 `membersearchflags` [System.Reflection.BindingFlags](https://docs.microsoft.com/en-us/dotnet/api/System.Reflection.BindingFlags 'System.Reflection.BindingFlags')  
 Member search flags, to select what types of members are serialised
+  
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool)_ignoreobjectpropertyifnull'></a>
+`ignoreobjectpropertyifnull` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+acts as per JSONIgnoreIfNull and does not output JSON object property null
   
 ##### Returns
 [JToken](JToken 'QuickJSON.JToken')  
 Null if can't convert (error detected) or JToken tree
   
-<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags)'></a>
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool)'></a>
 ***
-### JToken.FromObjectWithError(object, bool, Type[], int, BindingFlags) Method
+### JToken.FromObjectWithError(object, bool, Type[], int, BindingFlags, bool) Method
 Convert Object to JToken tree 
 ```csharp
-public static QuickJSON.JToken FromObjectWithError(object obj, bool ignoreunserialisable, System.Type[] ignored=null, int maxrecursiondepth=256, System.Reflection.BindingFlags membersearchflags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public);
+public static QuickJSON.JToken FromObjectWithError(object obj, bool ignoreunserialisable, System.Type[] ignored=null, int maxrecursiondepth=256, System.Reflection.BindingFlags membersearchflags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public, bool ignoreobjectpropertyifnull=false);
 ```
 ##### Parameters
-<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags)_obj'></a>
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool)_obj'></a>
 `obj` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
 Object to convert from
   
-<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags)_ignoreunserialisable'></a>
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool)_ignoreunserialisable'></a>
 `ignoreunserialisable` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 If true, do not stop if an unserialisable member is found. These are self referencing members which would cause an infinite loop
   
-<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags)_ignored'></a>
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool)_ignored'></a>
 `ignored` [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 List of ignored types not to serialise, may be null
   
-<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags)_maxrecursiondepth'></a>
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool)_maxrecursiondepth'></a>
 `maxrecursiondepth` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 Maximum depth to recurse through the objects heirarchy
   
-<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags)_membersearchflags'></a>
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool)_membersearchflags'></a>
 `membersearchflags` [System.Reflection.BindingFlags](https://docs.microsoft.com/en-us/dotnet/api/System.Reflection.BindingFlags 'System.Reflection.BindingFlags')  
 Member search flags, to select what types of members are serialised
+  
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool)_ignoreobjectpropertyifnull'></a>
+`ignoreobjectpropertyifnull` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+acts as per JSONIgnoreIfNull and does not output JSON object property null
   
 ##### Returns
 [JToken](JToken 'QuickJSON.JToken')  
@@ -487,6 +546,50 @@ public System.Collections.Generic.IEnumerator<QuickJSON.JToken> GetEnumerator();
 Thrown if used on an non indexed object
 
 Implements [GetEnumerator()](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1.GetEnumerator 'System.Collections.Generic.IEnumerable`1.GetEnumerator'), [GetEnumerator()](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.IEnumerable.GetEnumerator 'System.Collections.IEnumerable.GetEnumerator')  
+  
+<a name='QuickJSON_JToken_GetSchemaTypeName()'></a>
+***
+### JToken.GetSchemaTypeName() Method
+Return JSON Schema name of the object 
+```csharp
+public string GetSchemaTypeName();
+```
+##### Returns
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Schema type name or null for not json type
+  
+<a name='QuickJSON_JToken_GetToken(string)'></a>
+***
+### JToken.GetToken(string) Method
+Get the token at the end of the path using JSONPath format.    
+. [] format only. Do not include $ as we do not have an absolute path.  
+https://support.smartbear.com/alertsite/docs/monitors/api/endpoint/jsonpath.html  
+```csharp
+public QuickJSON.JToken GetToken(string path);
+```
+##### Parameters
+<a name='QuickJSON_JToken_GetToken(string)_path'></a>
+`path` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Path to the token
+  
+##### Returns
+[JToken](JToken 'QuickJSON.JToken')  
+  
+<a name='QuickJSON_JToken_GetTokenSchemaPath(string)'></a>
+***
+### JToken.GetTokenSchemaPath(string) Method
+Get the token at the end of the path using schema format  
+objectname/objectname only.  Do not include #/ as we do not have an absolute path.  
+```csharp
+public QuickJSON.JToken GetTokenSchemaPath(string path);
+```
+##### Parameters
+<a name='QuickJSON_JToken_GetTokenSchemaPath(string)_path'></a>
+`path` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Path to the token
+  
+##### Returns
+[JToken](JToken 'QuickJSON.JToken')  
   
 <a name='QuickJSON_JToken_Last()'></a>
 ***
@@ -548,7 +651,9 @@ public static QuickJSON.JToken Null();
 <a name='QuickJSON_JToken_Parse(QuickJSON_Utils_IStringParserQuick_string_QuickJSON_JToken_ParseOptions_char___int)'></a>
 ***
 ### JToken.Parse(IStringParserQuick, string, ParseOptions, char[], int) Method
-Parse JSON text and produce a JToken tree. This is the lowest level parser allowing a buffer to be fed into it 
+Parse JSON text and produce a JToken tree. This is the lowest level parser allowing a buffer to be fed into it   
+           Note any empty name properties will be names !!!EmptyNameN!!! to make them unique and searchable  
+           
 ```csharp
 public static QuickJSON.JToken Parse(QuickJSON.Utils.IStringParserQuick parser, out string error, QuickJSON.JToken.ParseOptions flags, char[] textbuffer, int stackdepth);
 ```
@@ -774,36 +879,6 @@ Next token, or Null at end of text
 Exception when token reader fails  
             
   
-<a name='QuickJSON_JToken_ParseToken(string_QuickJSON_JToken_ParseOptions_int)'></a>
-***
-### JToken.ParseToken(string, ParseOptions, int) Method
-Read a token string and return one by one the JTokens.   
-           Will return JToken EndArray and JToken EndObject to indicate end of those objects  
-           
-```csharp
-public static System.Collections.Generic.IEnumerable<QuickJSON.JToken> ParseToken(string text, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None, int charbufsize=16384);
-```
-##### Parameters
-<a name='QuickJSON_JToken_ParseToken(string_QuickJSON_JToken_ParseOptions_int)_text'></a>
-`text` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
-JSON text
-  
-<a name='QuickJSON_JToken_ParseToken(string_QuickJSON_JToken_ParseOptions_int)_flags'></a>
-`flags` [ParseOptions](JToken#QuickJSON.JToken.ParseOptions 'QuickJSON.JToken.ParseOptions')  
-JSON Parser flags
-  
-<a name='QuickJSON_JToken_ParseToken(string_QuickJSON_JToken_ParseOptions_int)_charbufsize'></a>
-`charbufsize` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
-Maximum length of a JSON element
-  
-##### Returns
-[System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[JToken](QuickJSON_JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
-Next token, or Null at end of text
-##### Exceptions
-[TokenException](JToken.TokenException 'QuickJSON.JToken.TokenException')  
-Exception when token reader fails  
-            
-  
 <a name='QuickJSON_JToken_ParseToken(System_IO_TextReader_QuickJSON_JToken_ParseOptions_int)'></a>
 ***
 ### JToken.ParseToken(TextReader, ParseOptions, int) Method
@@ -865,33 +940,37 @@ Pad before objects or arrays are outputted (only for verbose=true) mode
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 JSON string representation
   
-<a name='QuickJSON_JToken_ToString(QuickJSON_JToken_string_string_string_bool)'></a>
+<a name='QuickJSON_JToken_ToString(QuickJSON_JToken_string_string_string_bool_int)'></a>
 ***
-### JToken.ToString(JToken, string, string, string, bool) Method
+### JToken.ToString(JToken, string, string, string, bool, int) Method
 Convert to string 
 ```csharp
-public static string ToString(QuickJSON.JToken token, string prepad, string postpad, string oapad, bool stringliterals);
+public static string ToString(QuickJSON.JToken token, string prepad, string postpad, string oapad, bool stringliterals, int linelength=int.MaxValue);
 ```
 ##### Parameters
-<a name='QuickJSON_JToken_ToString(QuickJSON_JToken_string_string_string_bool)_token'></a>
+<a name='QuickJSON_JToken_ToString(QuickJSON_JToken_string_string_string_bool_int)_token'></a>
 `token` [JToken](JToken 'QuickJSON.JToken')  
 Token to convert
   
-<a name='QuickJSON_JToken_ToString(QuickJSON_JToken_string_string_string_bool)_prepad'></a>
+<a name='QuickJSON_JToken_ToString(QuickJSON_JToken_string_string_string_bool_int)_prepad'></a>
 `prepad` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 Pad before token is outputted
   
-<a name='QuickJSON_JToken_ToString(QuickJSON_JToken_string_string_string_bool)_postpad'></a>
+<a name='QuickJSON_JToken_ToString(QuickJSON_JToken_string_string_string_bool_int)_postpad'></a>
 `postpad` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 Pad after token is outputted
   
-<a name='QuickJSON_JToken_ToString(QuickJSON_JToken_string_string_string_bool)_oapad'></a>
+<a name='QuickJSON_JToken_ToString(QuickJSON_JToken_string_string_string_bool_int)_oapad'></a>
 `oapad` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 Pad before objects or arrays are outputted
   
-<a name='QuickJSON_JToken_ToString(QuickJSON_JToken_string_string_string_bool)_stringliterals'></a>
+<a name='QuickJSON_JToken_ToString(QuickJSON_JToken_string_string_string_bool_int)_stringliterals'></a>
 `stringliterals` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 true to output strings or keys without escaping or quoting
+  
+<a name='QuickJSON_JToken_ToString(QuickJSON_JToken_string_string_string_bool_int)_linelength'></a>
+`linelength` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+introduce new line between entries when exceeded this length. If postpad = \r\n don't use
   
 ##### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
@@ -908,6 +987,38 @@ public string ToString(string oapad);
 <a name='QuickJSON_JToken_ToString(string)_oapad'></a>
 `oapad` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 Pad before objects or arrays are outputted
+  
+##### Returns
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+JSON string representation
+  
+<a name='QuickJSON_JToken_ToString(string_string_string_bool_int)'></a>
+***
+### JToken.ToString(string, string, string, bool, int) Method
+Convert to string 
+```csharp
+public string ToString(string prepad, string postpad, string oapad, bool stringliterals, int linelength=int.MaxValue);
+```
+##### Parameters
+<a name='QuickJSON_JToken_ToString(string_string_string_bool_int)_prepad'></a>
+`prepad` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Pad before token is outputted
+  
+<a name='QuickJSON_JToken_ToString(string_string_string_bool_int)_postpad'></a>
+`postpad` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Pad after token is outputted
+  
+<a name='QuickJSON_JToken_ToString(string_string_string_bool_int)_oapad'></a>
+`oapad` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Pad before objects or arrays are outputted
+  
+<a name='QuickJSON_JToken_ToString(string_string_string_bool_int)_stringliterals'></a>
+`stringliterals` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true to output strings or keys without escaping or quoting
+  
+<a name='QuickJSON_JToken_ToString(string_string_string_bool_int)_linelength'></a>
+`linelength` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+introduce new line between entries when exceeded this length. If postpad = \r\n don't use
   
 ##### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
@@ -946,6 +1057,47 @@ Pad before objects or arrays are outputted
 true to output strings and key names without escaping or quoting
   
   
+<a name='QuickJSON_JToken_ToStringBuilder(System_Text_StringBuilder_QuickJSON_JToken_string_string_string_bool_int_int)'></a>
+***
+### JToken.ToStringBuilder(StringBuilder, JToken, string, string, string, bool, int, int) Method
+Convert to string using string builder
+```csharp
+public static void ToStringBuilder(System.Text.StringBuilder str, QuickJSON.JToken token, string prepad, string postpad, string oapad, bool stringliterals, ref int lastcr, int maxlinelength);
+```
+##### Parameters
+<a name='QuickJSON_JToken_ToStringBuilder(System_Text_StringBuilder_QuickJSON_JToken_string_string_string_bool_int_int)_str'></a>
+`str` [System.Text.StringBuilder](https://docs.microsoft.com/en-us/dotnet/api/System.Text.StringBuilder 'System.Text.StringBuilder')  
+Stringbuilder to append to
+  
+<a name='QuickJSON_JToken_ToStringBuilder(System_Text_StringBuilder_QuickJSON_JToken_string_string_string_bool_int_int)_token'></a>
+`token` [JToken](JToken 'QuickJSON.JToken')  
+Token to convert
+  
+<a name='QuickJSON_JToken_ToStringBuilder(System_Text_StringBuilder_QuickJSON_JToken_string_string_string_bool_int_int)_prepad'></a>
+`prepad` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Pad before token is outputted
+  
+<a name='QuickJSON_JToken_ToStringBuilder(System_Text_StringBuilder_QuickJSON_JToken_string_string_string_bool_int_int)_postpad'></a>
+`postpad` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Pad after token is outputted
+  
+<a name='QuickJSON_JToken_ToStringBuilder(System_Text_StringBuilder_QuickJSON_JToken_string_string_string_bool_int_int)_oapad'></a>
+`oapad` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Pad before objects or arrays are outputted
+  
+<a name='QuickJSON_JToken_ToStringBuilder(System_Text_StringBuilder_QuickJSON_JToken_string_string_string_bool_int_int)_stringliterals'></a>
+`stringliterals` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true to output strings and key names without escaping or quoting
+  
+<a name='QuickJSON_JToken_ToStringBuilder(System_Text_StringBuilder_QuickJSON_JToken_string_string_string_bool_int_int)_lastcr'></a>
+`lastcr` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+where last cr is. set to 0 to start
+  
+<a name='QuickJSON_JToken_ToStringBuilder(System_Text_StringBuilder_QuickJSON_JToken_string_string_string_bool_int_int)_maxlinelength'></a>
+`maxlinelength` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
+introduce new line between entries when exceeded this length
+  
+  
 <a name='QuickJSON_JToken_ToStringLiteral()'></a>
 ***
 ### JToken.ToStringLiteral() Method
@@ -968,6 +1120,20 @@ public bool ValueEquals(object value);
 ##### Parameters
 <a name='QuickJSON_JToken_ValueEquals(object)_value'></a>
 `value` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+  
+<a name='QuickJSON_JToken_ValueEquals(QuickJSON_JToken)'></a>
+***
+### JToken.ValueEquals(JToken) Method
+Is this token equal to another tokens. For types incl double 
+```csharp
+public bool ValueEquals(QuickJSON.JToken other);
+```
+##### Parameters
+<a name='QuickJSON_JToken_ValueEquals(QuickJSON_JToken)_other'></a>
+`other` [JToken](JToken 'QuickJSON.JToken')  
   
 ##### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
