@@ -10,7 +10,6 @@ public class JSONFormatter.FormatterException : System.Exception
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [System.Exception](https://docs.microsoft.com/en-us/dotnet/api/System.Exception 'System.Exception') &#129106; FormatterException  
 ***
 # Constructors
-<a name='QuickJSON_JSONFormatter_FormatterException_FormatterException(string)'></a>
 ***
 ### JSONFormatter.FormatterException.FormatterException(string) Constructor
 Constructor 
@@ -18,13 +17,11 @@ Constructor
 public FormatterException(string error);
 ```
 ##### Parameters
-<a name='QuickJSON_JSONFormatter_FormatterException_FormatterException(string)_error'></a>
 `error` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
   
 ***
 # Properties
-<a name='QuickJSON_JSONFormatter_FormatterException_Error'></a>
 ***
 ### JSONFormatter.FormatterException.Error Property
 Error condition

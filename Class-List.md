@@ -1,6 +1,5 @@
 ﻿##### [QuickJSON](Class-List 'QuickJSON-Class-List')
 #### Namespaces
-<a name='QuickJSON'></a>
 ***
 ### QuickJSON Namespace
 This namespace contains the Quick JSON parser  
@@ -21,7 +20,6 @@ This namespace contains the Quick JSON parser
 | [JTokenExtensions](JTokenExtensions 'QuickJSON.JTokenExtensions') | Class with extensions for JToken<br/> |
 | [JTokenExtensionsGet](JTokenExtensionsGet 'QuickJSON.JTokenExtensionsGet') | Extension class helpers for getting safely information from JTokens. <br/>Null may be passed as the JToken and it will return the default. this allows token["propertyname"].Str() safely even if propertyname does not exist.<br/> |
   
-<a name='QuickJSON_Utils'></a>
 ***
 ### QuickJSON.Utils Namespace
 This namespace contains the Quick JSON Utilities  
@@ -30,11 +28,11 @@ This namespace contains the Quick JSON Utilities
 # Classes
 | Classes | |
 | :--- | :--- |
-| [Extensions](Utils.Extensions 'QuickJSON.Utils.Extensions') | Extension class helpers for JSON system.<br/> |
-| [StringParserQuick](Utils.StringParserQuick 'QuickJSON.Utils.StringParserQuick') | String Parser Quick for JSON system.<br/> |
-| [StringParserQuickTextReader](Utils.StringParserQuickTextReader 'QuickJSON.Utils.StringParserQuickTextReader') | Text Reader Parser Quick for JSON system.  <br/> |
+| [Extensions](Utils_Extensions 'QuickJSON.Utils.Extensions') | Extension class helpers for JSON system.<br/> |
+| [StringParserQuick](Utils_StringParserQuick 'QuickJSON.Utils.StringParserQuick') | String Parser Quick for JSON system.<br/> |
+| [StringParserQuickTextReader](Utils_StringParserQuickTextReader 'QuickJSON.Utils.StringParserQuickTextReader') | Text Reader Parser Quick for JSON system.  <br/> |
 
 | Interfaces | |
 | :--- | :--- |
-| [IStringParserQuick](Utils.IStringParserQuick 'QuickJSON.Utils.IStringParserQuick') | Interface for parsers for QuickJSON<br/> |
+| [IStringParserQuick](Utils_IStringParserQuick 'QuickJSON.Utils.IStringParserQuick') | Interface for parsers for QuickJSON<br/> |
   
