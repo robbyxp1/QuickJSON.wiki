@@ -155,6 +155,26 @@ Token to convert. Must be a string. May be null.
 [System.DateTime](https://docs.microsoft.com/en-us/dotnet/api/System.DateTime 'System.DateTime')  
 DateTime with Kind=UTC, or DateTime.MinValue (with Kind=UTC) if conversion fails
   
+<a name='QuickJSON_JTokenExtensionsGet_DateTimeUTC(QuickJSON_JToken_System_DateTime)'></a>
+***
+### JTokenExtensionsGet.DateTimeUTC(JToken, DateTime) Method
+Return a DateTime presuming UTC with the parse of the string JToken. 
+```csharp
+public static System.DateTime DateTimeUTC(this QuickJSON.JToken token, System.DateTime def);
+```
+##### Parameters
+<a name='QuickJSON_JTokenExtensionsGet_DateTimeUTC(QuickJSON_JToken_System_DateTime)_token'></a>
+`token` [JToken](JToken 'QuickJSON.JToken')  
+Token to convert. Must be a string. May be null.
+  
+<a name='QuickJSON_JTokenExtensionsGet_DateTimeUTC(QuickJSON_JToken_System_DateTime)_def'></a>
+`def` [System.DateTime](https://docs.microsoft.com/en-us/dotnet/api/System.DateTime 'System.DateTime')  
+Default time if conversion fails. Converted to UTC
+  
+##### Returns
+[System.DateTime](https://docs.microsoft.com/en-us/dotnet/api/System.DateTime 'System.DateTime')  
+DateTime with Kind=UTC, or def (with Kind=UTC) if conversion fails
+  
 <a name='QuickJSON_JTokenExtensionsGet_Double(QuickJSON_JToken_double)'></a>
 ***
 ### JTokenExtensionsGet.Double(JToken, double) Method

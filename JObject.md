@@ -96,12 +96,31 @@ public QuickJSON.JToken this[string key] { get; set; }
   
 ***
 # Methods
+<a name='QuickJSON_JObject_Add_T_(string_T)'></a>
+***
+### JObject.Add&lt;T&gt;(string, T) Method
+Add a JToken with this property name.  Will overwrite any existing property
+```csharp
+public override void Add<T>(string key, T o);
+```
+##### Type parameters
+<a name='QuickJSON_JObject_Add_T_(string_T)_T'></a>
+`T`  
+  
+##### Parameters
+<a name='QuickJSON_JObject_Add_T_(string_T)_key'></a>
+`key` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+<a name='QuickJSON_JObject_Add_T_(string_T)_o'></a>
+`o` [T](JObject#QuickJSON_JObject_Add_T_(string_T)_T 'QuickJSON.JObject.Add&lt;T&gt;(string, T).T')  
+  
+  
 <a name='QuickJSON_JObject_Add(string_QuickJSON_JToken)'></a>
 ***
 ### JObject.Add(string, JToken) Method
 Add a JToken with this property name.  Will overwrite any existing property
 ```csharp
-public void Add(string key, QuickJSON.JToken value);
+public override void Add(string key, QuickJSON.JToken value);
 ```
 ##### Parameters
 <a name='QuickJSON_JObject_Add(string_QuickJSON_JToken)_key'></a>

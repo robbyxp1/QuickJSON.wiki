@@ -114,16 +114,48 @@ If indexer is not of type int on set
   
 ***
 # Methods
+<a name='QuickJSON_JArray_Add_T_(T)'></a>
+***
+### JArray.Add&lt;T&gt;(T) Method
+Add type T to the end of the array. T must be convertable to a JToken - see JToken Implicit conversions
+```csharp
+public override void Add<T>(T value);
+```
+##### Type parameters
+<a name='QuickJSON_JArray_Add_T_(T)_T'></a>
+`T`  
+  
+##### Parameters
+<a name='QuickJSON_JArray_Add_T_(T)_value'></a>
+`value` [T](JArray#QuickJSON_JArray_Add_T_(T)_T 'QuickJSON.JArray.Add&lt;T&gt;(T).T')  
+  
+  
 <a name='QuickJSON_JArray_Add(QuickJSON_JToken)'></a>
 ***
 ### JArray.Add(JToken) Method
 Add a JToken to the end of the array 
 ```csharp
-public void Add(QuickJSON.JToken o);
+public override void Add(QuickJSON.JToken o);
 ```
 ##### Parameters
 <a name='QuickJSON_JArray_Add(QuickJSON_JToken)_o'></a>
 `o` [JToken](JToken 'QuickJSON.JToken')  
+  
+  
+<a name='QuickJSON_JArray_AddRange_T_(System_Collections_Generic_IEnumerable_T_)'></a>
+***
+### JArray.AddRange&lt;T&gt;(IEnumerable&lt;T&gt;) Method
+Add a range of items of type T to the end of the array. T must be convertable to a JToken - see JToken Implicit conversions
+```csharp
+public override void AddRange<T>(System.Collections.Generic.IEnumerable<T> values);
+```
+##### Type parameters
+<a name='QuickJSON_JArray_AddRange_T_(System_Collections_Generic_IEnumerable_T_)_T'></a>
+`T`  
+  
+##### Parameters
+<a name='QuickJSON_JArray_AddRange_T_(System_Collections_Generic_IEnumerable_T_)_values'></a>
+`values` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[T](JArray#QuickJSON_JArray_AddRange_T_(System_Collections_Generic_IEnumerable_T_)_T 'QuickJSON.JArray.AddRange&lt;T&gt;(System.Collections.Generic.IEnumerable&lt;T&gt;).T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
   
   
 <a name='QuickJSON_JArray_AddRange(System_Collections_Generic_IEnumerable_QuickJSON_JToken_)'></a>
@@ -131,12 +163,28 @@ public void Add(QuickJSON.JToken o);
 ### JArray.AddRange(IEnumerable&lt;JToken&gt;) Method
 Add a range of JTokens to the end of the array
 ```csharp
-public void AddRange(System.Collections.Generic.IEnumerable<QuickJSON.JToken> o);
+public override void AddRange(System.Collections.Generic.IEnumerable<QuickJSON.JToken> o);
 ```
 ##### Parameters
 <a name='QuickJSON_JArray_AddRange(System_Collections_Generic_IEnumerable_QuickJSON_JToken_)_o'></a>
 `o` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[JToken](JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
   
+  
+<a name='QuickJSON_JArray_Bool()'></a>
+***
+### JArray.Bool() Method
+Convert the JTokens in the array to bool and return a list of bools.  
+           Both true/false bool array and integer arrays (0=false, otherwise true) are acceptable  
+           
+```csharp
+public System.Collections.Generic.List<bool> Bool();
+```
+##### Returns
+[System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')  
+##### Exceptions
+[System.InvalidCastException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidCastException 'System.InvalidCastException')  
+If any items are not numbers or true or false  
+            
   
 <a name='QuickJSON_JArray_Clear()'></a>
 ***
@@ -145,6 +193,20 @@ Clear the array
 ```csharp
 public override void Clear();
 ```
+  
+<a name='QuickJSON_JArray_DateTime()'></a>
+***
+### JArray.DateTime() Method
+Convert the JTokens in the array to DateTime and return a list of DateTimes.
+```csharp
+public System.Collections.Generic.List<System.DateTime> DateTime();
+```
+##### Returns
+[System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[System.DateTime](https://docs.microsoft.com/en-us/dotnet/api/System.DateTime 'System.DateTime')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')  
+##### Exceptions
+[System.InvalidCastException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidCastException 'System.InvalidCastException')  
+If any items are not DateTimes  
+            
   
 <a name='QuickJSON_JArray_Double()'></a>
 ***
@@ -220,6 +282,20 @@ public override QuickJSON.JToken FirstOrDefault();
 ```
 ##### Returns
 [JToken](JToken 'QuickJSON.JToken')  
+  
+<a name='QuickJSON_JArray_Float()'></a>
+***
+### JArray.Float() Method
+Convert the JTokens in the array to floats and return a list of floats.
+```csharp
+public System.Collections.Generic.List<float> Float();
+```
+##### Returns
+[System.Collections.Generic.List&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')[System.Single](https://docs.microsoft.com/en-us/dotnet/api/System.Single 'System.Single')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1 'System.Collections.Generic.List`1')  
+##### Exceptions
+[System.InvalidCastException](https://docs.microsoft.com/en-us/dotnet/api/System.InvalidCastException 'System.InvalidCastException')  
+If any items are not numbers  
+            
   
 <a name='QuickJSON_JArray_IndexOf(QuickJSON_JToken)'></a>
 ***

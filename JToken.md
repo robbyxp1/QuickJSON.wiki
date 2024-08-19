@@ -315,6 +315,16 @@ public QuickJSON.JToken.TType TokenType { get; set; }
 ##### Property Value
 [TType](JToken#QuickJSON_JToken_TType 'QuickJSON.JToken.TType')
   
+<a name='QuickJSON_JToken_TraceOutput'></a>
+***
+### JToken.TraceOutput Property
+Set to enable trace output on failures which are ordered to be masked during operation
+```csharp
+public static bool TraceOutput { get; set; }
+```
+##### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
 <a name='QuickJSON_JToken_Value'></a>
 ***
 ### JToken.Value Property
@@ -327,6 +337,120 @@ public object Value { get; set; }
   
 ***
 # Methods
+<a name='QuickJSON_JToken_Add_T_(string_T)'></a>
+***
+### JToken.Add&lt;T&gt;(string, T) Method
+Add value of type T with this property name.  Will overwrite any existing property. T must be convertable to a JToken - see JToken Implicit conversions 
+```csharp
+public virtual void Add<T>(string key, T value);
+```
+##### Type parameters
+<a name='QuickJSON_JToken_Add_T_(string_T)_T'></a>
+`T`  
+  
+##### Parameters
+<a name='QuickJSON_JToken_Add_T_(string_T)_key'></a>
+`key` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+<a name='QuickJSON_JToken_Add_T_(string_T)_value'></a>
+`value` [T](JToken#QuickJSON_JToken_Add_T_(string_T)_T 'QuickJSON.JToken.Add&lt;T&gt;(string, T).T')  
+  
+##### Exceptions
+[System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
+Thrown if used on an non indexed object  
+            
+  
+<a name='QuickJSON_JToken_Add_T_(T)'></a>
+***
+### JToken.Add&lt;T&gt;(T) Method
+Add to a JArray a value of type T thru this class. T must be convertable to a JToken - see JToken Implicit conversions
+```csharp
+public virtual void Add<T>(T value);
+```
+##### Type parameters
+<a name='QuickJSON_JToken_Add_T_(T)_T'></a>
+`T`  
+  
+##### Parameters
+<a name='QuickJSON_JToken_Add_T_(T)_value'></a>
+`value` [T](JToken#QuickJSON_JToken_Add_T_(T)_T 'QuickJSON.JToken.Add&lt;T&gt;(T).T')  
+  
+##### Exceptions
+[System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
+Thrown if used on an non indexed object  
+            
+  
+<a name='QuickJSON_JToken_Add(QuickJSON_JToken)'></a>
+***
+### JToken.Add(JToken) Method
+Add to a JArray a JToken thru this class
+```csharp
+public virtual void Add(QuickJSON.JToken value);
+```
+##### Parameters
+<a name='QuickJSON_JToken_Add(QuickJSON_JToken)_value'></a>
+`value` [JToken](JToken 'QuickJSON.JToken')  
+  
+##### Exceptions
+[System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
+Thrown if used on an non indexed object  
+            
+  
+<a name='QuickJSON_JToken_Add(string_QuickJSON_JToken)'></a>
+***
+### JToken.Add(string, JToken) Method
+Add a JToken with this property name thru this class.  Will overwrite any existing property
+```csharp
+public virtual void Add(string key, QuickJSON.JToken value);
+```
+##### Parameters
+<a name='QuickJSON_JToken_Add(string_QuickJSON_JToken)_key'></a>
+`key` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+<a name='QuickJSON_JToken_Add(string_QuickJSON_JToken)_value'></a>
+`value` [JToken](JToken 'QuickJSON.JToken')  
+  
+##### Exceptions
+[System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
+Thrown if used on an non indexed object  
+            
+  
+<a name='QuickJSON_JToken_AddRange_T_(System_Collections_Generic_IEnumerable_T_)'></a>
+***
+### JToken.AddRange&lt;T&gt;(IEnumerable&lt;T&gt;) Method
+Add a range of items of type T to a JArray thru this class. T must be convertable to a JToken - see JToken Implicit conversions
+```csharp
+public virtual void AddRange<T>(System.Collections.Generic.IEnumerable<T> values);
+```
+##### Type parameters
+<a name='QuickJSON_JToken_AddRange_T_(System_Collections_Generic_IEnumerable_T_)_T'></a>
+`T`  
+  
+##### Parameters
+<a name='QuickJSON_JToken_AddRange_T_(System_Collections_Generic_IEnumerable_T_)_values'></a>
+`values` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[T](JToken#QuickJSON_JToken_AddRange_T_(System_Collections_Generic_IEnumerable_T_)_T 'QuickJSON.JToken.AddRange&lt;T&gt;(System.Collections.Generic.IEnumerable&lt;T&gt;).T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+  
+##### Exceptions
+[System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
+Thrown if used on an non indexed object  
+            
+  
+<a name='QuickJSON_JToken_AddRange(System_Collections_Generic_IEnumerable_QuickJSON_JToken_)'></a>
+***
+### JToken.AddRange(IEnumerable&lt;JToken&gt;) Method
+Add a range of JTokens to a JArray thru this class.
+```csharp
+public virtual void AddRange(System.Collections.Generic.IEnumerable<QuickJSON.JToken> o);
+```
+##### Parameters
+<a name='QuickJSON_JToken_AddRange(System_Collections_Generic_IEnumerable_QuickJSON_JToken_)_o'></a>
+`o` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[JToken](JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+  
+##### Exceptions
+[System.NotImplementedException](https://docs.microsoft.com/en-us/dotnet/api/System.NotImplementedException 'System.NotImplementedException')  
+Thrown if used on an non indexed object  
+            
+  
 <a name='QuickJSON_JToken_Clear()'></a>
 ***
 ### JToken.Clear() Method
@@ -591,6 +715,20 @@ Path to the token
 ##### Returns
 [JToken](JToken 'QuickJSON.JToken')  
   
+<a name='QuickJSON_JToken_IsKeyNameSynthetic(string)'></a>
+***
+### JToken.IsKeyNameSynthetic(string) Method
+If the parsed name is empty or a repeat, it will be given a synthetic name. 
+```csharp
+public static bool IsKeyNameSynthetic(string name);
+```
+##### Parameters
+<a name='QuickJSON_JToken_IsKeyNameSynthetic(string)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+  
 <a name='QuickJSON_JToken_Last()'></a>
 ***
 ### JToken.Last() Method
@@ -653,6 +791,7 @@ public static QuickJSON.JToken Null();
 ### JToken.Parse(IStringParserQuick, string, ParseOptions, char[], int) Method
 Parse JSON text and produce a JToken tree. This is the lowest level parser allowing a buffer to be fed into it   
            Note any empty name properties will be names !!!EmptyNameN!!! to make them unique and searchable  
+           Note any repeat name properties will be names !!!Repeat-Name[repeatnumber] make them unique and searchable  
            
 ```csharp
 public static QuickJSON.JToken Parse(QuickJSON.Utils.IStringParserQuick parser, out string error, QuickJSON.JToken.ParseOptions flags, char[] textbuffer, int stackdepth);
@@ -1260,7 +1399,9 @@ public static System.DateTime explicit operator DateTime(QuickJSON.JToken t);
 <a name='QuickJSON_JToken_op_ExplicitSystem_Nullable_bool_(QuickJSON_JToken)'></a>
 ***
 ### JToken.explicit operator Nullable&lt;bool&gt;(JToken) Operator
-Explicit conversion of a JSON Token Boolean or Long to a bool. Return null if JToken is not of the right type
+Explicit conversion of a JSON Token Boolean or Long to a bool.   
+           Both true/false and integers (0=false, otherwise true) are acceptable  
+           Return null if JToken is not of the right type
 ```csharp
 public static System.Nullable<bool> explicit operator Nullable<bool>(QuickJSON.JToken tk);
 ```
