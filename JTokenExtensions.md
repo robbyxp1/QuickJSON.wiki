@@ -10,104 +10,91 @@ public static class JTokenExtensions
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; JTokenExtensions  
 ***
 # Methods
-<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_bool)'></a>
+<a name='QuickJSON_JTokenExtensions_ClearToObjectCache()'></a>
 ***
-### JTokenExtensions.ToObject&lt;T&gt;(JToken, bool, bool) Method
-Convert the JToken tree to an object of type T 
+### JTokenExtensions.ClearToObjectCache() Method
+Clear ToObject convert cache 
 ```csharp
-public static T ToObject<T>(this QuickJSON.JToken token, bool ignoretypeerrors=false, bool checkcustomattr=true);
+public static void ClearToObjectCache();
 ```
-##### Type parameters
-<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_bool)_T'></a>
-`T`  
-Convert to this type
   
-##### Parameters
-<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_bool)_token'></a>
-`token` [JToken](JToken 'QuickJSON.JToken')  
-JToken to convert from
-  
-<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_bool)_ignoretypeerrors'></a>
-`ignoretypeerrors` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Ignore any errors in type between the JToken type and the member type.
-  
-<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_bool)_checkcustomattr'></a>
-`checkcustomattr` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Check custom attribute JsonNameAttribute and JsonIgnoreAttribute.  Setting this false improved performance
-  
-##### Returns
-[T](JTokenExtensions#QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_bool)_T 'QuickJSON.JTokenExtensions.ToObject&lt;T&gt;(QuickJSON.JToken, bool, bool).T')  
-New object T containing fields filled by JToken, or default(T) on error. 
-  
-<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_bool_System_Func_System_Type_string_string_)'></a>
+<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)'></a>
 ***
-### JTokenExtensions.ToObject&lt;T&gt;(JToken, bool, bool, Func&lt;Type,string,string&gt;) Method
+### JTokenExtensions.ToObject&lt;T&gt;(JToken, bool, Func&lt;Type,string,object&gt;, string, Func&lt;Type,object,object&gt;) Method
 Convert the JToken tree to an object of type T. Protected from all exception sources
 ```csharp
-public static T ToObject<T>(this QuickJSON.JToken token, bool ignoretypeerrors, bool checkcustomattr, System.Func<System.Type,string,string> preprocess);
+public static T ToObject<T>(this QuickJSON.JToken token, bool ignoretypeerrors=false, System.Func<System.Type,string,object> process=null, string setname=null, System.Func<System.Type,object,object> customformat=null);
 ```
 ##### Type parameters
-<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_bool_System_Func_System_Type_string_string_)_T'></a>
+<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_T'></a>
 `T`  
 Convert to this type
   
 ##### Parameters
-<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_bool_System_Func_System_Type_string_string_)_token'></a>
+<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_token'></a>
 `token` [JToken](JToken 'QuickJSON.JToken')  
 JToken to convert from
   
-<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_bool_System_Func_System_Type_string_string_)_ignoretypeerrors'></a>
+<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_ignoretypeerrors'></a>
 `ignoretypeerrors` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Ignore any errors in type between the JToken type and the member type.
   
-<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_bool_System_Func_System_Type_string_string_)_checkcustomattr'></a>
-`checkcustomattr` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Check custom attribute JsonNameAttribute and JsonIgnoreAttribute.  Setting this false improved performance
+<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_process'></a>
+`process` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')  
+For enums and datetime, and if set, process and return enum or DateTime
   
-<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_bool_System_Func_System_Type_string_string_)_preprocess'></a>
-`preprocess` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')  
-For enums and datetime, and if set, preprocess the text before conversion. Return text to be converted
+<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_setname'></a>
+`setname` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Define set of JSON attributes to apply, null for default
+  
+<a name='QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_customformat'></a>
+`customformat` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')  
+Class members convert to object using this function if marked with [JsonCustomFormat]
   
 ##### Returns
-[T](JTokenExtensions#QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_bool_System_Func_System_Type_string_string_)_T 'QuickJSON.JTokenExtensions.ToObject&lt;T&gt;(QuickJSON.JToken, bool, bool, System.Func&lt;System.Type,string,string&gt;).T')  
+[T](JTokenExtensions#QuickJSON_JTokenExtensions_ToObject_T_(QuickJSON_JToken_bool_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_T 'QuickJSON.JTokenExtensions.ToObject&lt;T&gt;(QuickJSON.JToken, bool, System.Func&lt;System.Type,string,object&gt;, string, System.Func&lt;System.Type,object,object&gt;).T')  
 New object T containing fields filled by JToken, or default(T) on error. 
   
-<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_string_)'></a>
+<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)'></a>
 ***
-### JTokenExtensions.ToObject(JToken, Type, bool, bool, BindingFlags, object, Func&lt;Type,string,string&gt;) Method
+### JTokenExtensions.ToObject(JToken, Type, bool, BindingFlags, object, Func&lt;Type,string,object&gt;, string, Func&lt;Type,object,object&gt;) Method
 Convert the JToken tree to an object of type.  This member will except.
 ```csharp
-public static object ToObject(this QuickJSON.JToken token, System.Type converttype, bool ignoretypeerrors, bool checkcustomattr, System.Reflection.BindingFlags membersearchflags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public, object initialobject=null, System.Func<System.Type,string,string> preprocess=null);
+public static object ToObject(this QuickJSON.JToken token, System.Type converttype, bool ignoretypeerrors, System.Reflection.BindingFlags membersearchflags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public, object initialobject=null, System.Func<System.Type,string,object> process=null, string setname=null, System.Func<System.Type,object,object> customformat=null);
 ```
 ##### Parameters
-<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_string_)_token'></a>
+<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_token'></a>
 `token` [JToken](JToken 'QuickJSON.JToken')  
 JToken to convert from
   
-<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_string_)_converttype'></a>
+<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_converttype'></a>
 `converttype` [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')  
 Type to convert to
   
-<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_string_)_ignoretypeerrors'></a>
+<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_ignoretypeerrors'></a>
 `ignoretypeerrors` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Ignore any errors in type between the JToken type and the member type.
   
-<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_string_)_checkcustomattr'></a>
-`checkcustomattr` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Check custom attribute JsonNameAttribute and JsonIgnoreAttribute.  Setting this false improved performance
-  
-<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_string_)_membersearchflags'></a>
+<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_membersearchflags'></a>
 `membersearchflags` [System.Reflection.BindingFlags](https://docs.microsoft.com/en-us/dotnet/api/System.Reflection.BindingFlags 'System.Reflection.BindingFlags')  
 Member search flags, to select what types of members are serialised.  
             Use the default plus DeclaredOnly for only members of the top class only 
   
-<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_string_)_initialobject'></a>
+<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_initialobject'></a>
 `initialobject` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
 If null, object is newed. If given, start from this object. Will except if it and the converttype is not compatible.
   
-<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_string_)_preprocess'></a>
-`preprocess` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')  
-For enums and datetime, and if set, preprocess the text before conversion. Return text to be converted
+<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_process'></a>
+`process` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')  
+For enums and datetime, and if set, process and return enum or DateTime
+  
+<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_setname'></a>
+`setname` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Define set of JSON attributes to apply, null for default
+  
+<a name='QuickJSON_JTokenExtensions_ToObject(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_customformat'></a>
+`customformat` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')  
+Class members convert to object using this function if marked with [JsonCustomFormat]
   
 ##### Returns
 [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
@@ -119,41 +106,45 @@ Generic exception
 If a type failure occurs.  Other excepections could also occur.  
            
   
-<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_string_)'></a>
+<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)'></a>
 ***
-### JTokenExtensions.ToObjectProtected(JToken, Type, bool, bool, BindingFlags, object, Func&lt;Type,string,string&gt;) Method
+### JTokenExtensions.ToObjectProtected(JToken, Type, bool, BindingFlags, object, Func&lt;Type,string,object&gt;, string, Func&lt;Type,object,object&gt;) Method
 Convert the JToken tree to an object of type. Protected from all exception sources
 ```csharp
-public static object ToObjectProtected(this QuickJSON.JToken token, System.Type converttype, bool ignoretypeerrors, bool checkcustomattr, System.Reflection.BindingFlags membersearchflags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public, object initialobject=null, System.Func<System.Type,string,string> preprocess=null);
+public static object ToObjectProtected(this QuickJSON.JToken token, System.Type converttype, bool ignoretypeerrors, System.Reflection.BindingFlags membersearchflags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public, object initialobject=null, System.Func<System.Type,string,object> process=null, string setname=null, System.Func<System.Type,object,object> customformat=null);
 ```
 ##### Parameters
-<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_string_)_token'></a>
+<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_token'></a>
 `token` [JToken](JToken 'QuickJSON.JToken')  
 JToken to convert from
   
-<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_string_)_converttype'></a>
+<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_converttype'></a>
 `converttype` [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')  
 Type to convert to
   
-<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_string_)_ignoretypeerrors'></a>
+<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_ignoretypeerrors'></a>
 `ignoretypeerrors` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 Ignore any errors in type between the JToken type and the member type.
   
-<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_string_)_checkcustomattr'></a>
-`checkcustomattr` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-Check custom attribute JsonNameAttribute and JsonIgnoreAttribute.  Setting this false improved performance
-  
-<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_string_)_membersearchflags'></a>
+<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_membersearchflags'></a>
 `membersearchflags` [System.Reflection.BindingFlags](https://docs.microsoft.com/en-us/dotnet/api/System.Reflection.BindingFlags 'System.Reflection.BindingFlags')  
 Member search flags, to select what types of members are serialised
   
-<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_string_)_initialobject'></a>
+<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_initialobject'></a>
 `initialobject` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
 If null, object is newed. If given, start from this object. Will except if it and the converttype is not compatible.
   
-<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_string_)_preprocess'></a>
-`preprocess` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')  
-For enums and datetime, and if set, preprocess the text before conversion. Return text to be converted
+<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_process'></a>
+`process` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')  
+For enums and datetime, and if set, process and return enum or DateTime.
+  
+<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_setname'></a>
+`setname` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+Define set of JSON attributes to apply, null for default
+  
+<a name='QuickJSON_JTokenExtensions_ToObjectProtected(QuickJSON_JToken_System_Type_bool_System_Reflection_BindingFlags_object_System_Func_System_Type_string_object__string_System_Func_System_Type_object_object_)_customformat'></a>
+`customformat` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')  
+Class members convert to object using this function if marked with [JsonCustomFormat]
   
 ##### Returns
 [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
@@ -163,7 +154,7 @@ Object containing fields filled by JToken, or a object of ToObjectError on named
 ***
 ### JTokenExtensions.ToObjectQ&lt;T&gt;(JToken) Method
 Convert the JToken tree to an object of type T.   
-           Type errors are not ignored, custom attributes are not checked (increasing speed)
+           Type errors are not ignored
 ```csharp
 public static T ToObjectQ<T>(this QuickJSON.JToken token);
 ```

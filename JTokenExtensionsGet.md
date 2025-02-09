@@ -587,6 +587,43 @@ public static QuickJSON.JObject Object(this QuickJSON.JToken token);
 ##### Returns
 [JObject](JObject 'QuickJSON.JObject')  
   
+<a name='QuickJSON_JTokenExtensionsGet_ReadJSONAndConvertBack(string_QuickJSON_JToken_ParseOptions_bool)'></a>
+***
+### JTokenExtensionsGet.ReadJSONAndConvertBack(string, ParseOptions, bool) Method
+Read a JSON string, convert it, then turn it back to a string (default verbose)
+```csharp
+public static QuickJSON.JToken ReadJSONAndConvertBack(this string jsontext, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None, bool verbose=true);
+```
+##### Parameters
+<a name='QuickJSON_JTokenExtensionsGet_ReadJSONAndConvertBack(string_QuickJSON_JToken_ParseOptions_bool)_jsontext'></a>
+`jsontext` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+<a name='QuickJSON_JTokenExtensionsGet_ReadJSONAndConvertBack(string_QuickJSON_JToken_ParseOptions_bool)_flags'></a>
+`flags` [ParseOptions](JToken#QuickJSON_JToken_ParseOptions 'QuickJSON.JToken.ParseOptions')  
+  
+<a name='QuickJSON_JTokenExtensionsGet_ReadJSONAndConvertBack(string_QuickJSON_JToken_ParseOptions_bool)_verbose'></a>
+`verbose` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+  
+##### Returns
+[JToken](JToken 'QuickJSON.JToken')  
+  
+<a name='QuickJSON_JTokenExtensionsGet_ReadJSONFile(string_QuickJSON_JToken_ParseOptions)'></a>
+***
+### JTokenExtensionsGet.ReadJSONFile(string, ParseOptions) Method
+Read a file and turn it into JSON. Null if can't read file or not json 
+```csharp
+public static QuickJSON.JToken ReadJSONFile(this string filepath, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None);
+```
+##### Parameters
+<a name='QuickJSON_JTokenExtensionsGet_ReadJSONFile(string_QuickJSON_JToken_ParseOptions)_filepath'></a>
+`filepath` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+<a name='QuickJSON_JTokenExtensionsGet_ReadJSONFile(string_QuickJSON_JToken_ParseOptions)_flags'></a>
+`flags` [ParseOptions](JToken#QuickJSON_JToken_ParseOptions 'QuickJSON.JToken.ParseOptions')  
+  
+##### Returns
+[JToken](JToken 'QuickJSON.JToken')  
+  
 <a name='QuickJSON_JTokenExtensionsGet_RemoveObjectFieldsKeyPrefix(QuickJSON_JToken_string)'></a>
 ***
 ### JTokenExtensionsGet.RemoveObjectFieldsKeyPrefix(JToken, string) Method
@@ -879,4 +916,24 @@ public static System.Nullable<ulong> ULongNull(this QuickJSON.JToken token);
   
 ##### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.UInt64](https://docs.microsoft.com/en-us/dotnet/api/System.UInt64 'System.UInt64')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
+  
+<a name='QuickJSON_JTokenExtensionsGet_WriteJSONFile(QuickJSON_JToken_string_bool)'></a>
+***
+### JTokenExtensionsGet.WriteJSONFile(JToken, string, bool) Method
+Read a file and turn it into JSON. Null if can't read file or not json 
+```csharp
+public static bool WriteJSONFile(this QuickJSON.JToken jo, string path, bool verbose=false);
+```
+##### Parameters
+<a name='QuickJSON_JTokenExtensionsGet_WriteJSONFile(QuickJSON_JToken_string_bool)_jo'></a>
+`jo` [JToken](JToken 'QuickJSON.JToken')  
+  
+<a name='QuickJSON_JTokenExtensionsGet_WriteJSONFile(QuickJSON_JToken_string_bool)_path'></a>
+`path` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+<a name='QuickJSON_JTokenExtensionsGet_WriteJSONFile(QuickJSON_JToken_string_bool)_verbose'></a>
+`verbose` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   

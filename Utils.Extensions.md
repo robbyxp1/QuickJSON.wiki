@@ -94,6 +94,26 @@ public static uint Checksum(this string s);
 ##### Returns
 [System.UInt32](https://docs.microsoft.com/en-us/dotnet/api/System.UInt32 'System.UInt32')  
   
+<a name='QuickJSON_Utils_Extensions_EqualsI(string_string)'></a>
+***
+### Extensions.EqualsI(string, string) Method
+Equals invariant.   
+Both A and B can be null, if both are null its true.  If B is null only, its false as per Equals  
+```csharp
+public static bool EqualsI(this string a, string b);
+```
+##### Parameters
+<a name='QuickJSON_Utils_Extensions_EqualsI(string_string)_a'></a>
+`a` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+this
+  
+<a name='QuickJSON_Utils_Extensions_EqualsI(string_string)_b'></a>
+`b` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+string
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+  
 <a name='QuickJSON_Utils_Extensions_EscapeControlCharsFull(string)'></a>
 ***
 ### Extensions.EscapeControlCharsFull(string) Method

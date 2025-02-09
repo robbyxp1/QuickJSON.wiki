@@ -1,0 +1,46 @@
+﻿##### [QuickJSON](Class-List 'QuickJSON-Class-List')
+#### [QuickJSON](Class-List#QuickJSON 'QuickJSON')
+***
+### JsonCustomFormat Class
+Attach to a member of a class to indicate a custom output/input call is needed  
+Must supply customformat callback  
+```csharp
+public sealed class JsonCustomFormat : System.Attribute
+```
+
+Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; [System.Attribute](https://docs.microsoft.com/en-us/dotnet/api/System.Attribute 'System.Attribute') &#129106; JsonCustomFormat  
+***
+# Constructors
+<a name='QuickJSON_JsonCustomFormat_JsonCustomFormat()'></a>
+***
+### JsonCustomFormat.JsonCustomFormat() Constructor
+Constructor, applies to all sets 
+```csharp
+public JsonCustomFormat();
+```
+  
+<a name='QuickJSON_JsonCustomFormat_JsonCustomFormat(string__)'></a>
+***
+### JsonCustomFormat.JsonCustomFormat(string[]) Constructor
+Constructor with a list of sets to apply this to.
+```csharp
+public JsonCustomFormat(params string[] setnames);
+```
+##### Parameters
+<a name='QuickJSON_JsonCustomFormat_JsonCustomFormat(string__)_setnames'></a>
+`setnames` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+  
+  
+***
+# Properties
+<a name='QuickJSON_JsonCustomFormat_Sets'></a>
+***
+### JsonCustomFormat.Sets Property
+If non null, this belongs to an attribute set name to check.  If null, applies to all sets  
+           Attribute sets allow selection of different outputs from the same class 
+```csharp
+public string[] Sets { get; set; }
+```
+##### Property Value
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')
+  

@@ -143,7 +143,7 @@ public override void Clear();
 ### JObject.Contains(string) Method
 Does the JObject contain property name
 ```csharp
-public bool Contains(string name);
+public override bool Contains(string name);
 ```
 ##### Parameters
 <a name='QuickJSON_JObject_Contains(string)_name'></a>
