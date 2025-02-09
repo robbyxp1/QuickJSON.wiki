@@ -2,8 +2,9 @@
 #### [QuickJSON](Class-List#QuickJSON 'QuickJSON')
 ***
 ### JTokenExtensionsGet Class
-Extension class helpers for getting safely information from JTokens.   
-Null may be passed as the JToken and it will return the default. this allows token["propertyname"].Str() safely even if propertyname does not exist.  
+Extension class helpers for converting a JToken safely to a c# class.  
+Null may be passed as the JToken and it will return the default given in the converter  
+ie. token["propertyname"].Str("default") works safely even if propertyname does not exist.  
 ```csharp
 public static class JTokenExtensionsGet
 ```
@@ -450,57 +451,6 @@ public static bool IsNull(this QuickJSON.JToken token);
 ##### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
-<a name='QuickJSON_JTokenExtensionsGet_JSONParse(string_QuickJSON_JToken_ParseOptions)'></a>
-***
-### JTokenExtensionsGet.JSONParse(string, ParseOptions) Method
-Static parse of string. See JToken.Parse 
-```csharp
-public static QuickJSON.JToken JSONParse(this string text, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None);
-```
-##### Parameters
-<a name='QuickJSON_JTokenExtensionsGet_JSONParse(string_QuickJSON_JToken_ParseOptions)_text'></a>
-`text` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
-  
-<a name='QuickJSON_JTokenExtensionsGet_JSONParse(string_QuickJSON_JToken_ParseOptions)_flags'></a>
-`flags` [ParseOptions](JToken#QuickJSON_JToken_ParseOptions 'QuickJSON.JToken.ParseOptions')  
-  
-##### Returns
-[JToken](JToken 'QuickJSON.JToken')  
-  
-<a name='QuickJSON_JTokenExtensionsGet_JSONParseArray(string_QuickJSON_JToken_ParseOptions)'></a>
-***
-### JTokenExtensionsGet.JSONParseArray(string, ParseOptions) Method
-Static parse of string for a JArray. See JArray.Parse 
-```csharp
-public static QuickJSON.JArray JSONParseArray(this string text, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None);
-```
-##### Parameters
-<a name='QuickJSON_JTokenExtensionsGet_JSONParseArray(string_QuickJSON_JToken_ParseOptions)_text'></a>
-`text` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
-  
-<a name='QuickJSON_JTokenExtensionsGet_JSONParseArray(string_QuickJSON_JToken_ParseOptions)_flags'></a>
-`flags` [ParseOptions](JToken#QuickJSON_JToken_ParseOptions 'QuickJSON.JToken.ParseOptions')  
-  
-##### Returns
-[JArray](JArray 'QuickJSON.JArray')  
-  
-<a name='QuickJSON_JTokenExtensionsGet_JSONParseObject(string_QuickJSON_JToken_ParseOptions)'></a>
-***
-### JTokenExtensionsGet.JSONParseObject(string, ParseOptions) Method
-Static parse of string for a JObject. See JObject.Parse 
-```csharp
-public static QuickJSON.JObject JSONParseObject(this string text, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None);
-```
-##### Parameters
-<a name='QuickJSON_JTokenExtensionsGet_JSONParseObject(string_QuickJSON_JToken_ParseOptions)_text'></a>
-`text` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
-  
-<a name='QuickJSON_JTokenExtensionsGet_JSONParseObject(string_QuickJSON_JToken_ParseOptions)_flags'></a>
-`flags` [ParseOptions](JToken#QuickJSON_JToken_ParseOptions 'QuickJSON.JToken.ParseOptions')  
-  
-##### Returns
-[JObject](JObject 'QuickJSON.JObject')  
-  
 <a name='QuickJSON_JTokenExtensionsGet_Long(QuickJSON_JToken_long)'></a>
 ***
 ### JTokenExtensionsGet.Long(JToken, long) Method
@@ -583,103 +533,6 @@ public static QuickJSON.JObject Object(this QuickJSON.JToken token);
 ##### Parameters
 <a name='QuickJSON_JTokenExtensionsGet_Object(QuickJSON_JToken)_token'></a>
 `token` [JToken](JToken 'QuickJSON.JToken')  
-  
-##### Returns
-[JObject](JObject 'QuickJSON.JObject')  
-  
-<a name='QuickJSON_JTokenExtensionsGet_ReadJSONAndConvertBack(string_QuickJSON_JToken_ParseOptions_bool)'></a>
-***
-### JTokenExtensionsGet.ReadJSONAndConvertBack(string, ParseOptions, bool) Method
-Read a JSON string, convert it, then turn it back to a string (default verbose)
-```csharp
-public static QuickJSON.JToken ReadJSONAndConvertBack(this string jsontext, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None, bool verbose=true);
-```
-##### Parameters
-<a name='QuickJSON_JTokenExtensionsGet_ReadJSONAndConvertBack(string_QuickJSON_JToken_ParseOptions_bool)_jsontext'></a>
-`jsontext` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
-  
-<a name='QuickJSON_JTokenExtensionsGet_ReadJSONAndConvertBack(string_QuickJSON_JToken_ParseOptions_bool)_flags'></a>
-`flags` [ParseOptions](JToken#QuickJSON_JToken_ParseOptions 'QuickJSON.JToken.ParseOptions')  
-  
-<a name='QuickJSON_JTokenExtensionsGet_ReadJSONAndConvertBack(string_QuickJSON_JToken_ParseOptions_bool)_verbose'></a>
-`verbose` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-  
-##### Returns
-[JToken](JToken 'QuickJSON.JToken')  
-  
-<a name='QuickJSON_JTokenExtensionsGet_ReadJSONFile(string_QuickJSON_JToken_ParseOptions)'></a>
-***
-### JTokenExtensionsGet.ReadJSONFile(string, ParseOptions) Method
-Read a file and turn it into JSON. Null if can't read file or not json 
-```csharp
-public static QuickJSON.JToken ReadJSONFile(this string filepath, QuickJSON.JToken.ParseOptions flags=QuickJSON.JToken.ParseOptions.None);
-```
-##### Parameters
-<a name='QuickJSON_JTokenExtensionsGet_ReadJSONFile(string_QuickJSON_JToken_ParseOptions)_filepath'></a>
-`filepath` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
-  
-<a name='QuickJSON_JTokenExtensionsGet_ReadJSONFile(string_QuickJSON_JToken_ParseOptions)_flags'></a>
-`flags` [ParseOptions](JToken#QuickJSON_JToken_ParseOptions 'QuickJSON.JToken.ParseOptions')  
-  
-##### Returns
-[JToken](JToken 'QuickJSON.JToken')  
-  
-<a name='QuickJSON_JTokenExtensionsGet_RemoveObjectFieldsKeyPrefix(QuickJSON_JToken_string)'></a>
-***
-### JTokenExtensionsGet.RemoveObjectFieldsKeyPrefix(JToken, string) Method
-Clone object and remove all names starting with prefix
-```csharp
-public static QuickJSON.JObject RemoveObjectFieldsKeyPrefix(this QuickJSON.JToken jo, string prefix);
-```
-##### Parameters
-<a name='QuickJSON_JTokenExtensionsGet_RemoveObjectFieldsKeyPrefix(QuickJSON_JToken_string)_jo'></a>
-`jo` [JToken](JToken 'QuickJSON.JToken')  
-  
-<a name='QuickJSON_JTokenExtensionsGet_RemoveObjectFieldsKeyPrefix(QuickJSON_JToken_string)_prefix'></a>
-`prefix` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
-  
-##### Returns
-[JObject](JObject 'QuickJSON.JObject')  
-  
-<a name='QuickJSON_JTokenExtensionsGet_RenameObjectFields(QuickJSON_JToken_string_string_bool)'></a>
-***
-### JTokenExtensionsGet.RenameObjectFields(JToken, string, string, bool) Method
-Clone a JObject and replace the fields in a JObject with different names given a pattern
-```csharp
-public static QuickJSON.JObject RenameObjectFields(this QuickJSON.JToken jobject, string pattern, string replace, bool startswith=false);
-```
-##### Parameters
-<a name='QuickJSON_JTokenExtensionsGet_RenameObjectFields(QuickJSON_JToken_string_string_bool)_jobject'></a>
-`jobject` [JToken](JToken 'QuickJSON.JToken')  
-JSON Object
-  
-<a name='QuickJSON_JTokenExtensionsGet_RenameObjectFields(QuickJSON_JToken_string_string_bool)_pattern'></a>
-`pattern` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
-Property name pattern to search for. Properties with this name or starting with this pattern name are altered
-  
-<a name='QuickJSON_JTokenExtensionsGet_RenameObjectFields(QuickJSON_JToken_string_string_bool)_replace'></a>
-`replace` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
-Replace the part of the name found using pattern with this.  The rest of the name is kept
-  
-<a name='QuickJSON_JTokenExtensionsGet_RenameObjectFields(QuickJSON_JToken_string_string_bool)_startswith'></a>
-`startswith` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-If false, replace any part of the name which has pattern in it with replace string.  
-            If true, only replace names which start with pattern with replace string
-  
-##### Returns
-[JObject](JObject 'QuickJSON.JObject')  
-Return a new JObject with these new names.
-  
-<a name='QuickJSON_JTokenExtensionsGet_RenameObjectFieldsUnderscores(QuickJSON_JToken)'></a>
-***
-### JTokenExtensionsGet.RenameObjectFieldsUnderscores(JToken) Method
-Clone object and remove all underscores 
-```csharp
-public static QuickJSON.JObject RenameObjectFieldsUnderscores(this QuickJSON.JToken jo);
-```
-##### Parameters
-<a name='QuickJSON_JTokenExtensionsGet_RenameObjectFieldsUnderscores(QuickJSON_JToken)_jo'></a>
-`jo` [JToken](JToken 'QuickJSON.JToken')  
   
 ##### Returns
 [JObject](JObject 'QuickJSON.JObject')  
@@ -916,24 +769,4 @@ public static System.Nullable<ulong> ULongNull(this QuickJSON.JToken token);
   
 ##### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.UInt64](https://docs.microsoft.com/en-us/dotnet/api/System.UInt64 'System.UInt64')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
-  
-<a name='QuickJSON_JTokenExtensionsGet_WriteJSONFile(QuickJSON_JToken_string_bool)'></a>
-***
-### JTokenExtensionsGet.WriteJSONFile(JToken, string, bool) Method
-Read a file and turn it into JSON. Null if can't read file or not json 
-```csharp
-public static bool WriteJSONFile(this QuickJSON.JToken jo, string path, bool verbose=false);
-```
-##### Parameters
-<a name='QuickJSON_JTokenExtensionsGet_WriteJSONFile(QuickJSON_JToken_string_bool)_jo'></a>
-`jo` [JToken](JToken 'QuickJSON.JToken')  
-  
-<a name='QuickJSON_JTokenExtensionsGet_WriteJSONFile(QuickJSON_JToken_string_bool)_path'></a>
-`path` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
-  
-<a name='QuickJSON_JTokenExtensionsGet_WriteJSONFile(QuickJSON_JToken_string_bool)_verbose'></a>
-`verbose` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
-  
-##### Returns
-[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   

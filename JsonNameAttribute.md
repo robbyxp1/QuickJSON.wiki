@@ -3,7 +3,8 @@
 ***
 ### JsonNameAttribute Class
 Name attribute. Attach to an member of a class to indicate an alternate name to use in the JSON structure from its c# name.  
-Applicable to FromObject and ToObject.  ToObject supports multiple names (any name in JSON will match this entry), FromObject only one.  
+Applicable to FromObject and ToObject.    
+ToObject supports multiple names (any name in JSON will match this entry), FromObject only one and uses the first entry if multiple is given  
 ```csharp
 public sealed class JsonNameAttribute : System.Attribute
 ```

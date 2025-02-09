@@ -11,16 +11,17 @@ This namespace contains the Quick JSON parser
 | :--- | :--- |
 | [JArray](JArray 'QuickJSON.JArray') | JSON Array object, holding a ordered list of JTokens<br/> |
 | [JObject](JObject 'QuickJSON.JObject') | JSON Object, holding a list of JSON JTokens referenced by property names<br/> |
-| [JsonCustomFormat](JsonCustomFormat 'QuickJSON.JsonCustomFormat') | Attach to a member of a class to indicate a custom output/input call is needed<br/>Must supply customformat callback<br/> |
+| [JsonCustomFormat](JsonCustomFormat 'QuickJSON.JsonCustomFormat') | Attach to a member of a class to indicate a custom output/input call is needed<br/>Applicable to FromObject and ToObject<br/> |
 | [JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter') | Quick formatter using Fluent syntax, quick and easy way to make a JSON string<br/> |
 | [JSONFormatterStreamer](JSONFormatterStreamer 'QuickJSON.JSONFormatterStreamer') | Using Fluent syntax stream tokens to a stream, quick and easy way to make a JSON file without needing to hold the whole structure in memory<br/> |
 | [JsonIgnoreAttribute](JsonIgnoreAttribute 'QuickJSON.JsonIgnoreAttribute') | Ignore attribute. Attach to an member of a class to say don't serialise this item or <br/>to exclude certain members or to only include specific members<br/>Applicable to FromObject and ToObject<br/> |
-| [JsonIgnoreIfNullAttribute](JsonIgnoreIfNullAttribute 'QuickJSON.JsonIgnoreIfNullAttribute') | Attach to a member to indicate if the value of it is null, don't add it to JSON.<br/>FromObject only<br/> |
-| [JsonNameAttribute](JsonNameAttribute 'QuickJSON.JsonNameAttribute') | Name attribute. Attach to an member of a class to indicate an alternate name to use in the JSON structure from its c# name.<br/>Applicable to FromObject and ToObject.  ToObject supports multiple names (any name in JSON will match this entry), FromObject only one.<br/> |
+| [JsonIgnoreIfNullAttribute](JsonIgnoreIfNullAttribute 'QuickJSON.JsonIgnoreIfNullAttribute') | Attach to a member to indicate if the value of it is null, don't add it to JSON.<br/>Applicable to FromObject only<br/> |
+| [JsonNameAttribute](JsonNameAttribute 'QuickJSON.JsonNameAttribute') | Name attribute. Attach to an member of a class to indicate an alternate name to use in the JSON structure from its c# name.<br/>Applicable to FromObject and ToObject.  <br/>ToObject supports multiple names (any name in JSON will match this entry), FromObject only one and uses the first entry if multiple is given<br/> |
 | [JSONSchema](JSONSchema 'QuickJSON.JSONSchema') | JSchema is a static class holding experimental schema decoders<br/>Implements 2022-12 https://json-schema.org/specification<br/>Except If/then/else<br/>Except format (accepted but not checked)<br/> |
 | [JToken](JToken 'QuickJSON.JToken') | JToken is the base type of all JSON Tokens.  JObject and JArray are derived from this<br/>Provides Parsers and Decoders for all JSON properties<br/> |
 | [JTokenExtensions](JTokenExtensions 'QuickJSON.JTokenExtensions') | Class which extends QuickJSON with the ability to create c# objects from JTokens<br/> |
-| [JTokenExtensionsGet](JTokenExtensionsGet 'QuickJSON.JTokenExtensionsGet') | Extension class helpers for getting safely information from JTokens. <br/>Null may be passed as the JToken and it will return the default. this allows token["propertyname"].Str() safely even if propertyname does not exist.<br/> |
+| [JTokenExtensionsGet](JTokenExtensionsGet 'QuickJSON.JTokenExtensionsGet') | Extension class helpers for converting a JToken safely to a c# class.<br/>Null may be passed as the JToken and it will return the default given in the converter<br/>ie. token["propertyname"].Str("default") works safely even if propertyname does not exist.<br/> |
+| [JTokenExtensionsOther](JTokenExtensionsOther 'QuickJSON.JTokenExtensionsOther') | Extension class helpers for JTokens include renames, parse string, write and read from file<br/> |
   
 <a name='QuickJSON_Utils'></a>
 ***

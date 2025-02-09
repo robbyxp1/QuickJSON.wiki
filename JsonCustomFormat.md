@@ -3,7 +3,7 @@
 ***
 ### JsonCustomFormat Class
 Attach to a member of a class to indicate a custom output/input call is needed  
-Must supply customformat callback  
+Applicable to FromObject and ToObject  
 ```csharp
 public sealed class JsonCustomFormat : System.Attribute
 ```

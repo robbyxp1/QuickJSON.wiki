@@ -3,7 +3,7 @@
 ***
 ### JsonIgnoreIfNullAttribute Class
 Attach to a member to indicate if the value of it is null, don't add it to JSON.  
-FromObject only  
+Applicable to FromObject only  
 ```csharp
 public sealed class JsonIgnoreIfNullAttribute : System.Attribute
 ```
