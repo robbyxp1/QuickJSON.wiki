@@ -11,7 +11,7 @@ This namespace contains the Quick JSON parser
 | :--- | :--- |
 | [JArray](JArray 'QuickJSON.JArray') | JSON Array object, holding a ordered list of JTokens<br/> |
 | [JObject](JObject 'QuickJSON.JObject') | JSON Object, holding a list of JSON JTokens referenced by property names<br/> |
-| [JsonCustomFormat](JsonCustomFormat 'QuickJSON.JsonCustomFormat') | Attach to a member of a class to indicate a custom output/input call is needed<br/>Applicable to FromObject and ToObject<br/> |
+| [JsonCustomFormat](JsonCustomFormat 'QuickJSON.JsonCustomFormat') | Attach to a member of a class to indicate a custom output/input call is needed<br/>Applicable to FromObject and ToObject<br/>Must supply a customformat callback to both From and To object if used.<br/> |
 | [JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter') | Quick formatter using Fluent syntax, quick and easy way to make a JSON string<br/> |
 | [JSONFormatterStreamer](JSONFormatterStreamer 'QuickJSON.JSONFormatterStreamer') | Using Fluent syntax stream tokens to a stream, quick and easy way to make a JSON file without needing to hold the whole structure in memory<br/> |
 | [JsonIgnoreAttribute](JsonIgnoreAttribute 'QuickJSON.JsonIgnoreAttribute') | Ignore attribute. Attach to an member of a class to say don't serialise this item or <br/>to exclude certain members or to only include specific members<br/>Applicable to FromObject and ToObject<br/> |
