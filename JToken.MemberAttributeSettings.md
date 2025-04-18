@@ -32,6 +32,16 @@ public bool CustomFormat { get; set; }
 ##### Property Value
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   
+<a name='QuickJSON_JToken_MemberAttributeSettings_CustomFormatArray'></a>
+***
+### JToken.MemberAttributeSettings.CustomFormatArray Property
+if custom format is active for array elements, not the object itself  
+```csharp
+public bool CustomFormatArray { get; set; }
+```
+##### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
 <a name='QuickJSON_JToken_MemberAttributeSettings_IgnoreMemberIfNull'></a>
 ***
 ### JToken.MemberAttributeSettings.IgnoreMemberIfNull Property

@@ -2,7 +2,7 @@
 #### [QuickJSON](Class-List#QuickJSON 'QuickJSON')
 ***
 ### JsonCustomFormat Class
-Attach to a member of a class to indicate a custom output/input call is needed  
+Attach to a member of a class to indicate a custom output/input call is needed for the whole element.  
 Applicable to FromObject and ToObject  
 Must supply a customformat callback to both From and To object if used.  
 ```csharp
