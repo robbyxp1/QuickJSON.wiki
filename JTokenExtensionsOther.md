@@ -10,6 +10,29 @@ public static class JTokenExtensionsOther
 Inheritance [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object') &#129106; JTokenExtensionsOther  
 ***
 # Methods
+<a name='QuickJSON_JTokenExtensionsOther_CreateObjectTree(QuickJSON_JToken_string__)'></a>
+***
+### JTokenExtensionsOther.CreateObjectTree(JToken, string[]) Method
+Given a list of object names, return the JObject at the end of the list, and create it and its parents if required  
+```csharp
+public static QuickJSON.JObject CreateObjectTree(this QuickJSON.JToken token, params string[] names);
+```
+##### Parameters
+<a name='QuickJSON_JTokenExtensionsOther_CreateObjectTree(QuickJSON_JToken_string__)_token'></a>
+`token` [JToken](JToken 'QuickJSON.JToken')  
+token to start with, must be an object 
+  
+<a name='QuickJSON_JTokenExtensionsOther_CreateObjectTree(QuickJSON_JToken_string__)_names'></a>
+`names` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
+list of object names to traverse down and create
+  
+##### Returns
+[JObject](JObject 'QuickJSON.JObject')  
+Final JObject
+##### Exceptions
+[JsonException](JToken_JsonException 'QuickJSON.JToken.JsonException')  
+Exceptes if the token is not an object, or if one of the names exists but is not an object 
+  
 <a name='QuickJSON_JTokenExtensionsOther_JSONParse(string_QuickJSON_JToken_ParseOptions)'></a>
 ***
 ### JTokenExtensionsOther.JSONParse(string, ParseOptions) Method

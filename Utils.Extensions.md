@@ -63,23 +63,6 @@ public static bool ApproxEquals(this double left, double right, double epsilon=2
 ##### Returns
 [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
   
-<a name='QuickJSON_Utils_Extensions_ChangeTo(System_Type_object)'></a>
-***
-### Extensions.ChangeTo(Type, object) Method
-Change value to type 
-```csharp
-public static object ChangeTo(this System.Type type, object value);
-```
-##### Parameters
-<a name='QuickJSON_Utils_Extensions_ChangeTo(System_Type_object)_type'></a>
-`type` [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')  
-  
-<a name='QuickJSON_Utils_Extensions_ChangeTo(System_Type_object)_value'></a>
-`value` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
-  
-##### Returns
-[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
-  
 <a name='QuickJSON_Utils_Extensions_Checksum(string)'></a>
 ***
 ### Extensions.Checksum(string) Method
@@ -142,6 +125,42 @@ public static System.Type FieldPropertyType(this System.Reflection.MemberInfo mi
 ##### Returns
 [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')  
   
+<a name='QuickJSON_Utils_Extensions_GetItemType_T_(System_Collections_Generic_IEnumerable_T_)'></a>
+***
+### Extensions.GetItemType&lt;T&gt;(IEnumerable&lt;T&gt;) Method
+Underlying type of enumerable  
+```csharp
+public static System.Type GetItemType<T>(this System.Collections.Generic.IEnumerable<T> enumerable);
+```
+##### Type parameters
+<a name='QuickJSON_Utils_Extensions_GetItemType_T_(System_Collections_Generic_IEnumerable_T_)_T'></a>
+`T`  
+  
+##### Parameters
+<a name='QuickJSON_Utils_Extensions_GetItemType_T_(System_Collections_Generic_IEnumerable_T_)_enumerable'></a>
+`enumerable` [System.Collections.Generic.IEnumerable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')[T](Utils_Extensions#QuickJSON_Utils_Extensions_GetItemType_T_(System_Collections_Generic_IEnumerable_T_)_T 'QuickJSON.Utils.Extensions.GetItemType&lt;T&gt;(System.Collections.Generic.IEnumerable&lt;T&gt;).T')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1 'System.Collections.Generic.IEnumerable`1')  
+  
+##### Returns
+[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')  
+Type of enumerable
+  
+<a name='QuickJSON_Utils_Extensions_GetValue(System_Reflection_MemberInfo_object)'></a>
+***
+### Extensions.GetValue(MemberInfo, object) Method
+Get value in member 
+```csharp
+public static object GetValue(this System.Reflection.MemberInfo mi, object instance);
+```
+##### Parameters
+<a name='QuickJSON_Utils_Extensions_GetValue(System_Reflection_MemberInfo_object)_mi'></a>
+`mi` [System.Reflection.MemberInfo](https://docs.microsoft.com/en-us/dotnet/api/System.Reflection.MemberInfo 'System.Reflection.MemberInfo')  
+  
+<a name='QuickJSON_Utils_Extensions_GetValue(System_Reflection_MemberInfo_object)_instance'></a>
+`instance` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
+  
+##### Returns
+[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
+  
 <a name='QuickJSON_Utils_Extensions_InvariantParseIntNull(string)'></a>
 ***
 ### Extensions.InvariantParseIntNull(string) Method
@@ -157,6 +176,38 @@ string
 ##### Returns
 [System.Nullable&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')[System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Nullable-1 'System.Nullable`1')  
 null of integer
+  
+<a name='QuickJSON_Utils_Extensions_IsDictionary(System_Type)'></a>
+***
+### Extensions.IsDictionary(Type) Method
+Is type a dictionary  
+```csharp
+public static bool IsDictionary(this System.Type type);
+```
+##### Parameters
+<a name='QuickJSON_Utils_Extensions_IsDictionary(System_Type)_type'></a>
+`type` [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')  
+type to check
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if dictionary
+  
+<a name='QuickJSON_Utils_Extensions_IsEnumerable(System_Type)'></a>
+***
+### Extensions.IsEnumerable(Type) Method
+Is type a enumerable  
+```csharp
+public static bool IsEnumerable(this System.Type type);
+```
+##### Parameters
+<a name='QuickJSON_Utils_Extensions_IsEnumerable(System_Type)_type'></a>
+`type` [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')  
+type to check
+  
+##### Returns
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
+true if enumerable
   
 <a name='QuickJSON_Utils_Extensions_RegExWildCardToRegular(string)'></a>
 ***
@@ -344,6 +395,20 @@ public static string ToStringInvariant(this long v, string format);
 ##### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
   
+<a name='QuickJSON_Utils_Extensions_ToStringInvariant(short)'></a>
+***
+### Extensions.ToStringInvariant(short) Method
+Number helper function 
+```csharp
+public static string ToStringInvariant(this short v);
+```
+##### Parameters
+<a name='QuickJSON_Utils_Extensions_ToStringInvariant(short)_v'></a>
+`v` [System.Int16](https://docs.microsoft.com/en-us/dotnet/api/System.Int16 'System.Int16')  
+  
+##### Returns
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
 <a name='QuickJSON_Utils_Extensions_ToStringInvariant(System_Nullable_bool_)'></a>
 ***
 ### Extensions.ToStringInvariant(Nullable&lt;bool&gt;) Method
@@ -512,6 +577,20 @@ public static string ToStringInvariant(this ulong v, string format);
   
 <a name='QuickJSON_Utils_Extensions_ToStringInvariant(ulong_string)_format'></a>
 `format` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+##### Returns
+[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+<a name='QuickJSON_Utils_Extensions_ToStringInvariant(ushort)'></a>
+***
+### Extensions.ToStringInvariant(ushort) Method
+Number helper function 
+```csharp
+public static string ToStringInvariant(this ushort v);
+```
+##### Parameters
+<a name='QuickJSON_Utils_Extensions_ToStringInvariant(ushort)_v'></a>
+`v` [System.UInt16](https://docs.microsoft.com/en-us/dotnet/api/System.UInt16 'System.UInt16')  
   
 ##### Returns
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  

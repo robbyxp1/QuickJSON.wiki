@@ -606,89 +606,107 @@ Object to convert from
 [JToken](JToken 'QuickJSON.JToken')  
 JToken tree
   
-<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)'></a>
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)'></a>
 ***
-### JToken.FromObject(object, bool, Type[], int, BindingFlags, bool, string, Func&lt;object,JToken&gt;) Method
+### JToken.FromObject(object, bool, Type[], int, BindingFlags, bool, string, Func&lt;MemberInfo,object,JToken&gt;, Func&lt;Type,Type,object,string&gt;) Method
 Convert Object to JToken tree 
 ```csharp
-public static QuickJSON.JToken FromObject(object obj, bool ignoreunserialisable, System.Type[] ignored=null, int maxrecursiondepth=256, System.Reflection.BindingFlags membersearchflags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public, bool ignoreobjectpropertyifnull=false, string setname=null, System.Func<object,QuickJSON.JToken> customconvert=null);
+public static QuickJSON.JToken FromObject(object obj, bool ignoreunserialisable, System.Type[] ignored=null, int maxrecursiondepth=256, System.Reflection.BindingFlags membersearchflags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public, bool ignoreobjectpropertyifnull=false, string setname=null, System.Func<System.Reflection.MemberInfo,object,QuickJSON.JToken> customconverter=null, System.Func<System.Type,System.Type,object,string> process=null);
 ```
 ##### Parameters
-<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)_obj'></a>
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_obj'></a>
 `obj` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
 Object to convert from
   
-<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)_ignoreunserialisable'></a>
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_ignoreunserialisable'></a>
 `ignoreunserialisable` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 If true, do not stop if an unserialisable member is found. These are self referencing members which would cause an infinite loop
   
-<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)_ignored'></a>
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_ignored'></a>
 `ignored` [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 List of ignored types not to serialise, may be null
   
-<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)_maxrecursiondepth'></a>
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_maxrecursiondepth'></a>
 `maxrecursiondepth` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 Maximum depth to recurse through the objects heirarchy
   
-<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)_membersearchflags'></a>
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_membersearchflags'></a>
 `membersearchflags` [System.Reflection.BindingFlags](https://docs.microsoft.com/en-us/dotnet/api/System.Reflection.BindingFlags 'System.Reflection.BindingFlags')  
 Member search flags, to select what types of members are serialised
   
-<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)_ignoreobjectpropertyifnull'></a>
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_ignoreobjectpropertyifnull'></a>
 `ignoreobjectpropertyifnull` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 acts as per JSONIgnoreIfNull and does not output JSON object property null
   
-<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)_setname'></a>
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_setname'></a>
 `setname` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 Define set of JSON attributes to apply, null for default
   
-<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)_customconvert'></a>
-`customconvert` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[JToken](JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')  
-Use this custom converter on class members when they are marked with [JsonCustomFormat]n
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_customconverter'></a>
+`customconverter` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Reflection.MemberInfo](https://docs.microsoft.com/en-us/dotnet/api/System.Reflection.MemberInfo 'System.Reflection.MemberInfo')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[JToken](JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')  
+Use this custom converter on class members when they are marked with [JsonCustomFormat]. Overrides use of ToJToken
+  
+<a name='QuickJSON_JToken_FromObject(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_process'></a>
+`process` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-4 'System.Func`4')[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-4 'System.Func`4')[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-4 'System.Func`4')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-4 'System.Func`4')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-4 'System.Func`4')  
+For enums and datetime, and if set, process and return string. First type is type, second type is only for dictionaries and is the dictionary type
   
 ##### Returns
 [JToken](JToken 'QuickJSON.JToken')  
 Null if can't convert (error detected) or JToken tree
   
-<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)'></a>
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)'></a>
 ***
-### JToken.FromObjectWithError(object, bool, Type[], int, BindingFlags, bool, string, Func&lt;object,JToken&gt;) Method
-Convert Object to JToken tree 
+### JToken.FromObjectWithError(object, bool, Type[], int, BindingFlags, bool, string, Func&lt;MemberInfo,object,JToken&gt;, Func&lt;Type,Type,object,string&gt;) Method
+Convert Object to JToken tree   
+           A object can be converted to a JToken if its:  
+           * a simple c# value type which can be represented by a JToken Type.  
+           * It has a public JToken ToJToken() member which allows a complex JToken tree to represent the object  
+           * It has a valid ToString() which representates its state  
+           * customconverter is called if the class has [JsonCustomFormat], or elements of an array will call this if [JsonCustomFormatArray] is used  
+           * process will be used on dates and enums if supplied.  
+           For dictionary keys:  
+           * process will be used on dates and enums if supplied  
+           * else ToString() will be used  
+           
 ```csharp
-public static QuickJSON.JToken FromObjectWithError(object obj, bool ignoreunserialisable, System.Type[] ignored=null, int maxrecursiondepth=256, System.Reflection.BindingFlags membersearchflags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public, bool ignoreobjectpropertyifnull=false, string setname=null, System.Func<object,QuickJSON.JToken> customconvert=null);
+public static QuickJSON.JToken FromObjectWithError(object obj, bool ignoreunserialisable, System.Type[] ignored=null, int maxrecursiondepth=256, System.Reflection.BindingFlags membersearchflags=System.Reflection.BindingFlags.Instance|System.Reflection.BindingFlags.Static|System.Reflection.BindingFlags.Public, bool ignoreobjectpropertyifnull=false, string setname=null, System.Func<System.Reflection.MemberInfo,object,QuickJSON.JToken> customconverter=null, System.Func<System.Type,System.Type,object,string> process=null);
 ```
 ##### Parameters
-<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)_obj'></a>
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_obj'></a>
 `obj` [System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')  
 Object to convert from
   
-<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)_ignoreunserialisable'></a>
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_ignoreunserialisable'></a>
 `ignoreunserialisable` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 If true, do not stop if an unserialisable member is found. These are self referencing members which would cause an infinite loop
   
-<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)_ignored'></a>
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_ignored'></a>
 `ignored` [System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[[]](https://docs.microsoft.com/en-us/dotnet/api/System.Array 'System.Array')  
 List of ignored types not to serialise, may be null
   
-<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)_maxrecursiondepth'></a>
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_maxrecursiondepth'></a>
 `maxrecursiondepth` [System.Int32](https://docs.microsoft.com/en-us/dotnet/api/System.Int32 'System.Int32')  
 Maximum depth to recurse through the objects heirarchy
   
-<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)_membersearchflags'></a>
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_membersearchflags'></a>
 `membersearchflags` [System.Reflection.BindingFlags](https://docs.microsoft.com/en-us/dotnet/api/System.Reflection.BindingFlags 'System.Reflection.BindingFlags')  
 Member search flags, to select what types of members are serialised
   
-<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)_ignoreobjectpropertyifnull'></a>
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_ignoreobjectpropertyifnull'></a>
 `ignoreobjectpropertyifnull` [System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')  
 acts as per JSONIgnoreIfNull and does not output JSON object property null
   
-<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)_setname'></a>
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_setname'></a>
 `setname` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
 Define set of JSON attributes to apply, null for default
   
-<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_object_QuickJSON_JToken_)_customconvert'></a>
-`customconvert` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')[JToken](JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-2 'System.Func`2')  
-Use this custom converter on class members when they are marked with [JsonCustomFormat]n
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_customconverter'></a>
+`customconverter` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Reflection.MemberInfo](https://docs.microsoft.com/en-us/dotnet/api/System.Reflection.MemberInfo 'System.Reflection.MemberInfo')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')[JToken](JToken 'QuickJSON.JToken')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-3 'System.Func`3')  
+Use this custom converter on class members when they are marked with [JsonCustomFormat]. Overrides use of ToJToken
+  
+<a name='QuickJSON_JToken_FromObjectWithError(object_bool_System_Type___int_System_Reflection_BindingFlags_bool_string_System_Func_System_Reflection_MemberInfo_object_QuickJSON_JToken__System_Func_System_Type_System_Type_object_string_)_process'></a>
+`process` [System.Func&lt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-4 'System.Func`4')[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-4 'System.Func`4')[System.Type](https://docs.microsoft.com/en-us/dotnet/api/System.Type 'System.Type')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-4 'System.Func`4')[System.Object](https://docs.microsoft.com/en-us/dotnet/api/System.Object 'System.Object')[,](https://docs.microsoft.com/en-us/dotnet/api/System.Func-4 'System.Func`4')[System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')[&gt;](https://docs.microsoft.com/en-us/dotnet/api/System.Func-4 'System.Func`4')  
+For enums and datetime, and if set, process and return string. First type is type, second type is only for dictionaries and is the dictionary type
   
 ##### Returns
 [JToken](JToken 'QuickJSON.JToken')  

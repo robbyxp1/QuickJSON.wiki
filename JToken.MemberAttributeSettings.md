@@ -22,26 +22,6 @@ public MemberInfo MemberInfo;
   
 ***
 # Properties
-<a name='QuickJSON_JToken_MemberAttributeSettings_CustomFormat'></a>
-***
-### JToken.MemberAttributeSettings.CustomFormat Property
-if custom format is active  
-```csharp
-public bool CustomFormat { get; set; }
-```
-##### Property Value
-[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
-  
-<a name='QuickJSON_JToken_MemberAttributeSettings_CustomFormatArray'></a>
-***
-### JToken.MemberAttributeSettings.CustomFormatArray Property
-if custom format is active for array elements, not the object itself  
-```csharp
-public bool CustomFormatArray { get; set; }
-```
-##### Property Value
-[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
-  
 <a name='QuickJSON_JToken_MemberAttributeSettings_IgnoreMemberIfNull'></a>
 ***
 ### JToken.MemberAttributeSettings.IgnoreMemberIfNull Property
@@ -81,4 +61,36 @@ public string Name { get; set; }
 ```
 ##### Property Value
 [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')
+  
+<a name='QuickJSON_JToken_MemberAttributeSettings_ToJTokenConvert'></a>
+***
+### JToken.MemberAttributeSettings.ToJTokenConvert Property
+if the object or array element objects defines JToken ToJToken() then this is called to convert  
+For ToObject, the equivalent is a constructor public ..classname..(JToken token)  
+```csharp
+public System.Reflection.MethodInfo ToJTokenConvert { get; set; }
+```
+##### Property Value
+[System.Reflection.MethodInfo](https://docs.microsoft.com/en-us/dotnet/api/System.Reflection.MethodInfo 'System.Reflection.MethodInfo')
+  
+<a name='QuickJSON_JToken_MemberAttributeSettings_UseCustomConverter'></a>
+***
+### JToken.MemberAttributeSettings.UseCustomConverter Property
+if custom format is active for the object itself (marked with [JsonCustomFormat])  
+Overrides ToJTokenConvert  
+```csharp
+public bool UseCustomConverter { get; set; }
+```
+##### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
+  
+<a name='QuickJSON_JToken_MemberAttributeSettings_UseCustomConverterOnArrayElements'></a>
+***
+### JToken.MemberAttributeSettings.UseCustomConverterOnArrayElements Property
+if custom format is active for array/list/dictionary elements, not the object itself (marked with [JsonCustomFormatArray])  
+```csharp
+public bool UseCustomConverterOnArrayElements { get; set; }
+```
+##### Property Value
+[System.Boolean](https://docs.microsoft.com/en-us/dotnet/api/System.Boolean 'System.Boolean')
   

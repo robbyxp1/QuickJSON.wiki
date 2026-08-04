@@ -270,6 +270,24 @@ public QuickJSON.JSONFormatter V(long value);
 Thrown if adding to an object because of no property name or if first element added  
             
   
+<a name='QuickJSON_JSONFormatter_V(short)'></a>
+***
+### JSONFormatter.V(short) Method
+Add an array element with short value
+```csharp
+public QuickJSON.JSONFormatter V(short value);
+```
+##### Parameters
+<a name='QuickJSON_JSONFormatter_V(short)_value'></a>
+`value` [System.Int16](https://docs.microsoft.com/en-us/dotnet/api/System.Int16 'System.Int16')  
+  
+##### Returns
+[JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter')  
+##### Exceptions
+[FormatterException](JSONFormatter_FormatterException 'QuickJSON.JSONFormatter.FormatterException')  
+Thrown if adding to an object because of no property name or if first element added  
+            
+  
 <a name='QuickJSON_JSONFormatter_V(string)'></a>
 ***
 ### JSONFormatter.V(string) Method
@@ -393,6 +411,27 @@ public QuickJSON.JSONFormatter V(string name, long value);
 Thrown if adding to an array or start with a property name  
             
   
+<a name='QuickJSON_JSONFormatter_V(string_short)'></a>
+***
+### JSONFormatter.V(string, short) Method
+Add a property called name with short value
+```csharp
+public QuickJSON.JSONFormatter V(string name, short value);
+```
+##### Parameters
+<a name='QuickJSON_JSONFormatter_V(string_short)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+<a name='QuickJSON_JSONFormatter_V(string_short)_value'></a>
+`value` [System.Int16](https://docs.microsoft.com/en-us/dotnet/api/System.Int16 'System.Int16')  
+  
+##### Returns
+[JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter')  
+##### Exceptions
+[FormatterException](JSONFormatter_FormatterException 'QuickJSON.JSONFormatter.FormatterException')  
+Thrown if adding to an array with a property name or if first element added  
+            
+  
 <a name='QuickJSON_JSONFormatter_V(string_string)'></a>
 ***
 ### JSONFormatter.V(string, string) Method
@@ -435,6 +474,69 @@ public QuickJSON.JSONFormatter V(string name, System.DateTime value);
 Thrown if adding to an array or start with a property name  
             
   
+<a name='QuickJSON_JSONFormatter_V(string_uint)'></a>
+***
+### JSONFormatter.V(string, uint) Method
+Add a property called name with uint value
+```csharp
+public QuickJSON.JSONFormatter V(string name, uint value);
+```
+##### Parameters
+<a name='QuickJSON_JSONFormatter_V(string_uint)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+<a name='QuickJSON_JSONFormatter_V(string_uint)_value'></a>
+`value` [System.UInt32](https://docs.microsoft.com/en-us/dotnet/api/System.UInt32 'System.UInt32')  
+  
+##### Returns
+[JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter')  
+##### Exceptions
+[FormatterException](JSONFormatter_FormatterException 'QuickJSON.JSONFormatter.FormatterException')  
+Thrown if adding to an array with a property name or if first element added  
+            
+  
+<a name='QuickJSON_JSONFormatter_V(string_ulong)'></a>
+***
+### JSONFormatter.V(string, ulong) Method
+Add a property called name with ulong value
+```csharp
+public QuickJSON.JSONFormatter V(string name, ulong value);
+```
+##### Parameters
+<a name='QuickJSON_JSONFormatter_V(string_ulong)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+<a name='QuickJSON_JSONFormatter_V(string_ulong)_value'></a>
+`value` [System.UInt64](https://docs.microsoft.com/en-us/dotnet/api/System.UInt64 'System.UInt64')  
+  
+##### Returns
+[JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter')  
+##### Exceptions
+[FormatterException](JSONFormatter_FormatterException 'QuickJSON.JSONFormatter.FormatterException')  
+Thrown if adding to an array or start with a property name  
+            
+  
+<a name='QuickJSON_JSONFormatter_V(string_ushort)'></a>
+***
+### JSONFormatter.V(string, ushort) Method
+Add a property called name with ushort value
+```csharp
+public QuickJSON.JSONFormatter V(string name, ushort value);
+```
+##### Parameters
+<a name='QuickJSON_JSONFormatter_V(string_ushort)_name'></a>
+`name` [System.String](https://docs.microsoft.com/en-us/dotnet/api/System.String 'System.String')  
+  
+<a name='QuickJSON_JSONFormatter_V(string_ushort)_value'></a>
+`value` [System.UInt16](https://docs.microsoft.com/en-us/dotnet/api/System.UInt16 'System.UInt16')  
+  
+##### Returns
+[JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter')  
+##### Exceptions
+[FormatterException](JSONFormatter_FormatterException 'QuickJSON.JSONFormatter.FormatterException')  
+Thrown if adding to an array with a property name or if first element added  
+            
+  
 <a name='QuickJSON_JSONFormatter_V(System_DateTime)'></a>
 ***
 ### JSONFormatter.V(DateTime) Method
@@ -445,6 +547,60 @@ public QuickJSON.JSONFormatter V(System.DateTime value);
 ##### Parameters
 <a name='QuickJSON_JSONFormatter_V(System_DateTime)_value'></a>
 `value` [System.DateTime](https://docs.microsoft.com/en-us/dotnet/api/System.DateTime 'System.DateTime')  
+  
+##### Returns
+[JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter')  
+##### Exceptions
+[FormatterException](JSONFormatter_FormatterException 'QuickJSON.JSONFormatter.FormatterException')  
+Thrown if adding to an object because of no property name or if first element added  
+            
+  
+<a name='QuickJSON_JSONFormatter_V(uint)'></a>
+***
+### JSONFormatter.V(uint) Method
+Add an array element with int value
+```csharp
+public QuickJSON.JSONFormatter V(uint value);
+```
+##### Parameters
+<a name='QuickJSON_JSONFormatter_V(uint)_value'></a>
+`value` [System.UInt32](https://docs.microsoft.com/en-us/dotnet/api/System.UInt32 'System.UInt32')  
+  
+##### Returns
+[JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter')  
+##### Exceptions
+[FormatterException](JSONFormatter_FormatterException 'QuickJSON.JSONFormatter.FormatterException')  
+Thrown if adding to an object because of no property name or if first element added  
+            
+  
+<a name='QuickJSON_JSONFormatter_V(ulong)'></a>
+***
+### JSONFormatter.V(ulong) Method
+Add an array element with ulong value
+```csharp
+public QuickJSON.JSONFormatter V(ulong value);
+```
+##### Parameters
+<a name='QuickJSON_JSONFormatter_V(ulong)_value'></a>
+`value` [System.UInt64](https://docs.microsoft.com/en-us/dotnet/api/System.UInt64 'System.UInt64')  
+  
+##### Returns
+[JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter')  
+##### Exceptions
+[FormatterException](JSONFormatter_FormatterException 'QuickJSON.JSONFormatter.FormatterException')  
+Thrown if adding to an object because of no property name or if first element added  
+            
+  
+<a name='QuickJSON_JSONFormatter_V(ushort)'></a>
+***
+### JSONFormatter.V(ushort) Method
+Add an array element with short value
+```csharp
+public QuickJSON.JSONFormatter V(ushort value);
+```
+##### Parameters
+<a name='QuickJSON_JSONFormatter_V(ushort)_value'></a>
+`value` [System.UInt16](https://docs.microsoft.com/en-us/dotnet/api/System.UInt16 'System.UInt16')  
   
 ##### Returns
 [JSONFormatter](JSONFormatter 'QuickJSON.JSONFormatter')  
